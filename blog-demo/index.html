@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wordle Champion</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+  <header><div class="eyebrow"><span class="dot"></span> A PPO AGENT IN YOUR BROWSER</div><h1>Wordle Champion.</h1><p>Five guesses. One hidden word. Watch a trained agent use the clues—or try it yourself.</p></header>
+  <div class="toolbar"><div class="mode" role="group" aria-label="Game mode"><button id="agentMode" aria-pressed="true">Watch the agent</button><button id="humanMode" aria-pressed="false">Play yourself</button></div><button id="newGame" class="outline">New game ↻</button></div>
+  <!-- EXPERIMENT 11 — Evaluation-only rule, with the baseline selected by default. -->
+  <label class="experiment-option"><input type="checkbox" id="noRepeat"> Avoid repeat guesses <span>Experiment 11 · restarts this answer · applies to the agent and hints</span></label>
+  <!-- END EXPERIMENT 11 -->
+  <div class="layout">
+    <section class="game" aria-label="Wordle board">
+      <div class="section-head"><span id="turnLabel">TURN 1 OF 5</span><span class="tag">Unseen answer</span></div>
+      <div id="board" aria-label="Five-turn Wordle board"></div>
+      <div class="legend"><span><i class="green"></i>Correct</span><span><i class="yellow"></i>Elsewhere</span><span><i class="grey"></i>Absent / extra</span></div>
+      <p id="status" role="status" aria-live="polite">Ready for the first guess.</p>
+      <div id="agentControls" class="controls"><button class="primary" id="step">Next guess <span>→</span></button><button class="outline" id="auto" aria-pressed="false">▶ Auto play</button></div>
+      <div id="humanControls" hidden><label class="sr-only" for="guess">Your five-letter guess</label><form id="guessForm"><input id="guess" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Your guess" aria-describedby="status"><button class="primary" type="submit">Guess</button></form><div id="keyboard" aria-label="On-screen keyboard"></div><button id="hint" class="text-button">Show agent suggestions</button></div>
+      <button id="reveal" class="text-button">Reveal answer & end game</button>
+    </section>
+    <aside class="inspector" aria-label="Agent probabilities">
+      <div class="section-head"><span>INSIDE THE POLICY</span><span id="policyTurn">Before turn 1</span></div>
+      <h2 id="probTitle">What would it guess?</h2><p class="subtle" id="probDescription">The agent scores all 8,507 dictionary words, then chooses the most probable one.</p>
+      <div id="candidates"></div>
+      <p class="prob-note">These are probabilities of selecting a guess. They are not the chance that a word is the answer.</p>
+      <div class="clue-box"><h3>What it knows</h3><div id="greens" aria-label="Confirmed green letters"></div><p id="clues">No clues yet.</p></div>
+      <details><summary>How this game works</summary><p>The saved Experiment 10 actor runs locally in your browser. It uses two 256-unit hidden layers, letter scores, a +3 bias for known greens and dictionary decoding.</p><p>It trained for 1,000 PPO iterations. It solved 1,196 of 1,701 held-out answers (70.31%) in greedy evaluation. New games draw from that same held-out set. Some words are uncommon.</p><p>The actor sees the clues, never the secret answer. You can inspect earlier turns by selecting a completed row. The browser stores the answer to score tiles, as in a local game.</p></details>
+    </aside>
+  </div>
+  <footer><span id="runSummary">Experiment 10 · 1,000 iterations · 70.31% held-out wins</span><button id="example" class="text-button">Try the STONE example</button></footer>
+</main>
+<script src="model.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>

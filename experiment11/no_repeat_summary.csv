@@ -1,0 +1,3 @@
+avoid_repeats,games,wins,win_rate,guesses,repeated_guesses
+False,1701,1196,0.7031158142269254,7508,90
+True,1701,1250,0.7348618459729571,7496,0

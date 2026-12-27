@@ -1,0 +1,52 @@
+{'iteration': 0, 'target': 1000, 'status': 'training', 'seconds_this_session': 0.0, 'seconds_per_iteration': 0.0}
+{'iteration': 1, 'target': 1000, 'status': 'training', 'seconds_this_session': 3.7, 'seconds_per_iteration': 3.74}
+{'iteration': 25, 'target': 1000, 'status': 'training', 'seconds_this_session': 103.1, 'seconds_per_iteration': 4.12}
+{'iteration': 50, 'target': 1000, 'status': 'training', 'seconds_this_session': 198.4, 'seconds_per_iteration': 3.97}
+{'iteration': 75, 'target': 1000, 'status': 'training', 'seconds_this_session': 285.7, 'seconds_per_iteration': 3.81}
+{'iteration': 100, 'target': 1000, 'status': 'training', 'seconds_this_session': 374.6, 'seconds_per_iteration': 3.75}
+{'iteration': 125, 'target': 1000, 'status': 'training', 'seconds_this_session': 465.4, 'seconds_per_iteration': 3.72}
+{'iteration': 150, 'target': 1000, 'status': 'training', 'seconds_this_session': 556.5, 'seconds_per_iteration': 3.71}
+{'iteration': 175, 'target': 1000, 'status': 'training', 'seconds_this_session': 645.3, 'seconds_per_iteration': 3.69}
+{'iteration': 200, 'target': 1000, 'status': 'training', 'seconds_this_session': 735.1, 'seconds_per_iteration': 3.68}
+{'iteration': 225, 'target': 1000, 'status': 'training', 'seconds_this_session': 824.9, 'seconds_per_iteration': 3.67}
+{'iteration': 250, 'target': 1000, 'status': 'training', 'seconds_this_session': 918.3, 'seconds_per_iteration': 3.67}
+{'iteration': 275, 'target': 1000, 'status': 'training', 'seconds_this_session': 1014.2, 'seconds_per_iteration': 3.69}
+{'iteration': 300, 'target': 1000, 'status': 'training', 'seconds_this_session': 1103.7, 'seconds_per_iteration': 3.68}
+{'iteration': 325, 'target': 1000, 'status': 'training', 'seconds_this_session': 1191.0, 'seconds_per_iteration': 3.66}
+{'iteration': 350, 'target': 1000, 'status': 'training', 'seconds_this_session': 1277.2, 'seconds_per_iteration': 3.65}
+{'iteration': 375, 'target': 1000, 'status': 'training', 'seconds_this_session': 1365.4, 'seconds_per_iteration': 3.64}
+{'iteration': 400, 'target': 1000, 'status': 'training', 'seconds_this_session': 1452.5, 'seconds_per_iteration': 3.63}
+{'iteration': 425, 'target': 1000, 'status': 'training', 'seconds_this_session': 1538.9, 'seconds_per_iteration': 3.62}
+{'iteration': 450, 'target': 1000, 'status': 'training', 'seconds_this_session': 1623.1, 'seconds_per_iteration': 3.61}
+{'iteration': 475, 'target': 1000, 'status': 'training', 'seconds_this_session': 1707.3, 'seconds_per_iteration': 3.59}
+{'iteration': 500, 'target': 1000, 'status': 'training', 'seconds_this_session': 1792.1, 'seconds_per_iteration': 3.58}
+{'iteration': 525, 'target': 1000, 'status': 'training', 'seconds_this_session': 1876.3, 'seconds_per_iteration': 3.57}
+{'iteration': 550, 'target': 1000, 'status': 'training', 'seconds_this_session': 1968.2, 'seconds_per_iteration': 3.58}
+{'iteration': 575, 'target': 1000, 'status': 'training', 'seconds_this_session': 2055.1, 'seconds_per_iteration': 3.57}
+{'iteration': 600, 'target': 1000, 'status': 'training', 'seconds_this_session': 2149.9, 'seconds_per_iteration': 3.58}
+{'iteration': 625, 'target': 1000, 'status': 'training', 'seconds_this_session': 2237.8, 'seconds_per_iteration': 3.58}
+{'iteration': 650, 'target': 1000, 'status': 'training', 'seconds_this_session': 2329.3, 'seconds_per_iteration': 3.58}
+{'iteration': 675, 'target': 1000, 'status': 'training', 'seconds_this_session': 2424.1, 'seconds_per_iteration': 3.59}
+{'iteration': 700, 'target': 1000, 'status': 'training', 'seconds_this_session': 2516.5, 'seconds_per_iteration': 3.59}
+{'iteration': 725, 'target': 1000, 'status': 'training', 'seconds_this_session': 2603.3, 'seconds_per_iteration': 3.59}
+{'iteration': 750, 'target': 1000, 'status': 'training', 'seconds_this_session': 2688.7, 'seconds_per_iteration': 3.58}
+{'iteration': 775, 'target': 1000, 'status': 'training', 'seconds_this_session': 2777.2, 'seconds_per_iteration': 3.58}
+{'iteration': 800, 'target': 1000, 'status': 'training', 'seconds_this_session': 2864.2, 'seconds_per_iteration': 3.58}
+{'iteration': 825, 'target': 1000, 'status': 'training', 'seconds_this_session': 2957.7, 'seconds_per_iteration': 3.59}
+{'iteration': 850, 'target': 1000, 'status': 'training', 'seconds_this_session': 3042.7, 'seconds_per_iteration': 3.58}
+{'iteration': 875, 'target': 1000, 'status': 'training', 'seconds_this_session': 3133.8, 'seconds_per_iteration': 3.58}
+{'iteration': 900, 'target': 1000, 'status': 'training', 'seconds_this_session': 3220.6, 'seconds_per_iteration': 3.58}
+{'iteration': 925, 'target': 1000, 'status': 'training', 'seconds_this_session': 3322.5, 'seconds_per_iteration': 3.59}
+{'iteration': 950, 'target': 1000, 'status': 'training', 'seconds_this_session': 3406.8, 'seconds_per_iteration': 3.59}
+{'iteration': 975, 'target': 1000, 'status': 'training', 'seconds_this_session': 3491.1, 'seconds_per_iteration': 3.58}
+{'iteration': 1000, 'target': 1000, 'status': 'training', 'seconds_this_session': 3575.7, 'seconds_per_iteration': 3.58}
+{'iteration': 1000, 'target': 1000, 'status': 'evaluating', 'seconds_this_session': 3575.7, 'seconds_per_iteration': 3.58}
+{'policy': '10_long', 'iteration': 1000, 'avoid_repeats': False, 'split': 'held_out', 'games': 1701, 'wins': 1196, 'win_percent': 70.31158142269254, 'guesses': 7508, 'repeated_guesses': 90}
+{'policy': '10_long', 'iteration': 1000, 'avoid_repeats': False, 'split': 'training', 'games': 6806, 'wins': 5912, 'win_percent': 86.86453129591537, 'guesses': 28594, 'repeated_guesses': 81}
+{'policy': '10_long', 'iteration': 1000, 'avoid_repeats': True, 'split': 'held_out', 'games': 1701, 'wins': 1250, 'win_percent': 73.4861845972957, 'guesses': 7496, 'repeated_guesses': 0}
+{'policy': '10_long', 'iteration': 1000, 'avoid_repeats': True, 'split': 'training', 'games': 6806, 'wins': 5960, 'win_percent': 87.56979136056421, 'guesses': 28587, 'repeated_guesses': 0}
+{'policy': '11_no_repeat', 'iteration': 1000, 'avoid_repeats': False, 'split': 'held_out', 'games': 1701, 'wins': 1059, 'win_percent': 62.257495590828924, 'guesses': 7484, 'repeated_guesses': 308}
+{'policy': '11_no_repeat', 'iteration': 1000, 'avoid_repeats': False, 'split': 'training', 'games': 6806, 'wins': 5382, 'win_percent': 79.0772847487511, 'guesses': 28622, 'repeated_guesses': 874}
+{'policy': '11_no_repeat', 'iteration': 1000, 'avoid_repeats': True, 'split': 'held_out', 'games': 1701, 'wins': 1217, 'win_percent': 71.5461493239271, 'guesses': 7448, 'repeated_guesses': 0}
+{'policy': '11_no_repeat', 'iteration': 1000, 'avoid_repeats': True, 'split': 'training', 'games': 6806, 'wins': 5900, 'win_percent': 86.68821627975316, 'guesses': 28438, 'repeated_guesses': 0}
+{'iteration': 1000, 'target': 1000, 'status': 'finished', 'seconds_this_session': 3613.2, 'seconds_per_iteration': 3.61}

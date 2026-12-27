@@ -1,0 +1,3403 @@
+avoid_repeats,answer,won,turns,repeated_guesses,guesses
+False,abaff,False,5,0,stale crain bhava amapa anabo
+False,abave,False,5,1,stale crane adage abaze abaze
+False,abbot,True,4,0,stale caroa axion abbot
+False,abidi,False,5,0,stale caroa aiwan adfix awiwi
+False,abkar,False,5,1,stale caroa arhar arhar amhar
+False,abody,True,4,0,stale caroa boody abody
+False,abort,True,4,0,stale caroa troat abort
+False,abuzz,False,5,0,stale caroa aiwan adfix ampyx
+False,abyss,True,4,0,stale caroa assis abyss
+False,acate,True,5,0,stale trade abate agate acate
+False,acoin,False,5,2,stale caroa azoic azoic azoic
+False,acton,True,3,0,stale caroa acton
+False,adage,True,3,0,stale crane adage
+False,adawn,True,4,0,stale crain gnawn adawn
+False,admin,False,5,0,stale caroa aiwan apiin auxin
+False,adnex,False,5,0,stale cered daven added annex
+False,adore,False,5,0,stale carve afire azure afore
+False,adrip,False,5,0,stale caroa airan aurir abrim
+False,adrue,True,4,0,stale carve aurae adrue
+False,adult,True,4,0,stale carat aillt adult
+False,adusk,True,5,0,stale caroa assis ahush adusk
+False,aegis,True,5,0,stale cered mensa assay aegis
+False,aface,True,4,0,stale crane apace aface
+False,affix,False,5,1,stale caroa aiwan adfix adfix
+False,afire,True,3,0,stale carve afire
+False,agamy,True,5,0,stale crain bhava agama agamy
+False,aging,False,5,0,stale caroa aiwan apiin ahind
+False,agnel,True,5,0,stale cered lamel angel agnel
+False,agoge,False,5,0,stale carve anode awoke adobe
+False,agral,False,5,0,stale coral lural pyral viral
+False,agrin,False,5,0,stale caroa airan aurin abrin
+False,agust,True,5,0,stale carat absit angst agust
+False,ahong,False,5,0,stale caroa boody afoam among
+False,aimer,False,5,0,stale cered raker agger awber
+False,aitch,True,4,0,stale caroa actin aitch
+False,akala,False,5,0,stale coaly duali whalp myall
+False,akeki,True,5,0,stale cered paean akebi akeki
+False,akpek,True,5,0,stale cered baken kioea akpek
+False,alala,False,5,0,stale coaly duali whalp myall
+False,alamo,False,5,0,stale crain blady glaum llama
+False,albus,False,5,0,stale casal aslop alish alvus
+False,aldim,False,5,0,stale coral palma algin algid
+False,aleph,False,5,0,stale cered glean ulema aleak
+False,algum,True,5,0,stale coral palma algin algum
+False,alias,True,4,0,stale casal allan alias
+False,alibi,True,5,0,stale coral palma algin alibi
+False,alima,True,4,0,stale coral palma alima
+False,allow,True,4,0,stale coral baloo allow
+False,alloy,False,5,1,stale coral baloo allow allow
+False,alone,True,4,0,stale carve algae alone
+False,along,True,5,0,stale coral baloo aloin along
+False,alpha,True,4,0,stale coral palma alpha
+False,amban,False,5,0,stale caroa aiwan adman amman
+False,ambar,False,5,1,stale caroa arhar arhar amhar
+False,ambon,True,5,0,stale caroa aboon anion ambon
+False,ameed,True,4,0,stale cered eaved ameed
+False,ameen,True,4,0,stale cered eaten ameen
+False,amine,False,5,1,stale carve anode avine avine
+False,amity,True,5,0,stale caroa aiwan audit amity
+False,ammer,False,5,0,stale cered raker agger awber
+False,amoke,True,5,0,stale carve anode awoke amoke
+False,amour,True,4,0,stale caroa aroar amour
+False,ample,False,5,0,stale cable aizle azole akule
+False,amuse,False,5,2,stale carse abuse abuse abuse
+False,anana,True,3,0,stale crain anana
+False,anear,True,5,0,stale cered arear afear anear
+False,anile,False,5,1,stale cable aizle axile axile
+False,anime,True,4,0,stale carve anode anime
+False,anjan,True,5,0,stale caroa aiwan adman anjan
+False,anker,True,4,0,stale cered raker anker
+False,annul,True,4,0,stale coral manul annul
+False,anode,True,3,0,stale carve anode
+False,anomy,True,4,0,stale caroa boody anomy
+False,antal,True,5,0,stale coral tidal fatal antal
+False,apout,False,5,1,stale caroa towan adopt adopt
+False,araca,True,4,0,stale crain braca araca
+False,arain,True,5,0,stale crain brain grain arain
+False,arati,False,5,0,stale crain trait draft whata
+False,ardri,True,5,0,stale caroa arhar arjun ardri
+False,areal,True,3,0,stale cered areal
+False,arena,True,4,0,stale cered arear arena
+False,arent,True,4,0,stale cered treat arent
+False,argol,True,4,0,stale coral brool argol
+False,arhat,True,4,0,stale caroa artar arhat
+False,arite,True,3,0,stale carte arite
+False,arles,True,5,0,stale cered laser arses arles
+False,arose,True,4,0,stale carse arise arose
+False,ascon,True,3,0,stale caroa ascon
+False,ashen,False,5,0,stale cered bases askew aspen
+False,ashur,True,4,0,stale caroa arsis ashur
+False,askar,True,4,0,stale caroa ansar askar
+False,assay,True,3,0,stale caroa assay
+False,aster,True,4,0,stale cered asset aster
+False,asway,True,4,0,stale caroa assay asway
+False,atavi,True,3,0,stale train atavi
+False,atlas,True,3,0,stale casal atlas
+False,atlee,True,2,0,stale atlee
+False,atopy,True,4,0,stale caroa atwin atopy
+False,aurar,True,5,0,stale caroa airan array aurar
+False,aurin,True,4,0,stale caroa airan aurin
+False,aurum,True,4,0,stale caroa airan aurum
+False,avahi,True,4,0,stale crain bhava avahi
+False,avens,True,4,0,stale cered paean avens
+False,avert,True,5,0,stale cered treat apert avert
+False,awald,True,5,0,stale coaly duali weald awald
+False,awalt,True,3,0,stale twalt awalt
+False,awhet,True,5,0,stale cered taken appet awhet
+False,awork,True,5,0,stale caroa aroar adorn awork
+False,axial,False,5,0,stale coral banal ahwal algal
+False,axled,True,4,0,stale cered paled axled
+False,axoid,False,5,1,stale caroa boody avoid avoid
+False,aylet,False,5,0,stale cered laten adlet aglet
+False,azine,False,5,1,stale carve anode avine avine
+False,babby,True,4,0,stale caroa bandy babby
+False,bagel,False,5,0,stale cered lamel panel havel
+False,bahay,True,4,0,stale caroa bahan bahay
+False,bairn,True,4,0,stale caroa ranid bairn
+False,baith,True,4,0,stale caroa tanti baith
+False,bajan,False,5,2,stale caroa bahan bahan bahan
+False,baken,True,3,0,stale cered baken
+False,balao,True,3,0,stale coral balao
+False,banca,False,5,2,stale caroa bacca bacca bacca
+False,banga,True,4,0,stale caroa banda banga
+False,banjo,True,4,0,stale caroa bando banjo
+False,banya,True,5,0,stale caroa banda banga banya
+False,bargh,True,5,0,stale caroa bardy barff bargh
+False,baric,True,3,0,stale caroa baric
+False,barra,True,4,0,stale caroa baria barra
+False,basto,True,5,0,stale carat tatta masty basto
+False,batad,False,5,0,stale caroa tanan matax watap
+False,batch,False,5,0,stale caroa tacit hatch datch
+False,baton,True,4,0,stale caroa tarot baton
+False,batta,True,4,0,stale caroa tania batta
+False,bauch,True,5,0,stale caroa manic bacca bauch
+False,beala,True,4,0,stale weald mealy beala
+False,beamy,True,5,0,stale cered beany beaky beamy
+False,beant,True,3,0,stale teaey beant
+False,beath,True,5,0,stale teaey beant beata beath
+False,bedye,True,4,0,stale berne beode bedye
+False,beech,True,3,0,stale cered beech
+False,befop,True,5,0,stale cered begin bebop befop
+False,begem,True,4,0,stale cered behen begem
+False,beget,True,5,0,stale cered tenet bewet beget
+False,begin,True,3,0,stale cered begin
+False,begun,True,4,0,stale cered begin begun
+False,beige,True,5,0,stale berne beode beice beige
+False,being,True,4,0,stale cered begin being
+False,beira,True,5,0,stale cered refan geira beira
+False,bekah,False,5,1,stale cered befan behap behap
+False,belar,True,3,0,stale cered belar
+False,belch,True,4,0,stale cered melic belch
+False,below,True,4,0,stale cered pelon below
+False,bemad,True,5,0,stale cered begad bedad bemad
+False,bensh,True,5,0,stale cered messy weesh bensh
+False,berat,True,4,0,stale cered terap berat
+False,besan,True,4,0,stale cered mensa besan
+False,betis,True,4,0,stale cered besit betis
+False,betso,True,5,0,stale cered besit betty betso
+False,bevel,True,5,0,stale cered level nevel bevel
+False,bever,False,5,0,stale cered repen mewer hexer
+False,bezzi,True,4,0,stale cered begin bezzi
+False,bichy,True,4,0,stale cordy bucky bichy
+False,bilge,True,5,0,stale clone belee bulge bilge
+False,biose,True,4,0,stale berne boose biose
+False,biped,True,4,0,stale cered boned biped
+False,birdy,True,4,0,stale cordy purdy birdy
+False,birma,True,3,0,stale caroa birma
+False,birny,True,4,0,stale cordy burry birny
+False,birse,True,3,0,stale berne birse
+False,birth,True,4,0,stale cordy burin birth
+False,bitch,False,5,1,stale cordy tutin hitch hitch
+False,biter,False,5,0,stale cered token rivet miter
+False,bixin,True,4,0,stale cordy humin bixin
+False,black,True,3,0,stale crain black
+False,blady,True,3,0,stale crain blady
+False,blake,False,5,0,stale blade blare blaze blame
+False,bland,True,3,0,stale crain bland
+False,blare,True,3,0,stale blade blare
+False,blase,True,3,0,stale lease blase
+False,blast,True,3,0,stale trass blast
+False,bleat,True,5,0,stale cered theat pleat bleat
+False,blimp,True,5,0,stale corol plumy flimp blimp
+False,block,True,4,0,stale corol bilic block
+False,bloom,True,5,0,stale corol blood bloop bloom
+False,blore,True,3,0,stale clone blore
+False,blout,False,5,0,stale corol tilty plout flout
+False,blues,False,5,0,stale cered losel piles lunes
+False,bluey,False,5,0,stale cered monel kiley gluey
+False,bocal,True,4,0,stale coral local bocal
+False,bodge,True,5,0,stale berne coude bogie bodge
+False,bodle,True,4,0,stale ceile duole bodle
+False,boily,True,4,0,stale could booly boily
+False,bolar,True,4,0,stale coral polar bolar
+False,boled,True,3,0,stale cered boled
+False,bolly,False,5,0,stale could booly boily bowly
+False,bolus,True,4,0,stale cross polos bolus
+False,bonce,True,3,0,stale berne bonce
+False,boner,False,5,0,stale cered roker boyer bower
+False,bongo,True,5,0,stale cordy bokom boonk bongo
+False,booby,True,5,0,stale cordy boomy booky booby
+False,borak,False,5,1,stale caroa boron borax borax
+False,borne,True,3,0,stale berne borne
+False,borty,True,3,0,stale cordy borty
+False,bosch,True,4,0,stale cordy hocus bosch
+False,bosom,True,4,0,stale cordy bosun bosom
+False,botch,False,5,1,stale cordy tomin hotch hotch
+False,bouge,True,4,0,stale berne coude bouge
+False,bousy,True,5,0,stale cordy bossy boosy bousy
+False,boxer,False,5,0,stale cered roker boyer bower
+False,braca,True,3,0,stale crain braca
+False,brach,True,5,0,stale crain braca brack brach
+False,brain,True,3,0,stale crain brain
+False,braky,False,5,2,stale crain braxy braxy braxy
+False,brank,True,4,0,stale crain brand brank
+False,bravo,True,5,0,stale crain braxy braza bravo
+False,braze,True,5,0,stale crane grade brake braze
+False,bredi,False,5,0,stale cered odeon fiery druid
+False,brett,True,5,0,stale cered treen frett brett
+False,brier,True,5,0,stale cered roker frier brier
+False,briss,True,3,0,stale cordy briss
+False,broad,True,5,0,stale caroa aroar groan broad
+False,brock,True,4,0,stale cordy orcin brock
+False,broma,True,3,0,stale caroa broma
+False,bronk,True,4,0,stale cordy broon bronk
+False,broth,False,5,0,stale cordy troot froth wroth
+False,bruit,True,5,0,stale cordy thirt fruit bruit
+False,bruke,True,5,0,stale berne bride brome bruke
+False,brush,True,4,0,stale cordy briss brush
+False,bubal,True,4,0,stale coral banal bubal
+False,buffy,False,5,0,stale cordy pygmy finny fuffy
+False,buist,True,3,0,stale curst buist
+False,bulak,True,4,0,stale coral palay bulak
+False,bulla,True,3,0,stale caroa bulla
+False,bumpy,False,5,0,stale cordy pygmy mummy jumpy
+False,bundy,True,3,0,stale cordy bundy
+False,bungo,True,5,0,stale cordy broon bingo bungo
+False,bungy,True,5,0,stale cordy pygmy ginny bungy
+False,burly,True,4,0,stale could bully burly
+False,burst,True,3,0,stale curst burst
+False,busky,True,4,0,stale cordy mussy busky
+False,butch,False,5,0,stale cordy tutin hutch mutch
+False,butty,False,5,0,stale cordy tinty gutty putty
+False,butyr,True,5,0,stale cordy thirt rutty butyr
+False,caama,True,4,0,stale crain chaya caama
+False,cabas,True,3,0,stale caroa cabas
+False,cabby,False,5,0,stale caroa candy cappy cawky
+False,cabda,True,4,0,stale caroa cauda cabda
+False,cadge,False,5,0,stale carve canoe cavie cache
+False,cadua,True,5,1,stale caroa cauda cauda cadua
+False,cafiz,False,5,1,stale caroa candy cahiz cahiz
+False,caged,True,4,0,stale cered caped caged
+False,caggy,False,5,0,stale caroa candy cappy cawky
+False,cahot,False,5,0,stale caroa canon cabot capot
+False,cakey,True,3,0,stale cered cakey
+False,calid,True,3,0,stale coral calid
+False,callo,True,3,0,stale caroa callo
+False,caman,True,4,0,stale caroa caban caman
+False,canal,True,3,0,stale coral canal
+False,canna,True,5,0,stale caroa cauda caffa canna
+False,caoba,True,3,0,stale caroa caoba
+False,carat,True,3,0,stale caroa carat
+False,cardo,True,3,0,stale caroa cardo
+False,cargo,False,5,1,stale caroa cardo carbo cardo
+False,carol,True,3,0,stale coral carol
+False,carve,True,2,0,stale carve
+False,casco,True,4,0,stale caroa canso casco
+False,cauld,True,3,0,stale caroa cauld
+False,cedar,True,3,0,stale cered cedar
+False,cedre,True,3,0,stale berne cedre
+False,ceras,True,3,0,stale cered ceras
+False,chaka,False,5,2,stale crain chaya chaya chaya
+False,chalk,True,3,0,stale coaly chalk
+False,champ,True,5,0,stale crain chaya chack champ
+False,chank,True,3,0,stale crain chank
+False,chaos,False,5,0,stale crass chais chaus chaps
+False,chare,True,3,0,stale crane chare
+False,chark,False,5,0,stale crain chaya charr chard
+False,chart,True,3,0,stale crain chart
+False,chase,False,5,3,stale cease cease cease cease
+False,chati,True,4,0,stale crain chapt chati
+False,check,True,5,0,stale cered chewy cheng check
+False,chert,True,4,0,stale cered crept chert
+False,chick,True,4,0,stale cordy cumin chick
+False,chile,True,3,0,stale ceile chile
+False,chirk,False,5,0,stale cordy churn chirr chirm
+False,chiro,False,5,0,stale cordy croon chirr chirm
+False,chirp,False,5,0,stale cordy churn chirr chirm
+False,chose,True,4,0,stale berne cosse chose
+False,choup,False,5,0,stale cordy croon chowk chomp
+False,chria,True,4,0,stale caroa circa chria
+False,chuff,False,5,0,stale cordy cumin chuck chump
+False,chyle,True,5,0,stale ceile coble cycle chyle
+False,cigua,True,5,0,stale caroa cnida cilia cigua
+False,cilia,True,4,0,stale coral calid cilia
+False,citee,True,3,0,stale terne citee
+False,clamb,True,5,0,stale crain coach clamp clamb
+False,clang,True,4,0,stale crain clank clang
+False,claro,False,5,1,stale crain clary clark clark
+False,clasp,True,4,0,stale crass clash clasp
+False,clave,False,5,0,stale blade flane glare place
+False,clawk,False,5,0,stale crain coach clamp clavy
+False,cleck,True,3,0,stale cered cleck
+False,click,True,5,0,stale corol culmy clink click
+False,clift,True,5,0,stale corol clipt clint clift
+False,cline,True,3,0,stale clone cline
+False,clink,True,4,0,stale corol culmy clink
+False,clips,True,3,0,stale cross clips
+False,cloop,False,5,2,stale corol cloof cloof cloof
+False,clove,True,3,0,stale clone clove
+False,cluck,True,5,0,stale corol culmy clunk cluck
+False,clype,True,5,0,stale clone clime cleve clype
+False,coaid,True,3,0,stale crain coaid
+False,cobby,False,5,0,stale cordy coomy coiny cocky
+False,coble,True,3,0,stale ceile coble
+False,cobra,True,4,0,stale caroa cooba cobra
+False,cocoa,True,3,0,stale caroa cocoa
+False,cogue,False,5,1,stale berne coude coque coque
+False,colza,True,5,0,stale coral couma cocoa colza
+False,coner,False,5,0,stale cered crier coper cooer
+False,conto,True,5,0,stale cordy conin couth conto
+False,cooja,True,4,0,stale caroa cooba cooja
+False,cooly,True,3,0,stale could cooly
+False,copsy,True,3,0,stale cordy copsy
+False,corah,True,5,0,stale caroa cordy coram corah
+False,corer,True,3,0,stale cered corer
+False,cothe,True,4,0,stale terne cotte cothe
+False,cothy,True,4,0,stale cordy cotty cothy
+False,cough,False,5,1,stale cordy conin couch couch
+False,courb,True,4,0,stale cordy conin courb
+False,cover,False,5,0,stale cered crier coper cooer
+False,cower,False,5,0,stale cered crier coper cooer
+False,cozen,True,4,0,stale cered copen cozen
+False,craft,True,3,0,stale crain craft
+False,crain,True,2,0,stale crain
+False,crazy,True,4,0,stale crain crapy crazy
+False,creat,True,3,0,stale cered creat
+False,crena,True,4,0,stale cered cream crena
+False,creta,True,4,0,stale cered creat creta
+False,criey,True,4,0,stale cered crier criey
+False,crime,True,5,0,stale berne crore cruce crime
+False,crine,True,4,0,stale berne crone crine
+False,crisp,False,5,2,stale cordy criss criss criss
+False,criss,True,3,0,stale cordy criss
+False,crony,True,3,0,stale cordy crony
+False,cross,True,3,0,stale cordy cross
+False,croup,True,5,0,stale cordy croon crock croup
+False,crout,True,5,0,stale cordy croon croft crout
+False,crude,True,5,0,stale berne crore cruce crude
+False,cruet,True,4,0,stale cered comet cruet
+False,crump,False,5,0,stale cordy churn cruck crumb
+False,crunk,True,4,0,stale cordy churn crunk
+False,crust,True,3,0,stale curst crust
+False,cubby,False,5,0,stale cordy civvy cuppy cuffy
+False,cubit,True,4,0,stale cordy cutin cubit
+False,cuddy,True,3,0,stale cordy cuddy
+False,culpa,True,4,0,stale coral calid culpa
+False,curer,True,4,0,stale cered corer curer
+False,curie,True,4,0,stale berne corge curie
+False,cushy,True,3,0,stale cordy cushy
+False,cusie,True,4,0,stale berne cosse cusie
+False,cycad,True,4,0,stale caroa cicad cycad
+False,cymar,True,5,0,stale caroa cicad cupay cymar
+False,cypre,True,4,0,stale berne crore cypre
+False,dabba,True,4,0,stale caroa banda dabba
+False,dadap,False,5,0,stale caroa bahan mapau papaw
+False,daira,True,4,0,stale caroa bajra daira
+False,dakir,True,4,0,stale caroa ranid dakir
+False,dally,False,5,0,stale caroa bally wally pally
+False,daman,False,5,0,stale caroa bahan pavan wakan
+False,damme,False,5,0,stale carve bande gadge damie
+False,danio,True,4,0,stale caroa bando danio
+False,darac,True,3,0,stale caroa darac
+False,daraf,True,4,0,stale caroa barad daraf
+False,dasnt,False,5,0,stale carat waist faust basos
+False,datum,True,5,0,stale caroa tanti pathy datum
+False,daven,True,3,0,stale cered daven
+False,dayal,True,5,0,stale coral banal gayal dayal
+False,deash,True,5,0,stale cered beady heaps deash
+False,deave,True,5,0,stale crane adage evade deave
+False,deben,True,4,0,stale cered beden deben
+False,debit,True,4,0,stale cered bedin debit
+False,decal,True,3,0,stale cered decal
+False,decil,True,3,0,stale cered decil
+False,decus,True,4,0,stale cered mesic decus
+False,defog,False,5,0,stale cered bedin devow demob
+False,deign,True,4,0,stale cered bedin deign
+False,delay,True,4,0,stale cered pedal delay
+False,demal,True,4,0,stale cered pedal demal
+False,demob,True,5,0,stale cered bedin debby demob
+False,demon,True,4,0,stale cered bedin demon
+False,demos,True,4,0,stale cered bedin demos
+False,denat,True,4,0,stale cered detin denat
+False,denim,True,4,0,stale cered bedin denim
+False,depoh,False,5,0,stale cered bedin devow demob
+False,derby,True,5,0,stale cered perdu derry derby
+False,devil,True,4,0,stale cered ledol devil
+False,dheri,True,5,0,stale cered odeon fiery dheri
+False,dhobi,True,4,0,stale cordy dhoon dhobi
+False,diamb,False,5,0,stale crain bhava awabi biabo
+False,dicky,True,4,0,stale cordy duchy dicky
+False,dicot,True,5,0,stale cordy tutin ditto dicot
+False,didie,True,4,0,stale berne coude didie
+False,didnt,True,4,0,stale cordy tutin didnt
+False,didym,True,5,0,stale cordy zymin zimmi didym
+False,dilli,True,3,0,stale could dilli
+False,dilly,True,4,0,stale could dilli dilly
+False,diner,True,4,0,stale cered boden diner
+False,dinge,False,5,0,stale berne conin minge hinge
+False,dingo,True,4,0,stale cordy dhoon dingo
+False,disna,True,4,0,stale caroa wisha disna
+False,divan,True,5,0,stale caroa aiwan pidan divan
+False,divvy,True,5,0,stale cordy dunny diddy divvy
+False,dobra,True,4,0,stale caroa broma dobra
+False,doest,True,4,0,stale cered didst doest
+False,doggo,True,5,0,stale cordy bound doddy doggo
+False,dolor,True,3,0,stale corol dolor
+False,donee,False,5,0,stale berne niece endue enage
+False,dooly,True,4,0,stale could doily dooly
+False,dorje,True,5,0,stale berne corge horde dorje
+False,dosis,True,3,0,stale cordy dosis
+False,dotal,True,4,0,stale coral total dotal
+False,doter,True,4,0,stale cered riden doter
+False,draff,False,5,0,stale crain braxy grama drawk
+False,draft,True,4,0,stale crain trady draft
+False,drain,False,5,0,stale crain brain grain arain
+False,drake,True,5,0,stale crane grade drape drake
+False,dramm,True,5,0,stale crain braxy grama dramm
+False,drang,True,4,0,stale crain brand drang
+False,drant,False,5,0,stale crain trant brant grant
+False,dreep,True,5,0,stale cered edder green dreep
+False,dreng,True,4,0,stale cered odeon dreng
+False,dress,True,3,0,stale cered dress
+False,drive,False,5,0,stale berne crore grume pride
+False,droit,True,4,0,stale cordy troot droit
+False,droop,True,4,0,stale cordy brood droop
+False,drove,False,5,0,stale berne crore prove grove
+False,druse,True,5,0,stale berne cosse pryse druse
+False,dryth,True,5,0,stale cordy thirt rutty dryth
+False,ducat,True,5,0,stale caroa actin ticca ducat
+False,duchy,True,3,0,stale cordy duchy
+False,dujan,False,5,0,stale caroa aiwan unman bugan
+False,dully,True,3,0,stale could dully
+False,dungy,True,4,0,stale cordy dunny dungy
+False,dunne,True,5,0,stale berne chine gonne dunne
+False,dunny,True,3,0,stale cordy dunny
+False,durst,True,4,0,stale curst burst durst
+False,dusky,True,3,0,stale cordy dusky
+False,dutch,True,4,0,stale cordy tinct dutch
+False,dutra,True,4,0,stale caroa tinta dutra
+False,dwarf,False,5,0,stale crain bhara guard diary
+False,eagle,False,5,0,stale cable dalle wanle hazle
+False,eagre,True,4,0,stale carve bagre eagre
+False,earth,True,4,0,stale cered tarot earth
+False,easer,True,3,0,stale cered easer
+False,eater,True,4,0,stale cered eaten eater
+False,eaved,True,3,0,stale cered eaved
+False,ebony,True,5,0,stale cered pheon enemy ebony
+False,echea,True,4,0,stale cered eaten echea
+False,ectad,True,4,0,stale cered adead ectad
+False,eking,False,5,0,stale cered pheon enemy ennui
+False,elain,True,4,0,stale cered glean elain
+False,eland,True,3,0,stale cered eland
+False,elegy,True,3,0,stale cered elegy
+False,elite,False,5,0,stale tilde clite blite flite
+False,embar,True,4,0,stale cered arear embar
+False,embog,False,5,1,stale cered pheon embox embox
+False,emend,True,3,0,stale cered emend
+False,emote,True,5,0,stale terne citee oxeye emote
+False,enact,True,3,0,stale teaey enact
+False,enarm,True,4,0,stale cered grein enarm
+False,enate,True,4,0,stale trade abate enate
+False,encup,True,4,0,stale cered enemy encup
+False,endew,True,4,0,stale cered ended endew
+False,entia,True,5,0,stale cered theat eaten entia
+False,eosin,True,5,0,stale cered guess ensky eosin
+False,ephod,True,4,0,stale cered upend ephod
+False,erase,True,3,0,stale cease erase
+False,erika,False,5,0,stale cered arear ergon erbia
+False,erupt,True,5,0,stale cered treen erept erupt
+False,esere,True,3,0,stale berne esere
+False,essed,True,3,0,stale cered essed
+False,ester,True,4,0,stale cered ortet ester
+False,estre,True,3,0,stale terse estre
+False,ettle,True,3,0,stale utile ettle
+False,evict,True,4,0,stale cered tutin evict
+False,evoke,True,5,0,stale berne cheve exude evoke
+False,exalt,True,3,0,stale dealt exalt
+False,exeat,True,3,0,stale cered exeat
+False,exody,True,5,0,stale cered odeon diddy exody
+False,exude,True,4,0,stale berne cheve exude
+False,eyrir,True,4,0,stale cered error eyrir
+False,facer,True,5,0,stale cered racer macer facer
+False,facet,True,5,0,stale cered oaten tabet facet
+False,facia,True,4,0,stale caroa bacca facia
+False,fains,False,5,0,stale caroa basis gains mains
+False,fairm,True,5,0,stale caroa ranid vairy fairm
+False,faith,True,5,0,stale caroa tanti baith faith
+False,fancy,False,5,0,stale caroa manic ganch nancy
+False,fangy,True,5,0,stale caroa bandy mangy fangy
+False,farce,True,3,0,stale carve farce
+False,fardo,True,5,0,stale caroa bardo pardo fardo
+False,farse,False,5,0,stale carse barse parse warse
+False,fauld,False,5,0,stale caroa bally danli hauld
+False,favus,False,5,0,stale caroa basis gauss manus
+False,fecal,True,3,0,stale cered fecal
+False,feere,True,4,0,stale berne cedre feere
+False,feint,True,5,0,stale cered temin genty feint
+False,femic,True,5,0,stale cered begin hemic femic
+False,fendy,True,5,0,stale cered bedin denda fendy
+False,fenks,False,5,0,stale cered messy penis genus
+False,fenny,False,5,0,stale cered begin penny wenny
+False,feoff,False,5,0,stale cered begin hempy jehup
+False,ferri,True,4,0,stale cered berri ferri
+False,fiche,True,5,0,stale berne coude miche fiche
+False,fidge,False,5,0,stale berne coude didie midge
+False,fifer,False,5,0,stale cered roker guyer mimer
+False,fifty,True,4,0,stale cordy tinty fifty
+False,filar,True,5,0,stale coral urlar palar filar
+False,final,False,5,0,stale coral banal uinal vinal
+False,finis,False,5,1,stale cordy bussu jinks jinks
+False,fired,True,5,0,stale cered pored wired fired
+False,fitch,False,5,1,stale cordy tutin hitch hitch
+False,flack,False,5,0,stale crain black alack glack
+False,flake,False,5,0,stale blade flane flame flare
+False,flamb,False,5,0,stale crain blady glaum llama
+False,flawn,True,3,0,stale crain flawn
+False,fleer,True,4,0,stale cered elver fleer
+False,flews,True,5,0,stale cered bless ileus flews
+False,flick,True,4,0,stale corol bilic flick
+False,flirt,True,4,0,stale corol tilty flirt
+False,flite,True,5,0,stale tilde clite blite flite
+False,flong,True,4,0,stale corol blown flong
+False,flosh,True,4,0,stale cross klosh flosh
+False,flown,True,4,0,stale corol blown flown
+False,fluer,False,5,0,stale cered moler liner uller
+False,flung,True,5,0,stale corol plumy blunk flung
+False,flurr,True,3,0,stale corol flurr
+False,flush,True,5,0,stale cross plush blush flush
+False,flyer,False,5,0,stale cered moler liner uller
+False,fodda,True,4,0,stale caroa banda fodda
+False,fodge,False,5,0,stale berne coude dodge podge
+False,fogey,False,5,0,stale cered money pokey bogey
+False,fohat,True,4,0,stale caroa towan fohat
+False,folie,False,5,0,stale clone goloe molpe wolve
+False,folly,False,5,0,stale could booly roily lowly
+False,fomes,True,4,0,stale cered mosey fomes
+False,foots,True,5,0,stale curst totty boots foots
+False,footy,True,5,0,stale cordy totty booty footy
+False,foray,False,5,0,stale caroa boron dorad moray
+False,forgo,False,5,0,stale cordy boron mormo zorro
+False,forme,True,5,0,stale berne corge horde forme
+False,forte,True,4,0,stale terne curie forte
+False,forth,True,5,0,stale cordy boron torii forth
+False,fotch,False,5,1,stale cordy tomin hotch hotch
+False,found,False,5,0,stale cordy bound pound wound
+False,frank,True,5,0,stale crain brand grank frank
+False,fraze,False,5,0,stale crane grade brake frame
+False,fream,True,5,0,stale cered arear break fream
+False,freed,True,4,0,stale cered breed freed
+False,fried,False,5,0,stale cered rowed pried dried
+False,frizz,True,5,0,stale cordy bruin grimp frizz
+False,frock,True,5,0,stale cordy orcin brock frock
+False,frown,True,5,0,stale cordy broon groin frown
+False,frump,True,5,0,stale cordy bruin grump frump
+False,fubby,False,5,0,stale cordy pygmy finny fuffy
+False,fudge,False,5,0,stale berne coude mudde gudge
+False,fulth,True,4,0,stale corol tilty fulth
+False,furca,True,4,0,stale caroa firca furca
+False,fussy,True,5,0,stale cordy mussy pussy fussy
+False,fuzzy,False,5,0,stale cordy pygmy finny fuffy
+False,gabby,True,4,0,stale caroa bandy gabby
+False,galah,True,5,0,stale coral palay balai galah
+False,gally,False,5,0,stale caroa bally wally pally
+False,gansy,True,5,0,stale caroa basis gauss gansy
+False,ganza,False,5,0,stale caroa banda ganga ganja
+False,garse,False,5,0,stale carse barse parse warse
+False,gassy,False,5,0,stale caroa basis massy dassy
+False,gatch,False,5,0,stale caroa tacit hatch datch
+False,gauby,False,5,0,stale caroa bandy gabby gawby
+False,gawky,False,5,0,stale caroa bandy gaumy gappy
+False,geese,True,5,0,stale berne messe peise geese
+False,genro,True,4,0,stale cered regin genro
+False,genys,True,4,0,stale cered messy genys
+False,geoty,False,5,0,stale cered temin betty wefty
+False,gerbe,True,4,0,stale berne reree gerbe
+False,gerip,True,5,0,stale cered berri gerim gerip
+False,gesso,True,4,0,stale cered messy gesso
+False,gilia,True,5,0,stale coral palma wilga gilia
+False,gipon,True,5,0,stale cordy broon onion gipon
+False,girly,False,5,0,stale could billy mimly winly
+False,girse,False,5,0,stale berne corse purse hirse
+False,given,True,5,0,stale cered money inken given
+False,glans,True,4,0,stale crass plass glans
+False,glaum,True,4,0,stale crain blady glaum
+False,glaur,True,5,0,stale crain llama glary glaur
+False,gledy,True,4,0,stale cered pleon gledy
+False,gleed,True,4,0,stale cered bleed gleed
+False,glint,True,5,0,stale corol tilty flint glint
+False,gloat,False,5,0,stale coral talao ploat bloat
+False,glout,False,5,0,stale corol tilty plout flout
+False,gloze,False,5,0,stale clone blore glome glove
+False,glued,False,5,0,stale cered boled lined flued
+False,gluer,False,5,0,stale cered moler liner uller
+False,goave,False,5,0,stale crane adage whame buaze
+False,godet,True,4,0,stale cered boden godet
+False,going,True,5,0,stale cordy bokom young going
+False,goldy,True,3,0,stale corol goldy
+False,goric,False,5,0,stale cordy porch roric boric
+False,gorsy,True,3,0,stale cordy gorsy
+False,grail,False,5,0,stale crain brail drail frail
+False,grass,True,4,0,stale crass brass grass
+False,grate,True,4,0,stale trade crate grate
+False,grece,True,4,0,stale berne crore grece
+False,green,True,3,0,stale cered green
+False,grego,True,4,0,stale cered grein grego
+False,gride,False,5,0,stale berne crore grume gripe
+False,griff,True,5,0,stale cordy bruin grimp griff
+False,grike,False,5,0,stale berne crore grume gripe
+False,grill,False,5,0,stale could billy prill frill
+False,grits,True,5,0,stale curst rosin whits grits
+False,groin,True,4,0,stale cordy broon groin
+False,groop,True,5,0,stale cordy broon proof groop
+False,gross,True,5,0,stale cordy broon pross gross
+False,group,False,5,0,stale cordy broon groff grouf
+False,grown,True,5,0,stale cordy broon groin grown
+False,grubs,True,4,0,stale cordy briss grubs
+False,grump,True,4,0,stale cordy bruin grump
+False,guaka,False,5,0,stale crain bhava guama guaza
+False,guild,True,4,0,stale could build guild
+False,guilt,False,5,1,stale trill built quilt quilt
+False,gulch,True,4,0,stale corol bilic gulch
+False,gully,True,5,0,stale could bully fully gully
+False,gyric,True,3,0,stale cordy gyric
+False,hacky,True,5,0,stale caroa manic bacca hacky
+False,hajib,False,5,0,stale caroa bandy iambi yabbi
+False,halse,True,3,0,stale casse halse
+False,hamus,False,5,0,stale caroa basis gauss manus
+False,hamza,False,5,0,stale caroa banda gamma yampa
+False,hance,True,4,0,stale carve bache hance
+False,hanch,True,5,0,stale caroa manic ganch hanch
+False,hanif,True,5,0,stale caroa bandy maniu hanif
+False,hansa,False,5,0,stale caroa massa paisa balsa
+False,harem,True,5,0,stale cered paren barer harem
+False,harka,False,5,0,stale caroa baria parma narra
+False,hasta,True,5,0,stale carat tatta basta hasta
+False,hasty,False,5,0,stale carat tatta masty wasty
+False,haunt,False,5,1,stale caroa tanti naunt naunt
+False,havoc,True,5,0,stale caroa bacon macco havoc
+False,hawer,False,5,0,stale cered raker gager haver
+False,hawky,False,5,0,stale caroa bandy gaumy yappy
+False,heave,False,5,0,stale crane adage buaze whame
+False,heavy,False,5,0,stale cered beany weaky heapy
+False,helly,False,5,0,stale cered belly welly felly
+False,hemad,False,5,0,stale cered begad henad hexad
+False,hempy,True,4,0,stale cered begin hempy
+False,henny,False,5,0,stale cered begin penny wenny
+False,herby,False,5,0,stale cered berri germy verby
+False,herem,True,3,0,stale cered herem
+False,herma,False,5,0,stale cered beray feria yerga
+False,herne,True,3,0,stale berne herne
+False,heron,True,5,0,stale cered berri germy heron
+False,hiate,False,5,0,stale trade abate enate ovate
+False,hilly,False,5,0,stale could billy killy willy
+False,hinny,False,5,0,stale cordy pygmy finny ninny
+False,hippy,False,5,0,stale cordy pygmy nippy kippy
+False,hirer,False,5,0,stale cered borer firer wirer
+False,hoast,True,5,0,stale crass toast boast hoast
+False,hoist,False,5,1,stale curst boost joist joist
+False,holer,True,5,0,stale cered moler poler holer
+False,holey,True,5,0,stale cered monel poley holey
+False,holly,False,5,0,stale could booly roily lowly
+False,honda,True,5,0,stale caroa banda nonda honda
+False,honor,True,5,0,stale cordy bourn roker honor
+False,hotel,True,4,0,stale tetel motel hotel
+False,hotly,False,5,1,stale trill cutty oftly oftly
+False,howdy,False,5,0,stale cordy boody pondy dowdy
+False,howso,True,5,0,stale cordy bosun hoofs howso
+False,hubba,False,5,0,stale caroa pinda gumma qubba
+False,hucho,True,4,0,stale cordy broon hucho
+False,human,True,5,0,stale caroa aiwan unman human
+False,humic,True,4,0,stale cordy mucic humic
+False,hurry,False,5,0,stale cordy burry furry gurry
+False,hussy,False,5,0,stale cordy mussy pussy fussy
+False,hyleg,True,5,0,stale cered monel kiley hyleg
+False,hylic,False,5,1,stale corol bilic xylic xylic
+False,hynde,False,5,0,stale berne conin gunge winze
+False,iambi,True,4,0,stale caroa bandy iambi
+False,ichor,False,5,0,stale cordy orcin micro prior
+False,iddat,True,4,0,stale caroa aiwan iddat
+False,ideal,False,5,0,stale cered allan pheal uveal
+False,idola,False,5,0,stale caroa bulla joola viola
+False,idose,False,5,0,stale berne cosse phose diose
+False,idryl,False,5,0,stale corol furil viral whirl
+False,igloo,True,5,0,stale corol blood pilon igloo
+False,ilial,False,5,0,stale coral banal pupal dhyal
+False,iliau,False,5,0,stale coral palay ulnad glump
+False,imban,True,5,0,stale caroa aiwan indan imban
+False,imbat,True,5,0,stale caroa aiwan iddat imbat
+False,imine,False,5,0,stale berne chine dwine opine
+False,impel,False,5,0,stale cered monel gymel umbel
+False,incut,True,5,0,stale cordy tutin ninut incut
+False,indri,True,4,0,stale cordy druid indri
+False,inerm,True,4,0,stale cered grein inerm
+False,ingot,True,5,0,stale cordy timon onion ingot
+False,inial,True,5,0,stale coral banal nidal inial
+False,inion,False,5,0,stale cordy broon onion union
+False,inker,True,5,0,stale cered roker hiker inker
+False,inkle,True,5,0,stale ceile mille ingle inkle
+False,inlay,True,5,0,stale coral palay unlay inlay
+False,inrub,True,4,0,stale cordy burin inrub
+False,inset,True,4,0,stale cered motet inset
+False,intue,True,5,0,stale terne cotte untie intue
+False,inwit,False,5,1,stale cordy tutin infit infit
+False,irade,True,5,0,stale crane grade erade irade
+False,irate,False,5,0,stale trade crate grate prate
+False,irony,False,5,0,stale cordy frory proxy grovy
+False,islot,True,4,0,stale trist visit islot
+False,issei,True,5,0,stale cered mosey wisen issei
+False,itcze,True,4,0,stale terne coude itcze
+False,iztle,True,4,0,stale title ceile iztle
+False,jabia,False,5,0,stale caroa banda gamba dabba
+False,jabul,True,5,0,stale coral manul babul jabul
+False,jacal,True,4,0,stale coral yacal jacal
+False,jagat,False,5,0,stale caroa tanan matax zayat
+False,jager,False,5,0,stale cered raker gager fager
+False,jalap,True,4,0,stale coral palay jalap
+False,jambo,False,5,0,stale caroa bando mambo zambo
+False,jasey,True,4,0,stale cered bases jasey
+False,jelab,False,5,0,stale cered legal belay melam
+False,jerez,False,5,0,stale cered herem verek bergy
+False,jerib,True,5,0,stale cered berri gerim jerib
+False,jingo,True,4,0,stale cordy broon jingo
+False,jinja,True,5,0,stale caroa pinda binna jinja
+False,jocum,True,4,0,stale cordy hocco jocum
+False,jokul,True,3,0,stale corol jokul
+False,joree,True,5,0,stale berne puree doree joree
+False,joshi,True,4,0,stale cordy bosun joshi
+False,jowly,False,5,0,stale could booly roily lowly
+False,jumba,True,5,0,stale caroa pinda gumma jumba
+False,jumbo,False,5,0,stale cordy broon gubbo humbo
+False,jumma,True,5,0,stale caroa pinda gumma jumma
+False,jural,False,5,0,stale coral lural dural mural
+False,jurat,True,5,0,stale caroa airan thrap jurat
+False,jutty,False,5,0,stale cordy tinty gutty putty
+False,kados,True,4,0,stale caroa basos kados
+False,kaiwi,False,5,0,stale caroa bandy maqui pappi
+False,kakke,False,5,0,stale carve bande gagee maize
+False,kalon,True,5,0,stale coral baloo galop kalon
+False,kamao,True,4,0,stale caroa bando kamao
+False,kaneh,False,5,0,stale cered baken manei ganef
+False,kapai,False,5,0,stale caroa bahan mapau papaw
+False,kashi,True,4,0,stale caroa basis kashi
+False,katar,True,5,0,stale caroa rabat takar katar
+False,kayak,True,5,0,stale caroa bahan mapau kayak
+False,keech,True,4,0,stale cered beech keech
+False,keeve,False,5,0,stale berne geode heeze feeze
+False,keita,True,5,0,stale cered teman batta keita
+False,kelek,False,5,0,stale cered level behen kelep
+False,ketty,False,5,0,stale cered temin betty petty
+False,kevel,False,5,0,stale cered level nevel bevel
+False,keyed,False,5,0,stale cered bebed feued vexed
+False,khair,True,4,0,stale crain apaid khair
+False,khaja,True,5,0,stale crain bhava dhava khaja
+False,khass,True,5,0,stale crass amass kvass khass
+False,khula,False,5,0,stale caroa bulla inula uvula
+False,kiack,True,4,0,stale crain huaca kiack
+False,killy,True,4,0,stale could billy killy
+False,kishy,True,5,0,stale cordy mussy pisky kishy
+False,kiswa,False,5,1,stale caroa wisha disna wisha
+False,kiyas,True,5,0,stale caroa assis dinus kiyas
+False,klops,True,5,0,stale cross goods pilus klops
+False,knape,True,5,0,stale crane enage knave knape
+False,knark,True,4,0,stale crain ruana knark
+False,knead,True,4,0,stale cered adead knead
+False,kneed,True,4,0,stale cered ended kneed
+False,kneel,True,5,0,stale cered expel wheel kneel
+False,knell,False,5,1,stale cered whelp quell quell
+False,knoll,False,5,0,stale could ovolo broll whill
+False,knyaz,True,5,0,stale caroa aiwan unhad knyaz
+False,kodak,False,5,0,stale caroa boody nomad dadap
+False,kohua,False,5,0,stale caroa banda gooma poppa
+False,koine,False,5,0,stale berne chine dwine opine
+False,kokil,True,4,0,stale corol jokul kokil
+False,koppa,False,5,0,stale caroa banda gooma poppa
+False,kotal,False,5,0,stale coral total dotal notal
+False,krama,False,5,0,stale crain braxy grama drama
+False,kraut,True,5,0,stale crain trady graft kraut
+False,kreis,True,4,0,stale cered press kreis
+False,krone,False,5,0,stale berne crone prone irone
+False,kubba,False,5,0,stale caroa pinda gumma qubba
+False,kugel,False,5,0,stale cered monel gibel ouzel
+False,kusam,True,5,0,stale caroa assis unsad kusam
+False,kusti,True,5,0,stale curst tutty justo kusti
+False,laeti,True,4,0,stale cered theat laeti
+False,lagan,True,5,0,stale coral palay lauan lagan
+False,laigh,False,5,0,stale coral palma laund lairy
+False,lakie,False,5,0,stale carve bande galee flipe
+False,lamby,False,5,0,stale coral palma lamin lammy
+False,lanaz,True,5,0,stale coral palay lauan lanaz
+False,lance,True,3,0,stale carve lance
+False,langi,True,5,0,stale coral palma laund langi
+False,lanky,False,5,0,stale coral palma laund langi
+False,large,True,3,0,stale carve large
+False,larin,True,5,0,stale coral larva larid larin
+False,latex,True,4,0,stale cered laten latex
+False,latro,True,4,0,stale coral allot latro
+False,lauan,True,4,0,stale coral palay lauan
+False,laund,True,4,0,stale coral palma laund
+False,laxly,True,4,0,stale caroa bally laxly
+False,layne,True,5,0,stale carve bande laine layne
+False,lazar,True,4,0,stale coral urlar lazar
+False,leach,True,3,0,stale cered leach
+False,leaky,True,5,0,stale cered legal leavy leaky
+False,leant,True,3,0,stale teaey leant
+False,leash,True,3,0,stale crass leash
+False,least,True,2,0,stale least
+False,ledgy,True,4,0,stale cered ledol ledgy
+False,legal,True,3,0,stale cered legal
+False,leges,True,4,0,stale cered mesem leges
+False,lehua,False,5,0,stale cered legal lemma lexia
+False,lemur,True,5,0,stale cered reoil leery lemur
+False,lenth,True,5,0,stale tetel certy lento lenth
+False,letup,True,4,0,stale tetel cetin letup
+False,leuch,True,4,0,stale cered melic leuch
+False,levee,True,4,0,stale clone belee levee
+False,liana,True,4,0,stale crain plang liana
+False,liber,False,5,0,stale cered moler liner liver
+False,lichi,True,4,0,stale corol bilic lichi
+False,lifer,False,5,0,stale cered moler liner liver
+False,lifey,True,5,0,stale cered monel kiley lifey
+False,limby,True,5,0,stale corol plumy milky limby
+False,limmu,True,4,0,stale corol plumy limmu
+False,lingo,True,5,0,stale corol blown lindo lingo
+False,linin,True,4,0,stale corol plumy linin
+False,linon,True,4,0,stale corol pylon linon
+False,lithe,True,4,0,stale tilde clote lithe
+False,liver,True,5,0,stale cered moler liner liver
+False,loath,True,4,0,stale trail claut loath
+False,locus,True,3,0,stale cross locus
+False,logic,True,4,0,stale corol lochy logic
+False,logos,True,4,0,stale cross polos logos
+False,longa,True,4,0,stale coral palma longa
+False,loopy,True,5,0,stale corol boldo loony loopy
+False,lotic,True,4,0,stale corol tolyl lotic
+False,lotus,True,4,0,stale trist lusty lotus
+False,loxic,True,5,0,stale corol lochy logic loxic
+False,lumpy,True,4,0,stale corol plumy lumpy
+False,lupis,True,5,0,stale cross pilus lupus lupis
+False,lusty,True,3,0,stale trist lusty
+False,lysin,False,5,1,stale cross fusil lysis lysis
+False,lytta,True,4,0,stale coral talma lytta
+False,macco,True,4,0,stale caroa banco macco
+False,mafic,False,5,0,stale caroa manic magic mazic
+False,mains,True,5,0,stale caroa basis gains mains
+False,maint,True,5,0,stale caroa tanti matin maint
+False,maire,False,5,0,stale carve bagre haire vaire
+False,major,False,5,0,stale caroa radon payor gagor
+False,malic,True,4,0,stale coral lacca malic
+False,mango,True,4,0,stale caroa bando mango
+False,manna,False,5,0,stale caroa banda ganga mania
+False,manse,True,4,0,stale carse masse manse
+False,manso,True,4,0,stale caroa basso manso
+False,maple,False,5,0,stale cable dalle wanle hazle
+False,marid,True,4,0,stale caroa bardy marid
+False,masha,True,4,0,stale caroa massa masha
+False,masty,True,4,0,stale carat tatta masty
+False,match,False,5,0,stale caroa tacit hatch datch
+False,matin,True,4,0,stale caroa tanti matin
+False,matsu,True,5,0,stale carat tatta patio matsu
+False,matta,False,5,0,stale caroa tania batta patta
+False,matti,True,4,0,stale caroa tanti matti
+False,mazic,True,5,0,stale caroa manic magic mazic
+False,mecon,True,4,0,stale cered begin mecon
+False,medic,True,4,0,stale cered bedin medic
+False,medio,True,4,0,stale cered bedin medio
+False,melos,True,4,0,stale cered lessn melos
+False,mense,True,4,0,stale berne cense mense
+False,mercy,True,3,0,stale cered mercy
+False,mergh,True,5,0,stale cered berri germy mergh
+False,mesad,True,3,0,stale cered mesad
+False,mesne,True,3,0,stale berne mesne
+False,meson,True,4,0,stale cered messy meson
+False,messe,True,3,0,stale berne messe
+False,metad,True,4,0,stale cered tepid metad
+False,metra,True,5,0,stale cered retan tetra metra
+False,mewer,True,4,0,stale cered repen mewer
+False,mezzo,True,5,0,stale cered begin hempy mezzo
+False,miaow,False,5,0,stale crain bhava kiaki diamb
+False,miasm,True,5,0,stale crass guasa phasm miasm
+False,midgy,True,5,0,stale cordy dunny diddy midgy
+False,milty,True,4,0,stale corol tilty milty
+False,mimeo,True,4,0,stale cered money mimeo
+False,miner,False,5,0,stale cered roker guyer mimer
+False,minus,True,5,0,stale cordy bussu nisus minus
+False,miqra,True,4,0,stale caroa prima miqra
+False,mirid,True,4,0,stale cordy murid mirid
+False,missy,True,4,0,stale cordy mussy missy
+False,mitra,True,4,0,stale caroa tinta mitra
+False,mixen,True,5,0,stale cered money numen mixen
+False,mohar,False,5,0,stale caroa aroar boyar jowar
+False,moler,True,3,0,stale cered moler
+False,monad,True,5,0,stale caroa boody nomad monad
+False,monas,False,5,0,stale caroa assis psoas wokas
+False,monny,False,5,0,stale cordy boomy mommy moggy
+False,mooch,False,5,0,stale cordy hocco pooch hooch
+False,moorn,True,4,0,stale cordy bourn moorn
+False,moory,True,4,0,stale cordy roomy moory
+False,moost,True,4,0,stale curst boost moost
+False,moper,True,5,0,stale cered roker boyer moper
+False,moray,True,5,0,stale caroa boron dorad moray
+False,morel,True,3,0,stale cered morel
+False,morne,True,3,0,stale berne morne
+False,moroc,True,5,0,stale cordy porch roric moroc
+False,moste,True,3,0,stale terse moste
+False,motet,True,4,0,stale cered token motet
+False,motey,True,5,0,stale cered token motet motey
+False,mothy,True,5,0,stale cordy totty bothy mothy
+False,motte,True,4,0,stale terne cotte motte
+False,mouls,True,3,0,stale criss mouls
+False,mouly,True,3,0,stale could mouly
+False,mount,False,5,0,stale cordy tomin month notum
+False,mourn,True,4,0,stale cordy bourn mourn
+False,movie,False,5,0,stale berne coude momme pogge
+False,mowth,False,5,0,stale cordy tomin motto mouth
+False,mucky,True,4,0,stale cordy bucky mucky
+False,mudir,True,4,0,stale cordy druid mudir
+False,muggy,True,5,0,stale cordy pygmy minim muggy
+False,munch,True,4,0,stale cordy mucic munch
+False,murex,True,5,0,stale cered borer pyrex murex
+False,murly,True,5,0,stale could bully gumly murly
+False,murva,False,5,0,stale caroa birma murga murra
+False,musal,True,4,0,stale casal ursal musal
+False,mutch,True,5,0,stale cordy tutin hutch mutch
+False,nagor,True,5,0,stale caroa radon manor nagor
+False,naish,True,4,0,stale caroa basis naish
+False,namda,True,4,0,stale caroa banda namda
+False,namer,False,5,0,stale cered raker gager haver
+False,nanes,True,5,0,stale cered bases manes nanes
+False,nasab,True,5,0,stale caroa massa pasan nasab
+False,nasal,True,5,0,stale casal basal vasal nasal
+False,nawab,True,5,0,stale caroa bahan nabak nawab
+False,neddy,True,4,0,stale cered bedin neddy
+False,neele,True,5,0,stale ceile belle perle neele
+False,neffy,True,5,0,stale cered begin penny neffy
+False,neger,True,4,0,stale cered repen neger
+False,neist,True,4,0,stale cered besit neist
+False,neper,True,4,0,stale cered repen neper
+False,nesty,False,5,0,stale cered besit testy yesty
+False,nexum,True,5,0,stale cered begin penny nexum
+False,nexus,False,5,0,stale cered messy penis negus
+False,nicky,True,5,0,stale cordy bucky picky nicky
+False,nidor,True,4,0,stale cordy brood nidor
+False,nidus,True,4,0,stale cordy dinus nidus
+False,nifle,False,5,0,stale ceile mille didle pikle
+False,ninon,True,5,0,stale cordy broon onion ninon
+False,nisse,True,4,0,stale berne cosse nisse
+False,nitro,False,5,0,stale cordy troot rutin jitro
+False,noble,False,5,0,stale ceile duole bogle roble
+False,noded,True,4,0,stale cered boned noded
+False,noisy,False,5,0,stale cordy bossy goosy housy
+False,nondo,True,4,0,stale cordy hondo nondo
+False,nonya,True,5,0,stale caroa banda ponga nonya
+False,nonyl,False,5,0,stale corol jokul bozal kovil
+False,noose,True,4,0,stale berne cosse noose
+False,noria,True,5,0,stale caroa birma doria noria
+False,notan,True,4,0,stale caroa towan notan
+False,noted,False,5,0,stale cered tided outed moted
+False,nowed,True,5,0,stale cered boned noded nowed
+False,noxal,False,5,0,stale coral monal nogal nopal
+False,nubia,True,5,0,stale caroa pinda quina nubia
+False,nurly,False,5,0,stale could bully gumly fully
+False,nursy,True,5,0,stale cordy birsy pursy nursy
+False,nymil,True,5,0,stale corol pugil vigil nymil
+False,oasal,False,5,0,stale casal basal vasal nasal
+False,oasis,True,4,0,stale caroa basso oasis
+False,oaten,False,5,0,stale cered taken paten eaten
+False,ocque,True,4,0,stale berne coude ocque
+False,octan,True,4,0,stale caroa actin octan
+False,oddly,False,5,0,stale could broll ovolo dilli
+False,odeon,True,3,0,stale cered odeon
+False,odoom,True,4,0,stale cordy dhoon odoom
+False,oecus,True,4,0,stale cered mesic oecus
+False,oenin,False,5,0,stale cered begin hemin pekin
+False,offer,True,4,0,stale cered roker offer
+False,ogmic,False,5,0,stale cordy broon hucho ophic
+False,okapi,True,5,0,stale crain bhava kiaki okapi
+False,oleic,True,4,0,stale cered pleck oleic
+False,olive,False,5,0,stale clone glide blibe flipe
+False,omber,False,5,1,stale cered roker offer offer
+False,optic,True,4,0,stale cordy tutin optic
+False,orant,False,5,0,stale crain trant brant grant
+False,orgic,True,5,0,stale cordy orcin orbic orgic
+False,ornis,True,5,0,stale cordy broon frisk ornis
+False,ortet,True,4,0,stale cered token ortet
+False,ortho,True,4,0,stale cordy troot ortho
+False,osela,True,3,0,stale cella osela
+False,osmic,True,5,0,stale cordy bucko oscin osmic
+False,osmin,True,5,0,stale cordy broon oisin osmin
+False,ounce,True,4,0,stale berne conin ounce
+False,outdo,True,3,0,stale cordy outdo
+False,outen,False,5,1,stale cered token often often
+False,outly,True,4,0,stale trill cutty outly
+False,ouzel,True,4,0,stale cered monel ouzel
+False,ovism,True,5,0,stale cordy broon husho ovism
+False,owser,True,5,0,stale cered riser noser owser
+False,padle,True,4,0,stale cable dalle padle
+False,pagan,False,5,1,stale caroa bahan pavan pavan
+False,pager,False,5,0,stale cered raker gager fager
+False,pahmi,False,5,0,stale caroa bandy maqui iambi
+False,pally,True,5,0,stale caroa bally wally pally
+False,panda,True,4,0,stale caroa banda panda
+False,panne,False,5,0,stale carve bande gange zanze
+False,panto,True,5,0,stale caroa bando manto panto
+False,pants,True,5,0,stale carat tatta masty pants
+False,pappy,False,5,0,stale caroa bandy gaumy yappy
+False,parah,False,5,0,stale caroa barad yaray param
+False,param,True,5,0,stale caroa barad yaray param
+False,parch,True,4,0,stale caroa baric parch
+False,parky,False,5,0,stale caroa bardy farmy parry
+False,parma,True,4,0,stale caroa baria parma
+False,parto,True,4,0,stale caroa tardy parto
+False,party,True,5,0,stale caroa tarin barth party
+False,pasha,True,4,0,stale caroa massa pasha
+False,pater,False,5,0,stale cered tater rater mater
+False,patly,True,5,0,stale carat tally fatly patly
+False,patta,True,5,0,stale caroa tania batta patta
+False,pawer,False,5,0,stale cered raker gager haver
+False,payer,False,5,0,stale cered raker gager haver
+False,peace,True,4,0,stale crane apace peace
+False,peasy,True,3,0,stale cered peasy
+False,peaty,True,4,0,stale teaey featy peaty
+False,pedro,False,5,0,stale cered bedin redox vedro
+False,pedum,True,5,0,stale cered bedin hedgy pedum
+False,peepy,True,5,0,stale cered beefy weeny peepy
+False,peeve,False,5,0,stale berne geode heeze feeze
+False,pelon,True,3,0,stale cered pelon
+False,penal,True,4,0,stale cered legal penal
+False,peony,True,5,0,stale cered begin penny peony
+False,perdu,True,3,0,stale cered perdu
+False,peril,True,3,0,stale cered peril
+False,perty,True,4,0,stale cered perit perty
+False,pewee,True,5,0,stale berne geode heeze pewee
+False,phare,True,4,0,stale crane whare phare
+False,phase,True,4,0,stale cease prase phase
+False,phono,True,4,0,stale cordy broon phono
+False,phyla,False,5,0,stale caroa bulla viola dupla
+False,piano,False,5,0,stale crain bhang anana viand
+False,pichi,True,4,0,stale cordy mucic pichi
+False,pidan,True,4,0,stale caroa aiwan pidan
+False,piezo,True,4,0,stale cered pheon piezo
+False,pikel,True,5,0,stale cered monel gibel pikel
+False,pinch,False,5,0,stale cordy mucic kinch hinch
+False,pinda,True,3,0,stale caroa pinda
+False,pinon,False,5,0,stale cordy broon onion ninon
+False,pious,True,5,0,stale cordy broon myops pious
+False,pishu,True,4,0,stale cordy bussu pishu
+False,place,True,5,0,stale blade flane glare place
+False,plage,True,5,0,stale blade flane glare plage
+False,plate,False,5,0,stale trade alate blate elate
+False,platy,True,4,0,stale trail claut platy
+False,plaud,True,4,0,stale crain blady plaud
+False,pleat,True,4,0,stale cered theat pleat
+False,pleck,True,3,0,stale cered pleck
+False,plier,False,5,0,stale cered moler liner flier
+False,plomb,False,5,0,stale corol blown globy uloid
+False,plote,True,4,0,stale tilde clote plote
+False,pluck,False,5,0,stale corol bilic lunch gluck
+False,plyer,False,5,0,stale cered moler liner uller
+False,pobby,False,5,0,stale cordy boomy gobby nobby
+False,pocky,True,3,0,stale cordy pocky
+False,polka,True,4,0,stale coral palma polka
+False,polyp,True,5,0,stale corol goldy yolky polyp
+False,poney,True,4,0,stale cered money poney
+False,pored,True,3,0,stale cered pored
+False,poros,True,3,0,stale cordy poros
+False,porus,True,4,0,stale cordy poros porus
+False,posey,True,5,0,stale cered mosey nosey posey
+False,potto,True,5,0,stale cordy tomin bouto potto
+False,poulp,True,5,0,stale could mouly loulu poulp
+False,pouty,False,5,0,stale cordy totty booty gouty
+False,poyou,True,5,0,stale cordy yogin boomy poyou
+False,praam,True,5,0,stale crain braxy grama praam
+False,prase,True,3,0,stale cease prase
+False,price,True,4,0,stale berne crore price
+False,prick,True,5,0,stale cordy brick wrick prick
+False,pridy,True,4,0,stale cordy rindy pridy
+False,prill,True,4,0,stale could billy prill
+False,prime,True,5,0,stale berne crore grume prime
+False,primy,True,5,0,stale cordy rhymy grimy primy
+False,prine,True,5,0,stale berne crone urine prine
+False,print,True,5,0,stale cordy thirt fritt print
+False,privy,False,5,0,stale cordy rhymy briny gripy
+False,prote,True,5,0,stale terne cotte wrote prote
+False,proto,True,4,0,stale cordy troot proto
+False,prune,True,5,0,stale berne crone urine prune
+False,pshaw,True,4,0,stale caroa assis pshaw
+False,pubic,True,4,0,stale cordy mucic pubic
+False,pudgy,True,5,0,stale cordy dunny muddy pudgy
+False,puffy,False,5,0,stale cordy pygmy pinny puppy
+False,puggy,True,5,0,stale cordy pygmy piggy puggy
+False,puker,True,5,0,stale cered roker hiker puker
+False,pukka,True,5,0,stale caroa pinda phyma pukka
+False,punty,True,5,0,stale cordy tinty bunty punty
+False,purdy,True,3,0,stale cordy purdy
+False,purer,True,5,0,stale cered borer firer purer
+False,putty,True,5,0,stale cordy tinty gutty putty
+False,pyche,True,5,0,stale berne coude miche pyche
+False,pylic,False,5,1,stale corol bilic xylic xylic
+False,pyxie,True,4,0,stale berne coude pyxie
+False,quake,True,5,0,stale crane adage buaze quake
+False,quaky,True,5,0,stale crain bhava woady quaky
+False,quash,True,4,0,stale crass guasa quash
+False,quata,True,4,0,stale crain tuath quata
+False,quave,False,5,0,stale crane adage buaze quake
+False,queer,False,5,0,stale cered green emeer wheer
+False,queme,False,5,0,stale berne cheve oxeye queue
+False,query,True,5,0,stale cered grein ewery query
+False,quila,True,4,0,stale caroa bulla quila
+False,quill,True,4,0,stale could bully quill
+False,quink,True,5,0,stale cordy humin nunni quink
+False,quirt,True,4,0,stale cordy thirt quirt
+False,quits,True,5,0,stale curst tutty justo quits
+False,rabic,True,3,0,stale caroa rabic
+False,radon,True,3,0,stale caroa radon
+False,raffe,False,5,0,stale carve bagre razee ramie
+False,ralph,False,5,0,stale coral laura baldy malik
+False,ramal,True,5,0,stale coral urnal riyal ramal
+False,ramet,True,4,0,stale cered tater ramet
+False,rammy,True,4,0,stale caroa ranid rammy
+False,rance,True,4,0,stale carve nacre rance
+False,ranid,True,3,0,stale caroa ranid
+False,ranty,True,5,0,stale caroa rakit ratty ranty
+False,raphe,False,5,0,stale carve bagre razee ramie
+False,raspy,True,5,0,stale caroa basis raser raspy
+False,rater,True,4,0,stale cered tater rater
+False,rauli,True,4,0,stale caroa rally rauli
+False,raupo,False,5,0,stale caroa bando haori razoo
+False,ravel,True,5,0,stale cered laker lapel ravel
+False,raver,False,5,0,stale cered raker raper rager
+False,rayon,True,4,0,stale caroa radon rayon
+False,react,True,5,0,stale teaey beant peart react
+False,reasy,True,4,0,stale cered reask reasy
+False,rebeg,False,5,0,stale cered repen remex rever
+False,rebia,True,5,0,stale cered refan regma rebia
+False,rebid,True,4,0,stale cered redid rebid
+False,recon,True,4,0,stale cered reccy recon
+False,recto,True,5,0,stale cered retin recut recto
+False,reddy,False,5,0,stale cered bedin redox redux
+False,redia,True,4,0,stale cered redan redia
+False,redry,False,5,0,stale cered bedin redox redux
+False,redue,True,4,0,stale berne cedre redue
+False,reeky,False,5,1,stale cered beery reefy reefy
+False,reesk,True,3,0,stale cered reesk
+False,refly,True,4,0,stale cered reply refly
+False,reges,True,4,0,stale cered renes reges
+False,regia,True,5,0,stale cered refan regma regia
+False,relax,False,5,1,stale cered belar relap relap
+False,relay,False,5,1,stale cered belar relap relap
+False,renet,True,4,0,stale cered repen renet
+False,renew,True,5,0,stale cered repen reneg renew
+False,repel,True,4,0,stale cered level repel
+False,rerub,True,5,0,stale cered berri rerob rerub
+False,rerun,True,4,0,stale cered berri rerun
+False,resay,False,5,2,stale cered resaw resaw resaw
+False,resow,True,5,0,stale cered resin resup resow
+False,retag,True,5,0,stale cered retan retax retag
+False,retch,True,4,0,stale cered retin retch
+False,retip,True,5,0,stale cered temin refit retip
+False,revel,True,4,0,stale cered level revel
+False,revet,False,5,0,stale cered repen rewet reget
+False,rhamn,True,3,0,stale crain rhamn
+False,rheum,True,5,0,stale cered grein ewery rheum
+False,ricer,True,3,0,stale cered ricer
+False,riden,True,4,0,stale cered boden riden
+False,riley,True,4,0,stale cered moler riley
+False,ripen,True,4,0,stale cered roker ripen
+False,river,False,5,0,stale cered roker rimer riper
+False,roach,True,5,0,stale crain acara ruach roach
+False,rogan,False,5,1,stale caroa aroar rowan rowan
+False,rohan,False,5,1,stale caroa aroar rowan rowan
+False,roily,True,4,0,stale could booly roily
+False,romal,True,4,0,stale coral royal romal
+False,rompu,False,5,0,stale cordy bourn robur rozum
+False,ronde,True,4,0,stale berne ringe ronde
+False,roofy,True,5,0,stale cordy roomy rooky roofy
+False,roper,True,5,0,stale cered roker rower roper
+False,roral,False,5,0,stale coral boral loral poral
+False,rotch,True,4,0,stale cordy rotor rotch
+False,rouky,False,5,0,stale cordy roomy rougy roupy
+False,route,True,4,0,stale terne cotte route
+False,rover,False,5,0,stale cered roker rower roper
+False,rowdy,True,3,0,stale cordy rowdy
+False,ruble,True,5,0,stale ceile duole bugle ruble
+False,ruddy,True,4,0,stale cordy rindy ruddy
+False,ruler,False,5,0,stale cered moler uller puler
+False,runic,True,5,0,stale cordy brick ricin runic
+False,rusma,True,4,0,stale caroa kisra rusma
+False,saber,False,5,0,stale seron sweer saker saver
+False,sadly,True,3,0,stale sarsa sadly
+False,saker,True,4,0,stale seron sweer saker
+False,salep,True,4,0,stale seral sleep salep
+False,salic,True,5,0,stale salal salon salix salic
+False,sally,False,5,0,stale sarsa sadly saily sably
+False,salty,False,5,0,stale salal salon salic salta
+False,saman,True,5,0,stale saron sasin sapan saman
+False,samen,False,5,0,stale seron sheen safen sazen
+False,sappy,False,5,0,stale saron sadic sammy savvy
+False,sarip,False,5,1,stale saron sarra sarif sarif
+False,sarus,True,5,0,stale saron sarra sarif sarus
+False,sassy,False,5,0,stale saron sadic sammy savvy
+False,sauld,True,4,0,stale sarsa sadly sauld
+False,saute,True,4,0,stale strae tatie saute
+False,sauve,False,5,1,stale scrae sahme sadhe sahme
+False,saver,True,5,0,stale seron sweer saker saver
+False,sawah,False,5,0,stale saron sadic sammy saugh
+False,sawer,False,5,0,stale seron sweer saber saver
+False,scaff,True,5,0,stale scarn scaup scads scaff
+False,scamp,True,4,0,stale scarn scaup scamp
+False,scarf,True,5,0,stale scarn scarp scary scarf
+False,scary,True,4,0,stale scarn scarp scary
+False,scaul,True,3,0,stale slain scaul
+False,scaur,False,5,0,stale scarn scads scamp scary
+False,scawd,True,5,0,stale scarn scaup scads scawd
+False,sceat,True,5,0,stale seron sheet sweat sceat
+False,scena,True,4,0,stale seron snead scena
+False,schwa,True,4,0,stale saron sifac schwa
+False,sclaw,True,5,0,stale salal solan splay sclaw
+False,scler,False,5,0,stale seron sleer sluer siper
+False,sclim,True,4,0,stale solon silyl sclim
+False,scone,True,3,0,stale seine scone
+False,scoon,True,3,0,stale scrin scoon
+False,scopa,True,4,0,stale saron scoad scopa
+False,scour,True,3,0,stale scrin scour
+False,scowl,True,5,0,stale solon slorp slosh scowl
+False,scrae,True,2,0,stale scrae
+False,scrat,True,3,0,stale saron scrat
+False,scray,False,5,0,stale saron scrap scram scraw
+False,scrob,False,5,0,stale scrin scrod scroo scrog
+False,scruf,False,5,0,stale scrin scrod scrum scrub
+False,scull,True,2,0,stale scull
+False,seavy,True,4,0,stale scarn seamy seavy
+False,secos,False,5,2,stale seron sekos sekos sekos
+False,seech,True,5,0,stale seron sewed seepy seech
+False,seedy,False,5,0,stale seron sewed sedgy seepy
+False,segue,True,4,0,stale seine serge segue
+False,sella,True,2,0,stale sella
+False,selly,True,2,0,stale selly
+False,sence,True,4,0,stale seine serge sence
+False,sepad,True,3,0,stale seron sepad
+False,sepic,True,4,0,stale seron sewed sepic
+False,sepoy,True,4,0,stale seron sekos sepoy
+False,sequa,False,5,0,stale seron sepad sesma sepia
+False,serab,False,5,0,stale seron serra seraw serau
+False,seral,True,2,0,stale seral
+False,serif,False,5,0,stale seron serry sereh serum
+False,serta,True,3,0,stale seron serta
+False,sesma,True,4,0,stale seron sepad sesma
+False,sesti,True,4,0,stale seron seity sesti
+False,setal,True,2,0,stale setal
+False,seton,True,3,0,stale seron seton
+False,sexly,True,3,0,stale selly sexly
+False,sfoot,False,5,0,stale scrin shott spout shoot
+False,shaft,True,4,0,stale scant spart shaft
+False,shako,False,5,0,stale scarn swamp shady shahi
+False,shaky,True,5,0,stale scarn swamp shady shaky
+False,shape,True,4,0,stale spane scape shape
+False,shark,True,5,0,stale scarn sharp shard shark
+False,shawy,False,5,0,stale scarn swamp shady shaky
+False,sheik,True,5,0,stale seron skeed speck sheik
+False,sheld,True,3,0,stale selly sheld
+False,shell,True,5,0,stale selly skell spell shell
+False,shiel,False,5,0,stale seron sleep silex spiel
+False,shirl,True,4,0,stale solon slish shirl
+False,shirr,True,3,0,stale scrin shirr
+False,shivy,True,5,0,stale scrin shiko shish shivy
+False,shoji,False,5,0,stale scrin shiko shooi shogi
+False,shole,True,4,0,stale sidle spole shole
+False,shoot,True,5,0,stale scrin shott shout shoot
+False,shore,True,5,0,stale seine spode scoke shore
+False,shree,True,4,0,stale seine scree shree
+False,shrew,True,4,0,stale seron shred shrew
+False,shrog,True,5,0,stale scrin sorus shood shrog
+False,shrug,False,5,0,stale scrin sorus syrup shrub
+False,shuba,True,4,0,stale saron sifac shuba
+False,sider,False,5,0,stale seron sheer spier siver
+False,sieve,True,4,0,stale seine siege sieve
+False,sight,True,4,0,stale scrin shift sight
+False,sigma,True,4,0,stale saron sifac sigma
+False,silty,True,4,0,stale sotol sluit silty
+False,silyl,True,3,0,stale solon silyl
+False,sinew,True,5,0,stale seron shend sneer sinew
+False,sithe,True,4,0,stale snite sotie sithe
+False,sixth,True,5,0,stale scrin shift sidth sixth
+False,sixty,False,5,0,stale scrin shift sitio sidth
+False,sizar,False,5,1,stale saron sikar simar sikar
+False,sized,False,5,0,stale seron skeed spied sided
+False,skair,False,5,0,stale scarn shady swami spaik
+False,skate,True,5,0,stale state spate shade skate
+False,skean,True,5,0,stale seron sheen spean skean
+False,skeer,False,5,0,stale seron sheer sweer speer
+False,skeif,False,5,0,stale seron skeed skemp skewy
+False,skice,False,5,0,stale seine shide spike skime
+False,skill,False,5,0,stale scull shill spill swill
+False,skirl,False,5,1,stale solon slish swirl swirl
+False,skirp,False,5,0,stale scrin shirr swird spiry
+False,skirt,False,5,1,stale scrin shirt spirt spirt
+False,skulp,True,5,0,stale scull souly skulk skulp
+False,skunk,False,5,0,stale scrin sonny spung spunk
+False,skuse,False,5,0,stale seine spode surge scuse
+False,skyre,True,5,0,stale seine spode surge skyre
+False,slamp,True,4,0,stale slain slash slamp
+False,slave,False,5,0,stale slane slare slape slake
+False,slent,True,3,0,stale sleet slent
+False,slept,True,4,0,stale sleet slent slept
+False,slite,True,2,0,stale slite
+False,sloan,True,3,0,stale salal sloan
+False,slock,False,5,0,stale solon slorp slosh sloyd
+False,slone,True,2,0,stale slone
+False,sloom,True,4,0,stale solon sloop sloom
+False,sloop,True,3,0,stale solon sloop
+False,slopy,True,5,0,stale solon slorp slops slopy
+False,slour,False,5,0,stale solon slorp slosh sloyd
+False,smack,False,5,0,stale scarn spack swack shack
+False,smalt,True,5,0,stale scalt spalt shalt smalt
+False,smarm,False,5,0,stale scarn sharp sward soary
+False,smart,False,5,1,stale scant spart swart swart
+False,smash,False,5,0,stale scarn swamp smaik smalm
+False,smile,True,5,0,stale sidle spile swile smile
+False,smock,False,5,0,stale scrin shuck spick shock
+False,smoky,False,5,1,stale scrin shood spoky spoky
+False,smolt,True,4,0,stale stilt scull smolt
+False,smore,False,5,0,stale seine spode scoke shore
+False,smuse,False,5,0,stale seine spode surge scuse
+False,smyth,True,5,0,stale scrin shott south smyth
+False,snaps,False,5,0,stale scarn spann snafu snapy
+False,snapy,True,5,0,stale scarn spann snafu snapy
+False,sneap,True,5,0,stale seron snead sneak sneap
+False,snick,True,3,0,stale scrin snick
+False,snout,True,4,0,stale scrin shott snout
+False,snowy,True,4,0,stale scrin sonny snowy
+False,snurl,True,4,0,stale solon slink snurl
+False,socle,True,5,0,stale sidle spole sowle socle
+False,sodic,True,4,0,stale scrin socii sodic
+False,softy,True,4,0,stale scrin shott softy
+False,soken,True,4,0,stale seron sheen soken
+False,solan,True,3,0,stale salal solan
+False,solen,True,4,0,stale seron skeen solen
+False,sonic,True,3,0,stale scrin sonic
+False,sorra,True,4,0,stale saron sorva sorra
+False,sough,True,4,0,stale scrin shood sough
+False,sower,False,5,0,stale seron sheer sober soger
+False,sowse,False,5,0,stale seine spode soree souse
+False,spade,True,5,0,stale spane spare space spade
+False,spald,True,5,0,stale scala shaly spall spald
+False,spale,True,3,0,stale scale spale
+False,spall,True,4,0,stale scala shaly spall
+False,spalt,True,3,0,stale scalt spalt
+False,spave,False,5,0,stale spane spare space spade
+False,speak,True,4,0,stale seron skeed speak
+False,speal,True,5,0,stale seral sheal sweal speal
+False,spece,True,4,0,stale seine scree spece
+False,specs,False,5,0,stale seron skeed spewy speck
+False,spelt,True,5,0,stale tellt skeet swelt spelt
+False,spice,False,5,1,stale seine shide spike spike
+False,spiro,False,5,0,stale scrin shirr swird spiry
+False,split,True,4,0,stale sotol sluit split
+False,spoil,True,4,0,stale solon slorp spoil
+False,spong,True,4,0,stale scrin sonny spong
+False,spoof,False,5,0,stale scrin shood spoom spook
+False,spook,True,5,0,stale scrin shood spoom spook
+False,sprad,False,5,0,stale saron scrap shrap spray
+False,sprag,False,5,0,stale saron scrap shrap spray
+False,spret,True,3,0,stale seron spret
+False,sprig,True,5,0,stale scrin siris shrip sprig
+False,sprit,True,3,0,stale scrin sprit
+False,spumy,True,4,0,stale scrin shood spumy
+False,squab,False,5,0,stale saron sifac subah squaw
+False,squad,False,5,0,stale saron sifac subah squaw
+False,squam,False,5,0,stale saron sifac subah squaw
+False,sruti,False,5,0,stale scrin shirt sitio spirt
+False,stack,False,5,0,stale stain stays start staup
+False,stalk,True,3,0,stale stall stalk
+False,stare,True,3,0,stale stane stare
+False,stark,False,5,0,stale stain stays start stary
+False,state,False,5,0,stale stane stare stage stake
+False,stauk,False,5,0,stale stain stays start staup
+False,stchi,True,4,0,stale strid stion stchi
+False,stean,True,3,0,stale strad stean
+False,steer,True,4,0,stale seron stert steer
+False,stich,True,5,0,stale strid stion stith stich
+False,stick,False,5,0,stale strid stion stith stimy
+False,still,True,2,0,stale still
+False,stink,False,5,0,stale strid stion stint sting
+False,stion,True,3,0,stale strid stion
+False,stite,False,5,1,stale stine stipe stife stife
+False,stive,False,5,1,stale stine stipe stife stife
+False,stoat,True,4,0,stale stria satan stoat
+False,stoke,False,5,0,stale stine stere stude stope
+False,stone,True,3,0,stale stine stone
+False,stony,True,4,0,stale strid stoon stony
+False,stook,False,5,0,stale strid stoon stoop stoot
+False,storm,False,5,0,stale strid sturt story stork
+False,story,True,4,0,stale strid sturt story
+False,stoss,False,5,0,stale strid stoon stoup stogy
+False,stout,True,5,0,stale strid stoon stoup stout
+False,strap,False,5,0,stale stria strad stray stram
+False,strey,True,4,0,stale seron stret strey
+False,strit,True,3,0,stale strid strit
+False,strum,False,5,1,stale strid stroy struv struv
+False,strut,False,5,1,stale strid stroy struv struv
+False,stulm,True,4,0,stale still stylo stulm
+False,stunk,False,5,0,stale strid stoon stunt stung
+False,styan,True,4,0,stale stria satan styan
+False,style,True,5,0,stale stile stele stole style
+False,suber,True,5,0,stale seron sheer spier suber
+False,succi,True,4,0,stale scrin spick succi
+False,sugan,True,4,0,stale saron aiwan sugan
+False,sugar,True,4,0,stale saron sikar sugar
+False,sulea,True,5,0,stale seral sleep solea sulea
+False,sumac,True,4,0,stale saron sifac sumac
+False,sunny,True,4,0,stale scrin sonny sunny
+False,surat,True,5,0,stale saron scrat sprat surat
+False,surfy,False,5,0,stale scrin sorus syrup surgy
+False,surge,True,4,0,stale seine spode surge
+False,surgy,True,5,0,stale scrin sorus syrup surgy
+False,swage,False,5,0,stale spane scare shade suave
+False,swale,True,5,0,stale scale spale shale swale
+False,swang,True,5,0,stale scarn spann shank swang
+False,swego,True,5,0,stale seron skeed spewy swego
+False,swelp,False,5,0,stale selly sheld spelk skelp
+False,swept,True,4,0,stale seron sheet swept
+False,swift,True,4,0,stale scrin shift swift
+False,swimy,True,4,0,stale scrin shiko swimy
+False,swoop,True,5,0,stale scrin shood spoom swoop
+False,swosh,False,5,0,stale scrin shood sposh shush
+False,syrma,True,5,0,stale saron scrap surra syrma
+False,tabla,True,5,0,stale carat tatta taula tabla
+False,tabog,True,5,0,stale caroa tarot taboo tabog
+False,taboo,True,4,0,stale caroa tarot taboo
+False,tagua,True,4,0,stale caroa tania tagua
+False,tahil,True,4,0,stale coral datil tahil
+False,tahua,True,5,0,stale caroa tania tagua tahua
+False,taise,True,5,0,stale carse tasse tawse taise
+False,takin,True,4,0,stale caroa tanti takin
+False,takyr,True,4,0,stale caroa rakit takyr
+False,talak,True,4,0,stale coral allan talak
+False,taluk,True,5,0,stale coral talma talky taluk
+False,tamer,True,5,0,stale cered tater tayer tamer
+False,tanka,False,5,0,stale caroa tania tanga tanha
+False,tansy,True,5,0,stale carat tatta taxis tansy
+False,taper,False,5,0,stale cered tater tayer tamer
+False,taraf,False,5,1,stale caroa tarin tarau tarau
+False,tarot,True,3,0,stale caroa tarot
+False,tarse,True,3,0,stale carse tarse
+False,tasco,True,4,0,stale carat tacit tasco
+False,taste,True,3,0,stale carse taste
+False,tatie,True,3,0,stale carte tatie
+False,tatou,False,5,0,stale caroa tarot taxon taboo
+False,taupe,True,4,0,stale carte tatie taupe
+False,taver,False,5,0,stale cered tater tayer tamer
+False,tayir,True,5,0,stale caroa rakit tapir tayir
+False,tayra,True,4,0,stale caroa tania tayra
+False,teary,True,4,0,stale teaey teaty teary
+False,teens,True,4,0,stale cered teest teens
+False,teeny,True,4,0,stale cered teety teeny
+False,teind,True,4,0,stale cered tepid teind
+False,tejon,True,5,0,stale cered temin tenon tejon
+False,tepee,False,5,0,stale terne tedge tembe tekke
+False,tetch,True,5,0,stale cered tecon techy tetch
+False,tetel,True,2,0,stale tetel
+False,tetra,True,4,0,stale cered retan tetra
+False,tewit,True,4,0,stale cered temin tewit
+False,thank,True,5,0,stale crain twant thana thank
+False,thatn,True,3,0,stale crain thatn
+False,thawy,True,4,0,stale crain tuath thawy
+False,thisn,True,4,0,stale curst tossy thisn
+False,thoft,True,5,0,stale cordy timon thowt thoft
+False,thone,True,3,0,stale terne thone
+False,thoro,True,4,0,stale cordy troot thoro
+False,thowt,True,4,0,stale cordy timon thowt
+False,thram,True,5,0,stale caroa airan thrap thram
+False,threw,True,5,0,stale cered tirer tored threw
+False,thrip,True,4,0,stale cordy burin thrip
+False,throw,False,5,0,stale cordy turio troot throb
+False,thurm,True,4,0,stale cordy thirt thurm
+False,ticer,True,4,0,stale cered titer ticer
+False,ticky,True,4,0,stale cordy tutty ticky
+False,tidal,True,3,0,stale coral tidal
+False,tiger,False,5,0,stale cered token timer titer
+False,tikur,True,4,0,stale cordy thirt tikur
+False,tilde,True,2,0,stale tilde
+False,timbe,True,5,0,stale terne toque tithe timbe
+False,tiple,True,3,0,stale title tiple
+False,tippy,True,5,0,stale cordy tinty tibby tippy
+False,tirer,True,3,0,stale cered tirer
+False,tirve,True,4,0,stale terne torve tirve
+False,titer,True,5,0,stale cered token timer titer
+False,titty,True,4,0,stale cordy tinty titty
+False,tizzy,False,5,0,stale cordy tinty tibby tippy
+False,toise,True,3,0,stale terse toise
+False,toman,True,4,0,stale caroa towan toman
+False,tommy,True,4,0,stale cordy totty tommy
+False,tonal,True,4,0,stale coral total tonal
+False,toner,True,4,0,stale cered token toner
+False,tored,True,4,0,stale cered tired tored
+False,torse,True,3,0,stale terse torse
+False,touse,True,4,0,stale terse toise touse
+False,tousy,True,3,0,stale curst tousy
+False,tovar,True,5,0,stale caroa troat towan tovar
+False,towai,True,4,0,stale caroa towan towai
+False,towny,False,5,0,stale cordy totty tommy toppy
+False,toxin,False,5,2,stale cordy tomin tomin tomin
+False,trace,True,3,0,stale trade trace
+False,track,True,4,0,stale crain tract track
+False,trady,True,3,0,stale crain trady
+False,tragi,True,4,0,stale crain trait tragi
+False,trait,True,3,0,stale crain trait
+False,trama,False,5,1,stale crain trady tramp tramp
+False,trave,False,5,1,stale trade trace trame trade
+False,trock,True,4,0,stale cordy troot trock
+False,troll,True,4,0,stale trill trull troll
+False,tronc,True,5,0,stale cordy troot trock tronc
+False,trone,True,4,0,stale terne trine trone
+False,trull,True,3,0,stale trill trull
+False,trunk,True,5,0,stale cordy thirt trump trunk
+False,tryst,True,4,0,stale curst trist tryst
+False,tsubo,True,5,0,stale curst totty onkos tsubo
+False,tubby,True,5,0,stale cordy tinty thymy tubby
+False,tufty,True,4,0,stale cordy tinty tufty
+False,tugui,True,4,0,stale cordy tutin tugui
+False,tuism,True,4,0,stale curst tutty tuism
+False,tupik,True,5,0,stale cordy tutin tubig tupik
+False,turns,False,5,1,stale curst turus turps turps
+False,twalt,True,2,0,stale twalt
+False,tweag,True,5,0,stale cered theat tweak tweag
+False,tweeg,True,5,0,stale cered theet tween tweeg
+False,tweel,True,3,0,stale tetel tweel
+False,twice,False,5,0,stale terne toque tithe tydie
+False,twick,True,5,0,stale cordy tutin thick twick
+False,twire,True,4,0,stale terne titre twire
+False,tying,False,5,0,stale cordy zymin hying vying
+False,tylus,True,4,0,stale trist tolyl tylus
+False,udder,False,5,0,stale cered boden rider fuder
+False,udell,True,3,0,stale cered udell
+False,umbel,True,5,0,stale cered monel gymel umbel
+False,umble,True,5,0,stale ceile duole boule umble
+False,unamo,True,5,0,stale crain anana unadd unamo
+False,unapt,True,4,0,stale crain twant unapt
+False,unary,False,5,0,stale crain ruana unark unarm
+False,unbet,False,5,0,stale cered token innet unmet
+False,unbog,True,4,0,stale cordy broon unbog
+False,unboy,False,5,0,stale cordy boomy gibby upbuy
+False,uncoy,True,4,0,stale cordy bucky uncoy
+False,uncus,True,4,0,stale cordy mucic uncus
+False,undim,True,5,0,stale cordy undid undig undim
+False,undug,True,4,0,stale cordy undid undug
+False,unget,False,5,0,stale cered token innet unmet
+False,ungka,False,5,0,stale caroa pinda wunna ungum
+False,unhex,False,5,0,stale cered money inken unpeg
+False,unhid,True,5,0,stale cordy undid unbid unhid
+False,unify,True,5,0,stale cordy pygmy finny unify
+False,uninn,True,4,0,stale cordy humin uninn
+False,unite,True,5,0,stale terne cotte pinte unite
+False,unkin,True,5,0,stale cordy humin unpin unkin
+False,unlaw,True,5,0,stale coral palay bulak unlaw
+False,unmix,True,4,0,stale cordy humin unmix
+False,unode,True,4,0,stale berne conin unode
+False,unoil,True,4,0,stale corol broil unoil
+False,unred,True,5,0,stale cered pored wired unred
+False,unset,True,5,0,stale cered motet inset unset
+False,unson,True,4,0,stale cordy broon unson
+False,until,True,4,0,stale corol ticul until
+False,unwig,True,4,0,stale cordy humin unwig
+False,upbay,False,5,1,stale caroa aiwan upwax upwax
+False,upcry,True,4,0,stale cordy rucky upcry
+False,upper,False,5,0,stale cered roker guyer unmew
+False,upsun,True,5,0,stale cordy bussu unsun upsun
+False,upsup,True,5,0,stale cordy bussu unsun upsup
+False,uptie,True,5,0,stale terne cotte withe uptie
+False,urare,False,5,0,stale crane grade brake frame
+False,urase,True,5,0,stale cease prase frase urase
+False,urdee,False,5,0,stale berne crore grege drupe
+False,urent,True,5,0,stale cered treen frett urent
+False,urnae,True,5,0,stale carve afire arnee urnae
+False,ursal,True,3,0,stale casal ursal
+False,usher,True,4,0,stale cered riser usher
+False,usnea,False,5,0,stale cered bases askew aspen
+False,uster,True,5,0,stale cered roset titer uster
+False,usurp,True,5,0,stale cordy briss rufus usurp
+False,utile,True,2,0,stale utile
+False,uvver,False,5,0,stale cered roker guyer unmew
+False,vache,False,5,1,stale carve bache hache hache
+False,vagal,False,5,0,stale coral banal gayal halal
+False,vague,False,5,0,stale carve bande gazee gaffe
+False,vajra,True,5,0,stale caroa bajra daira vajra
+False,valet,False,5,0,stale cered laten palet galet
+False,value,True,5,0,stale carve galee belie value
+False,valve,True,4,0,stale carve halve valve
+False,vaned,False,5,0,stale cered baked waved dazed
+False,varan,False,5,0,stale caroa barad yaray param
+False,varna,False,5,0,stale caroa baria parma narra
+False,varve,False,5,0,stale carve warve barbe parge
+False,vasty,False,5,0,stale carat tatta masty wasty
+False,vaudy,False,5,0,stale caroa bandy daddy maidy
+False,veery,False,5,0,stale cered beery jeery peery
+False,veiny,False,5,0,stale cered begin penni zemni
+False,velal,True,4,0,stale cered legal velal
+False,velic,True,4,0,stale cered melic velic
+False,venin,False,5,0,stale cered begin hemin pekin
+False,venom,False,5,0,stale cered begin penny genom
+False,verek,True,4,0,stale cered herem verek
+False,verso,True,4,0,stale cered meros verso
+False,verve,False,5,0,stale berne merge eerie verre
+False,vetch,False,5,0,stale cered tecon metic fetch
+False,vinal,True,5,0,stale coral banal uinal vinal
+False,vinta,True,5,0,stale caroa tinta pinta vinta
+False,vireo,True,4,0,stale cered borer vireo
+False,viron,True,5,0,stale cordy boron huron viron
+False,vison,True,5,0,stale cordy broon unson vison
+False,votal,False,5,0,stale coral total dotal notal
+False,wader,True,5,0,stale cered daver fader wader
+False,wadna,True,4,0,stale caroa banda wadna
+False,wages,False,5,0,stale cered bases manes gapes
+False,wakes,False,5,0,stale cered bases manes gapes
+False,wakif,False,5,0,stale caroa bandy maqui hafiz
+False,wakon,True,5,0,stale caroa bahoo wagon wakon
+False,wamel,True,5,0,stale cered lamel hamel wamel
+False,waned,False,5,0,stale cered baked waved waged
+False,warch,False,5,0,stale caroa baric parch march
+False,warth,False,5,0,stale caroa tarin barth garth
+False,warty,False,5,0,stale caroa tarin barth party
+False,washy,False,5,0,stale caroa basis gassy dashy
+False,wauch,True,5,0,stale caroa manic bacca wauch
+False,wawah,True,5,0,stale caroa bahan hakam wawah
+False,weave,False,5,0,stale crane adage buaze whame
+False,weber,False,5,0,stale cered repen mewer hewer
+False,wecht,True,5,0,stale cered tecon pecht wecht
+False,weste,True,3,0,stale terse weste
+False,whalm,True,5,0,stale coaly duali whalp whalm
+False,whalp,True,4,0,stale coaly duali whalp
+False,wharf,True,5,0,stale crain bhara wharp wharf
+False,whart,True,4,0,stale crain tuart whart
+False,whauk,True,5,0,stale crain bhava whaup whauk
+False,wheam,True,4,0,stale cered paean wheam
+False,wheel,True,4,0,stale cered expel wheel
+False,wheki,True,4,0,stale cered pheon wheki
+False,whewl,True,4,0,stale cered pleon whewl
+False,which,True,5,0,stale cordy mucic kinch which
+False,whilk,True,4,0,stale could billy whilk
+False,whist,False,5,0,stale curst boost yinst puist
+False,whity,True,4,0,stale cordy tinty whity
+False,whoof,False,5,0,stale cordy broon ghoom whoop
+False,whort,True,4,0,stale cordy troot whort
+False,wicky,False,5,0,stale cordy bucky picky nicky
+False,wifie,False,5,0,stale berne coude pyxie mikie
+False,winch,False,5,0,stale cordy mucic kinch hinch
+False,wingy,True,5,0,stale cordy pygmy ginny wingy
+False,wisse,True,4,0,stale berne cosse wisse
+False,withy,True,5,0,stale cordy tinty pithy withy
+False,wodgy,False,5,0,stale cordy doddy boggy podgy
+False,wonky,True,5,0,stale cordy boomy poggy wonky
+False,wooer,False,5,0,stale cered roker boyer moper
+False,woosh,False,5,0,stale cordy bosun hoofs hoosh
+False,world,True,4,0,stale could woold world
+False,worst,True,4,0,stale curst horst worst
+False,wrang,False,5,0,stale crain brand grank orang
+False,wrath,True,5,0,stale crain trady graft wrath
+False,wryly,True,4,0,stale could billy wryly
+False,wudge,False,5,0,stale berne coude mudde gudge
+False,wyver,True,5,0,stale cered roker guyer wyver
+False,xebec,True,4,0,stale cered behen xebec
+False,xenia,False,5,0,stale cered befan penna genua
+False,xenon,True,4,0,stale cered begin xenon
+False,xoana,False,5,0,stale crain anana guana bhava
+False,xylan,True,4,0,stale coral palay xylan
+False,yabbi,True,4,0,stale caroa bandy yabbi
+False,yahoo,False,5,1,stale caroa bahoo wahoo wahoo
+False,yaird,False,5,1,stale caroa ranid waird waird
+False,yalla,True,5,0,stale caroa palla galla yalla
+False,yarke,False,5,0,stale carve barge farde parge
+False,yauld,False,5,0,stale caroa bally yaply haulm
+False,yeven,True,5,0,stale cered behen hemen yeven
+False,yokel,False,5,0,stale cered monel vowel hovel
+False,yoker,False,5,0,stale cered roker poker joker
+False,yourn,True,4,0,stale cordy moorn yourn
+False,yours,True,4,0,stale cordy rosin yours
+False,yoven,True,4,0,stale cered money yoven
+False,yummy,True,5,0,stale cordy pygmy mummy yummy
+False,zabra,True,4,0,stale caroa bajra zabra
+False,zapas,True,5,0,stale caroa massa pavan zapas
+False,zebub,False,5,0,stale cered begin webby bebop
+False,zesty,False,5,0,stale cered besit testy yesty
+False,zloty,True,4,0,stale corol tilty zloty
+False,zoism,False,5,0,stale cordy bosun hoofs joshi
+False,zoist,False,5,1,stale curst boost joist joist
+False,zonar,False,5,0,stale caroa aroar boyar jowar
+False,zooid,True,4,0,stale cordy bound zooid
+False,zooks,False,5,1,stale cordy bosun hoofs hoofs
+False,zoons,False,5,1,stale cordy bosun woons woons
+False,zowie,False,5,0,stale berne coude momme pogge
+False,zygon,True,4,0,stale cordy zymin zygon
+True,abaff,False,5,0,stale crain bhava amapa anabo
+True,abave,True,5,0,stale crane adage abaze abave
+True,abbot,True,4,0,stale caroa axion abbot
+True,abidi,False,5,0,stale caroa aiwan adfix awiwi
+True,abkar,False,5,0,stale caroa arhar amhar ajhar
+True,abody,True,4,0,stale caroa boody abody
+True,abort,True,4,0,stale caroa troat abort
+True,abuzz,False,5,0,stale caroa aiwan adfix ampyx
+True,abyss,True,4,0,stale caroa assis abyss
+True,acate,True,5,0,stale trade abate agate acate
+True,acoin,True,4,0,stale caroa azoic acoin
+True,acton,True,3,0,stale caroa acton
+True,adage,True,3,0,stale crane adage
+True,adawn,True,4,0,stale crain gnawn adawn
+True,admin,False,5,0,stale caroa aiwan apiin auxin
+True,adnex,False,5,0,stale cered daven added annex
+True,adore,False,5,0,stale carve afire azure afore
+True,adrip,False,5,0,stale caroa airan aurir abrim
+True,adrue,True,4,0,stale carve aurae adrue
+True,adult,True,4,0,stale carat aillt adult
+True,adusk,True,5,0,stale caroa assis ahush adusk
+True,aegis,True,5,0,stale cered mensa assay aegis
+True,aface,True,4,0,stale crane apace aface
+True,affix,True,5,0,stale caroa aiwan adfix affix
+True,afire,True,3,0,stale carve afire
+True,agamy,True,5,0,stale crain bhava agama agamy
+True,aging,False,5,0,stale caroa aiwan apiin ahind
+True,agnel,True,5,0,stale cered lamel angel agnel
+True,agoge,False,5,0,stale carve anode awoke adobe
+True,agral,False,5,0,stale coral lural pyral viral
+True,agrin,False,5,0,stale caroa airan aurin abrin
+True,agust,True,5,0,stale carat absit angst agust
+True,ahong,False,5,0,stale caroa boody afoam among
+True,aimer,False,5,0,stale cered raker agger awber
+True,aitch,True,4,0,stale caroa actin aitch
+True,akala,False,5,0,stale coaly duali whalp myall
+True,akeki,True,5,0,stale cered paean akebi akeki
+True,akpek,True,5,0,stale cered baken kioea akpek
+True,alala,False,5,0,stale coaly duali whalp myall
+True,alamo,False,5,0,stale crain blady glaum llama
+True,albus,False,5,0,stale casal aslop alish alvus
+True,aldim,False,5,0,stale coral palma algin algid
+True,aleph,False,5,0,stale cered glean ulema aleak
+True,algum,True,5,0,stale coral palma algin algum
+True,alias,True,4,0,stale casal allan alias
+True,alibi,True,5,0,stale coral palma algin alibi
+True,alima,True,4,0,stale coral palma alima
+True,allow,True,4,0,stale coral baloo allow
+True,alloy,True,5,0,stale coral baloo allow alloy
+True,alone,True,4,0,stale carve algae alone
+True,along,True,5,0,stale coral baloo aloin along
+True,alpha,True,4,0,stale coral palma alpha
+True,amban,False,5,0,stale caroa aiwan adman amman
+True,ambar,True,5,0,stale caroa arhar amhar ambar
+True,ambon,True,5,0,stale caroa aboon anion ambon
+True,ameed,True,4,0,stale cered eaved ameed
+True,ameen,True,4,0,stale cered eaten ameen
+True,amine,False,5,0,stale carve anode avine axine
+True,amity,True,5,0,stale caroa aiwan audit amity
+True,ammer,False,5,0,stale cered raker agger awber
+True,amoke,True,5,0,stale carve anode awoke amoke
+True,amour,True,4,0,stale caroa aroar amour
+True,ample,False,5,0,stale cable aizle azole akule
+True,amuse,True,4,0,stale carse abuse amuse
+True,anana,True,3,0,stale crain anana
+True,anear,True,5,0,stale cered arear afear anear
+True,anile,False,5,0,stale cable aizle axile agile
+True,anime,True,4,0,stale carve anode anime
+True,anjan,True,5,0,stale caroa aiwan adman anjan
+True,anker,True,4,0,stale cered raker anker
+True,annul,True,4,0,stale coral manul annul
+True,anode,True,3,0,stale carve anode
+True,anomy,True,4,0,stale caroa boody anomy
+True,antal,True,5,0,stale coral tidal fatal antal
+True,apout,True,5,0,stale caroa towan adopt apout
+True,araca,True,4,0,stale crain braca araca
+True,arain,True,5,0,stale crain brain grain arain
+True,arati,False,5,0,stale crain trait draft whata
+True,ardri,True,5,0,stale caroa arhar arjun ardri
+True,areal,True,3,0,stale cered areal
+True,arena,True,4,0,stale cered arear arena
+True,arent,True,4,0,stale cered treat arent
+True,argol,True,4,0,stale coral brool argol
+True,arhat,True,4,0,stale caroa artar arhat
+True,arite,True,3,0,stale carte arite
+True,arles,True,5,0,stale cered laser arses arles
+True,arose,True,4,0,stale carse arise arose
+True,ascon,True,3,0,stale caroa ascon
+True,ashen,False,5,0,stale cered bases askew aspen
+True,ashur,True,4,0,stale caroa arsis ashur
+True,askar,True,4,0,stale caroa ansar askar
+True,assay,True,3,0,stale caroa assay
+True,aster,True,4,0,stale cered asset aster
+True,asway,True,4,0,stale caroa assay asway
+True,atavi,True,3,0,stale train atavi
+True,atlas,True,3,0,stale casal atlas
+True,atlee,True,2,0,stale atlee
+True,atopy,True,4,0,stale caroa atwin atopy
+True,aurar,True,5,0,stale caroa airan array aurar
+True,aurin,True,4,0,stale caroa airan aurin
+True,aurum,True,4,0,stale caroa airan aurum
+True,avahi,True,4,0,stale crain bhava avahi
+True,avens,True,4,0,stale cered paean avens
+True,avert,True,5,0,stale cered treat apert avert
+True,awald,True,5,0,stale coaly duali weald awald
+True,awalt,True,3,0,stale twalt awalt
+True,awhet,True,5,0,stale cered taken appet awhet
+True,awork,True,5,0,stale caroa aroar adorn awork
+True,axial,False,5,0,stale coral banal ahwal algal
+True,axled,True,4,0,stale cered paled axled
+True,axoid,True,5,0,stale caroa boody avoid axoid
+True,aylet,False,5,0,stale cered laten adlet aglet
+True,azine,False,5,0,stale carve anode avine axine
+True,babby,True,4,0,stale caroa bandy babby
+True,bagel,False,5,0,stale cered lamel panel havel
+True,bahay,True,4,0,stale caroa bahan bahay
+True,bairn,True,4,0,stale caroa ranid bairn
+True,baith,True,4,0,stale caroa tanti baith
+True,bajan,True,5,0,stale caroa bahan badan bajan
+True,baken,True,3,0,stale cered baken
+True,balao,True,3,0,stale coral balao
+True,banca,True,4,0,stale caroa bacca banca
+True,banga,True,4,0,stale caroa banda banga
+True,banjo,True,4,0,stale caroa bando banjo
+True,banya,True,5,0,stale caroa banda banga banya
+True,bargh,True,5,0,stale caroa bardy barff bargh
+True,baric,True,3,0,stale caroa baric
+True,barra,True,4,0,stale caroa baria barra
+True,basto,True,5,0,stale carat tatta masty basto
+True,batad,False,5,0,stale caroa tanan matax watap
+True,batch,False,5,0,stale caroa tacit hatch datch
+True,baton,True,4,0,stale caroa tarot baton
+True,batta,True,4,0,stale caroa tania batta
+True,bauch,True,5,0,stale caroa manic bacca bauch
+True,beala,True,4,0,stale weald mealy beala
+True,beamy,True,5,0,stale cered beany beaky beamy
+True,beant,True,3,0,stale teaey beant
+True,beath,True,5,0,stale teaey beant beata beath
+True,bedye,True,4,0,stale berne beode bedye
+True,beech,True,3,0,stale cered beech
+True,befop,True,5,0,stale cered begin bebop befop
+True,begem,True,4,0,stale cered behen begem
+True,beget,True,5,0,stale cered tenet bewet beget
+True,begin,True,3,0,stale cered begin
+True,begun,True,4,0,stale cered begin begun
+True,beige,True,5,0,stale berne beode beice beige
+True,being,True,4,0,stale cered begin being
+True,beira,True,5,0,stale cered refan geira beira
+True,bekah,False,5,0,stale cered befan behap bebay
+True,belar,True,3,0,stale cered belar
+True,belch,True,4,0,stale cered melic belch
+True,below,True,4,0,stale cered pelon below
+True,bemad,True,5,0,stale cered begad bedad bemad
+True,bensh,True,5,0,stale cered messy weesh bensh
+True,berat,True,4,0,stale cered terap berat
+True,besan,True,4,0,stale cered mensa besan
+True,betis,True,4,0,stale cered besit betis
+True,betso,True,5,0,stale cered besit betty betso
+True,bevel,True,5,0,stale cered level nevel bevel
+True,bever,False,5,0,stale cered repen mewer hexer
+True,bezzi,True,4,0,stale cered begin bezzi
+True,bichy,True,4,0,stale cordy bucky bichy
+True,bilge,True,5,0,stale clone belee bulge bilge
+True,biose,True,4,0,stale berne boose biose
+True,biped,True,4,0,stale cered boned biped
+True,birdy,True,4,0,stale cordy purdy birdy
+True,birma,True,3,0,stale caroa birma
+True,birny,True,4,0,stale cordy burry birny
+True,birse,True,3,0,stale berne birse
+True,birth,True,4,0,stale cordy burin birth
+True,bitch,False,5,0,stale cordy tutin hitch pitch
+True,biter,False,5,0,stale cered token rivet miter
+True,bixin,True,4,0,stale cordy humin bixin
+True,black,True,3,0,stale crain black
+True,blady,True,3,0,stale crain blady
+True,blake,False,5,0,stale blade blare blaze blame
+True,bland,True,3,0,stale crain bland
+True,blare,True,3,0,stale blade blare
+True,blase,True,3,0,stale lease blase
+True,blast,True,3,0,stale trass blast
+True,bleat,True,5,0,stale cered theat pleat bleat
+True,blimp,True,5,0,stale corol plumy flimp blimp
+True,block,True,4,0,stale corol bilic block
+True,bloom,True,5,0,stale corol blood bloop bloom
+True,blore,True,3,0,stale clone blore
+True,blout,False,5,0,stale corol tilty plout flout
+True,blues,False,5,0,stale cered losel piles lunes
+True,bluey,False,5,0,stale cered monel kiley gluey
+True,bocal,True,4,0,stale coral local bocal
+True,bodge,True,5,0,stale berne coude bogie bodge
+True,bodle,True,4,0,stale ceile duole bodle
+True,boily,True,4,0,stale could booly boily
+True,bolar,True,4,0,stale coral polar bolar
+True,boled,True,3,0,stale cered boled
+True,bolly,False,5,0,stale could booly boily bowly
+True,bolus,True,4,0,stale cross polos bolus
+True,bonce,True,3,0,stale berne bonce
+True,boner,False,5,0,stale cered roker boyer bower
+True,bongo,True,5,0,stale cordy bokom boonk bongo
+True,booby,True,5,0,stale cordy boomy booky booby
+True,borak,True,5,0,stale caroa boron borax borak
+True,borne,True,3,0,stale berne borne
+True,borty,True,3,0,stale cordy borty
+True,bosch,True,4,0,stale cordy hocus bosch
+True,bosom,True,4,0,stale cordy bosun bosom
+True,botch,False,5,0,stale cordy tomin hotch fotch
+True,bouge,True,4,0,stale berne coude bouge
+True,bousy,True,5,0,stale cordy bossy boosy bousy
+True,boxer,False,5,0,stale cered roker boyer bower
+True,braca,True,3,0,stale crain braca
+True,brach,True,5,0,stale crain braca brack brach
+True,brain,True,3,0,stale crain brain
+True,braky,True,4,0,stale crain braxy braky
+True,brank,True,4,0,stale crain brand brank
+True,bravo,True,5,0,stale crain braxy braza bravo
+True,braze,True,5,0,stale crane grade brake braze
+True,bredi,False,5,0,stale cered odeon fiery druid
+True,brett,True,5,0,stale cered treen frett brett
+True,brier,True,5,0,stale cered roker frier brier
+True,briss,True,3,0,stale cordy briss
+True,broad,True,5,0,stale caroa aroar groan broad
+True,brock,True,4,0,stale cordy orcin brock
+True,broma,True,3,0,stale caroa broma
+True,bronk,True,4,0,stale cordy broon bronk
+True,broth,False,5,0,stale cordy troot froth wroth
+True,bruit,True,5,0,stale cordy thirt fruit bruit
+True,bruke,True,5,0,stale berne bride brome bruke
+True,brush,True,4,0,stale cordy briss brush
+True,bubal,True,4,0,stale coral banal bubal
+True,buffy,False,5,0,stale cordy pygmy finny fuffy
+True,buist,True,3,0,stale curst buist
+True,bulak,True,4,0,stale coral palay bulak
+True,bulla,True,3,0,stale caroa bulla
+True,bumpy,False,5,0,stale cordy pygmy mummy jumpy
+True,bundy,True,3,0,stale cordy bundy
+True,bungo,True,5,0,stale cordy broon bingo bungo
+True,bungy,True,5,0,stale cordy pygmy ginny bungy
+True,burly,True,4,0,stale could bully burly
+True,burst,True,3,0,stale curst burst
+True,busky,True,4,0,stale cordy mussy busky
+True,butch,False,5,0,stale cordy tutin hutch mutch
+True,butty,False,5,0,stale cordy tinty gutty putty
+True,butyr,True,5,0,stale cordy thirt rutty butyr
+True,caama,True,4,0,stale crain chaya caama
+True,cabas,True,3,0,stale caroa cabas
+True,cabby,False,5,0,stale caroa candy cappy cawky
+True,cabda,True,4,0,stale caroa cauda cabda
+True,cadge,False,5,0,stale carve canoe cavie cache
+True,cadua,True,4,0,stale caroa cauda cadua
+True,cafiz,True,5,0,stale caroa candy cahiz cafiz
+True,caged,True,4,0,stale cered caped caged
+True,caggy,False,5,0,stale caroa candy cappy cawky
+True,cahot,False,5,0,stale caroa canon cabot capot
+True,cakey,True,3,0,stale cered cakey
+True,calid,True,3,0,stale coral calid
+True,callo,True,3,0,stale caroa callo
+True,caman,True,4,0,stale caroa caban caman
+True,canal,True,3,0,stale coral canal
+True,canna,True,5,0,stale caroa cauda caffa canna
+True,caoba,True,3,0,stale caroa caoba
+True,carat,True,3,0,stale caroa carat
+True,cardo,True,3,0,stale caroa cardo
+True,cargo,True,5,0,stale caroa cardo carbo cargo
+True,carol,True,3,0,stale coral carol
+True,carve,True,2,0,stale carve
+True,casco,True,4,0,stale caroa canso casco
+True,cauld,True,3,0,stale caroa cauld
+True,cedar,True,3,0,stale cered cedar
+True,cedre,True,3,0,stale berne cedre
+True,ceras,True,3,0,stale cered ceras
+True,chaka,True,5,0,stale crain chaya chaja chaka
+True,chalk,True,3,0,stale coaly chalk
+True,champ,True,5,0,stale crain chaya chack champ
+True,chank,True,3,0,stale crain chank
+True,chaos,False,5,0,stale crass chais chaus chaps
+True,chare,True,3,0,stale crane chare
+True,chark,False,5,0,stale crain chaya charr chard
+True,chart,True,3,0,stale crain chart
+True,chase,True,3,0,stale cease chase
+True,chati,True,4,0,stale crain chapt chati
+True,check,True,5,0,stale cered chewy cheng check
+True,chert,True,4,0,stale cered crept chert
+True,chick,True,4,0,stale cordy cumin chick
+True,chile,True,3,0,stale ceile chile
+True,chirk,False,5,0,stale cordy churn chirr chirm
+True,chiro,False,5,0,stale cordy croon chirr chirm
+True,chirp,False,5,0,stale cordy churn chirr chirm
+True,chose,True,4,0,stale berne cosse chose
+True,choup,False,5,0,stale cordy croon chowk chomp
+True,chria,True,4,0,stale caroa circa chria
+True,chuff,False,5,0,stale cordy cumin chuck chump
+True,chyle,True,5,0,stale ceile coble cycle chyle
+True,cigua,True,5,0,stale caroa cnida cilia cigua
+True,cilia,True,4,0,stale coral calid cilia
+True,citee,True,3,0,stale terne citee
+True,clamb,True,5,0,stale crain coach clamp clamb
+True,clang,True,4,0,stale crain clank clang
+True,claro,False,5,0,stale crain clary clark clart
+True,clasp,True,4,0,stale crass clash clasp
+True,clave,False,5,0,stale blade flane glare place
+True,clawk,False,5,0,stale crain coach clamp clavy
+True,cleck,True,3,0,stale cered cleck
+True,click,True,5,0,stale corol culmy clink click
+True,clift,True,5,0,stale corol clipt clint clift
+True,cline,True,3,0,stale clone cline
+True,clink,True,4,0,stale corol culmy clink
+True,clips,True,3,0,stale cross clips
+True,cloop,True,4,0,stale corol cloof cloop
+True,clove,True,3,0,stale clone clove
+True,cluck,True,5,0,stale corol culmy clunk cluck
+True,clype,True,5,0,stale clone clime cleve clype
+True,coaid,True,3,0,stale crain coaid
+True,cobby,False,5,0,stale cordy coomy coiny cocky
+True,coble,True,3,0,stale ceile coble
+True,cobra,True,4,0,stale caroa cooba cobra
+True,cocoa,True,3,0,stale caroa cocoa
+True,cogue,True,5,0,stale berne coude coque cogue
+True,colza,True,5,0,stale coral couma cocoa colza
+True,coner,False,5,0,stale cered crier coper cooer
+True,conto,True,5,0,stale cordy conin couth conto
+True,cooja,True,4,0,stale caroa cooba cooja
+True,cooly,True,3,0,stale could cooly
+True,copsy,True,3,0,stale cordy copsy
+True,corah,True,5,0,stale caroa cordy coram corah
+True,corer,True,3,0,stale cered corer
+True,cothe,True,4,0,stale terne cotte cothe
+True,cothy,True,4,0,stale cordy cotty cothy
+True,cough,True,5,0,stale cordy conin couch cough
+True,courb,True,4,0,stale cordy conin courb
+True,cover,False,5,0,stale cered crier coper cooer
+True,cower,False,5,0,stale cered crier coper cooer
+True,cozen,True,4,0,stale cered copen cozen
+True,craft,True,3,0,stale crain craft
+True,crain,True,2,0,stale crain
+True,crazy,True,4,0,stale crain crapy crazy
+True,creat,True,3,0,stale cered creat
+True,crena,True,4,0,stale cered cream crena
+True,creta,True,4,0,stale cered creat creta
+True,criey,True,4,0,stale cered crier criey
+True,crime,True,5,0,stale berne crore cruce crime
+True,crine,True,4,0,stale berne crone crine
+True,crisp,True,4,0,stale cordy criss crisp
+True,criss,True,3,0,stale cordy criss
+True,crony,True,3,0,stale cordy crony
+True,cross,True,3,0,stale cordy cross
+True,croup,True,5,0,stale cordy croon crock croup
+True,crout,True,5,0,stale cordy croon croft crout
+True,crude,True,5,0,stale berne crore cruce crude
+True,cruet,True,4,0,stale cered comet cruet
+True,crump,False,5,0,stale cordy churn cruck crumb
+True,crunk,True,4,0,stale cordy churn crunk
+True,crust,True,3,0,stale curst crust
+True,cubby,False,5,0,stale cordy civvy cuppy cuffy
+True,cubit,True,4,0,stale cordy cutin cubit
+True,cuddy,True,3,0,stale cordy cuddy
+True,culpa,True,4,0,stale coral calid culpa
+True,curer,True,4,0,stale cered corer curer
+True,curie,True,4,0,stale berne corge curie
+True,cushy,True,3,0,stale cordy cushy
+True,cusie,True,4,0,stale berne cosse cusie
+True,cycad,True,4,0,stale caroa cicad cycad
+True,cymar,True,5,0,stale caroa cicad cupay cymar
+True,cypre,True,4,0,stale berne crore cypre
+True,dabba,True,4,0,stale caroa banda dabba
+True,dadap,False,5,0,stale caroa bahan mapau papaw
+True,daira,True,4,0,stale caroa bajra daira
+True,dakir,True,4,0,stale caroa ranid dakir
+True,dally,False,5,0,stale caroa bally wally pally
+True,daman,False,5,0,stale caroa bahan pavan wakan
+True,damme,False,5,0,stale carve bande gadge damie
+True,danio,True,4,0,stale caroa bando danio
+True,darac,True,3,0,stale caroa darac
+True,daraf,True,4,0,stale caroa barad daraf
+True,dasnt,False,5,0,stale carat waist faust basos
+True,datum,True,5,0,stale caroa tanti pathy datum
+True,daven,True,3,0,stale cered daven
+True,dayal,True,5,0,stale coral banal gayal dayal
+True,deash,True,5,0,stale cered beady heaps deash
+True,deave,True,5,0,stale crane adage evade deave
+True,deben,True,4,0,stale cered beden deben
+True,debit,True,4,0,stale cered bedin debit
+True,decal,True,3,0,stale cered decal
+True,decil,True,3,0,stale cered decil
+True,decus,True,4,0,stale cered mesic decus
+True,defog,False,5,0,stale cered bedin devow demob
+True,deign,True,4,0,stale cered bedin deign
+True,delay,True,4,0,stale cered pedal delay
+True,demal,True,4,0,stale cered pedal demal
+True,demob,True,5,0,stale cered bedin debby demob
+True,demon,True,4,0,stale cered bedin demon
+True,demos,True,4,0,stale cered bedin demos
+True,denat,True,4,0,stale cered detin denat
+True,denim,True,4,0,stale cered bedin denim
+True,depoh,False,5,0,stale cered bedin devow demob
+True,derby,True,5,0,stale cered perdu derry derby
+True,devil,True,4,0,stale cered ledol devil
+True,dheri,True,5,0,stale cered odeon fiery dheri
+True,dhobi,True,4,0,stale cordy dhoon dhobi
+True,diamb,False,5,0,stale crain bhava awabi biabo
+True,dicky,True,4,0,stale cordy duchy dicky
+True,dicot,True,5,0,stale cordy tutin ditto dicot
+True,didie,True,4,0,stale berne coude didie
+True,didnt,True,4,0,stale cordy tutin didnt
+True,didym,True,5,0,stale cordy zymin zimmi didym
+True,dilli,True,3,0,stale could dilli
+True,dilly,True,4,0,stale could dilli dilly
+True,diner,True,4,0,stale cered boden diner
+True,dinge,False,5,0,stale berne conin minge hinge
+True,dingo,True,4,0,stale cordy dhoon dingo
+True,disna,True,4,0,stale caroa wisha disna
+True,divan,True,5,0,stale caroa aiwan pidan divan
+True,divvy,True,5,0,stale cordy dunny diddy divvy
+True,dobra,True,4,0,stale caroa broma dobra
+True,doest,True,4,0,stale cered didst doest
+True,doggo,True,5,0,stale cordy bound doddy doggo
+True,dolor,True,3,0,stale corol dolor
+True,donee,False,5,0,stale berne niece endue enage
+True,dooly,True,4,0,stale could doily dooly
+True,dorje,True,5,0,stale berne corge horde dorje
+True,dosis,True,3,0,stale cordy dosis
+True,dotal,True,4,0,stale coral total dotal
+True,doter,True,4,0,stale cered riden doter
+True,draff,False,5,0,stale crain braxy grama drawk
+True,draft,True,4,0,stale crain trady draft
+True,drain,False,5,0,stale crain brain grain arain
+True,drake,True,5,0,stale crane grade drape drake
+True,dramm,True,5,0,stale crain braxy grama dramm
+True,drang,True,4,0,stale crain brand drang
+True,drant,False,5,0,stale crain trant brant grant
+True,dreep,True,5,0,stale cered edder green dreep
+True,dreng,True,4,0,stale cered odeon dreng
+True,dress,True,3,0,stale cered dress
+True,drive,False,5,0,stale berne crore grume pride
+True,droit,True,4,0,stale cordy troot droit
+True,droop,True,4,0,stale cordy brood droop
+True,drove,False,5,0,stale berne crore prove grove
+True,druse,True,5,0,stale berne cosse pryse druse
+True,dryth,True,5,0,stale cordy thirt rutty dryth
+True,ducat,True,5,0,stale caroa actin ticca ducat
+True,duchy,True,3,0,stale cordy duchy
+True,dujan,False,5,0,stale caroa aiwan unman bugan
+True,dully,True,3,0,stale could dully
+True,dungy,True,4,0,stale cordy dunny dungy
+True,dunne,True,5,0,stale berne chine gonne dunne
+True,dunny,True,3,0,stale cordy dunny
+True,durst,True,4,0,stale curst burst durst
+True,dusky,True,3,0,stale cordy dusky
+True,dutch,True,4,0,stale cordy tinct dutch
+True,dutra,True,4,0,stale caroa tinta dutra
+True,dwarf,False,5,0,stale crain bhara guard diary
+True,eagle,False,5,0,stale cable dalle wanle hazle
+True,eagre,True,4,0,stale carve bagre eagre
+True,earth,True,4,0,stale cered tarot earth
+True,easer,True,3,0,stale cered easer
+True,eater,True,4,0,stale cered eaten eater
+True,eaved,True,3,0,stale cered eaved
+True,ebony,True,5,0,stale cered pheon enemy ebony
+True,echea,True,4,0,stale cered eaten echea
+True,ectad,True,4,0,stale cered adead ectad
+True,eking,False,5,0,stale cered pheon enemy ennui
+True,elain,True,4,0,stale cered glean elain
+True,eland,True,3,0,stale cered eland
+True,elegy,True,3,0,stale cered elegy
+True,elite,False,5,0,stale tilde clite blite flite
+True,embar,True,4,0,stale cered arear embar
+True,embog,False,5,0,stale cered pheon embox embow
+True,emend,True,3,0,stale cered emend
+True,emote,True,5,0,stale terne citee oxeye emote
+True,enact,True,3,0,stale teaey enact
+True,enarm,True,4,0,stale cered grein enarm
+True,enate,True,4,0,stale trade abate enate
+True,encup,True,4,0,stale cered enemy encup
+True,endew,True,4,0,stale cered ended endew
+True,entia,True,5,0,stale cered theat eaten entia
+True,eosin,True,5,0,stale cered guess ensky eosin
+True,ephod,True,4,0,stale cered upend ephod
+True,erase,True,3,0,stale cease erase
+True,erika,False,5,0,stale cered arear ergon erbia
+True,erupt,True,5,0,stale cered treen erept erupt
+True,esere,True,3,0,stale berne esere
+True,essed,True,3,0,stale cered essed
+True,ester,True,4,0,stale cered ortet ester
+True,estre,True,3,0,stale terse estre
+True,ettle,True,3,0,stale utile ettle
+True,evict,True,4,0,stale cered tutin evict
+True,evoke,True,5,0,stale berne cheve exude evoke
+True,exalt,True,3,0,stale dealt exalt
+True,exeat,True,3,0,stale cered exeat
+True,exody,True,5,0,stale cered odeon diddy exody
+True,exude,True,4,0,stale berne cheve exude
+True,eyrir,True,4,0,stale cered error eyrir
+True,facer,True,5,0,stale cered racer macer facer
+True,facet,True,5,0,stale cered oaten tabet facet
+True,facia,True,4,0,stale caroa bacca facia
+True,fains,False,5,0,stale caroa basis gains mains
+True,fairm,True,5,0,stale caroa ranid vairy fairm
+True,faith,True,5,0,stale caroa tanti baith faith
+True,fancy,False,5,0,stale caroa manic ganch nancy
+True,fangy,True,5,0,stale caroa bandy mangy fangy
+True,farce,True,3,0,stale carve farce
+True,fardo,True,5,0,stale caroa bardo pardo fardo
+True,farse,False,5,0,stale carse barse parse warse
+True,fauld,False,5,0,stale caroa bally danli hauld
+True,favus,False,5,0,stale caroa basis gauss manus
+True,fecal,True,3,0,stale cered fecal
+True,feere,True,4,0,stale berne cedre feere
+True,feint,True,5,0,stale cered temin genty feint
+True,femic,True,5,0,stale cered begin hemic femic
+True,fendy,True,5,0,stale cered bedin denda fendy
+True,fenks,False,5,0,stale cered messy penis genus
+True,fenny,False,5,0,stale cered begin penny wenny
+True,feoff,False,5,0,stale cered begin hempy jehup
+True,ferri,True,4,0,stale cered berri ferri
+True,fiche,True,5,0,stale berne coude miche fiche
+True,fidge,False,5,0,stale berne coude didie midge
+True,fifer,False,5,0,stale cered roker guyer mimer
+True,fifty,True,4,0,stale cordy tinty fifty
+True,filar,True,5,0,stale coral urlar palar filar
+True,final,False,5,0,stale coral banal uinal vinal
+True,finis,True,5,0,stale cordy bussu jinks finis
+True,fired,True,5,0,stale cered pored wired fired
+True,fitch,False,5,0,stale cordy tutin hitch pitch
+True,flack,False,5,0,stale crain black alack glack
+True,flake,False,5,0,stale blade flane flame flare
+True,flamb,False,5,0,stale crain blady glaum llama
+True,flawn,True,3,0,stale crain flawn
+True,fleer,True,4,0,stale cered elver fleer
+True,flews,True,5,0,stale cered bless ileus flews
+True,flick,True,4,0,stale corol bilic flick
+True,flirt,True,4,0,stale corol tilty flirt
+True,flite,True,5,0,stale tilde clite blite flite
+True,flong,True,4,0,stale corol blown flong
+True,flosh,True,4,0,stale cross klosh flosh
+True,flown,True,4,0,stale corol blown flown
+True,fluer,False,5,0,stale cered moler liner uller
+True,flung,True,5,0,stale corol plumy blunk flung
+True,flurr,True,3,0,stale corol flurr
+True,flush,True,5,0,stale cross plush blush flush
+True,flyer,False,5,0,stale cered moler liner uller
+True,fodda,True,4,0,stale caroa banda fodda
+True,fodge,False,5,0,stale berne coude dodge podge
+True,fogey,False,5,0,stale cered money pokey bogey
+True,fohat,True,4,0,stale caroa towan fohat
+True,folie,False,5,0,stale clone goloe molpe wolve
+True,folly,False,5,0,stale could booly roily lowly
+True,fomes,True,4,0,stale cered mosey fomes
+True,foots,True,5,0,stale curst totty boots foots
+True,footy,True,5,0,stale cordy totty booty footy
+True,foray,False,5,0,stale caroa boron dorad moray
+True,forgo,False,5,0,stale cordy boron mormo zorro
+True,forme,True,5,0,stale berne corge horde forme
+True,forte,True,4,0,stale terne curie forte
+True,forth,True,5,0,stale cordy boron torii forth
+True,fotch,True,5,0,stale cordy tomin hotch fotch
+True,found,False,5,0,stale cordy bound pound wound
+True,frank,True,5,0,stale crain brand grank frank
+True,fraze,False,5,0,stale crane grade brake frame
+True,fream,True,5,0,stale cered arear break fream
+True,freed,True,4,0,stale cered breed freed
+True,fried,False,5,0,stale cered rowed pried dried
+True,frizz,True,5,0,stale cordy bruin grimp frizz
+True,frock,True,5,0,stale cordy orcin brock frock
+True,frown,True,5,0,stale cordy broon groin frown
+True,frump,True,5,0,stale cordy bruin grump frump
+True,fubby,False,5,0,stale cordy pygmy finny fuffy
+True,fudge,False,5,0,stale berne coude mudde gudge
+True,fulth,True,4,0,stale corol tilty fulth
+True,furca,True,4,0,stale caroa firca furca
+True,fussy,True,5,0,stale cordy mussy pussy fussy
+True,fuzzy,False,5,0,stale cordy pygmy finny fuffy
+True,gabby,True,4,0,stale caroa bandy gabby
+True,galah,True,5,0,stale coral palay balai galah
+True,gally,False,5,0,stale caroa bally wally pally
+True,gansy,True,5,0,stale caroa basis gauss gansy
+True,ganza,False,5,0,stale caroa banda ganga ganja
+True,garse,False,5,0,stale carse barse parse warse
+True,gassy,False,5,0,stale caroa basis massy dassy
+True,gatch,False,5,0,stale caroa tacit hatch datch
+True,gauby,False,5,0,stale caroa bandy gabby gawby
+True,gawky,False,5,0,stale caroa bandy gaumy gappy
+True,geese,True,5,0,stale berne messe peise geese
+True,genro,True,4,0,stale cered regin genro
+True,genys,True,4,0,stale cered messy genys
+True,geoty,False,5,0,stale cered temin betty wefty
+True,gerbe,True,4,0,stale berne reree gerbe
+True,gerip,True,5,0,stale cered berri gerim gerip
+True,gesso,True,4,0,stale cered messy gesso
+True,gilia,True,5,0,stale coral palma wilga gilia
+True,gipon,True,5,0,stale cordy broon onion gipon
+True,girly,False,5,0,stale could billy mimly winly
+True,girse,False,5,0,stale berne corse purse hirse
+True,given,True,5,0,stale cered money inken given
+True,glans,True,4,0,stale crass plass glans
+True,glaum,True,4,0,stale crain blady glaum
+True,glaur,True,5,0,stale crain llama glary glaur
+True,gledy,True,4,0,stale cered pleon gledy
+True,gleed,True,4,0,stale cered bleed gleed
+True,glint,True,5,0,stale corol tilty flint glint
+True,gloat,False,5,0,stale coral talao ploat bloat
+True,glout,False,5,0,stale corol tilty plout flout
+True,gloze,False,5,0,stale clone blore glome glove
+True,glued,False,5,0,stale cered boled lined flued
+True,gluer,False,5,0,stale cered moler liner uller
+True,goave,False,5,0,stale crane adage whame buaze
+True,godet,True,4,0,stale cered boden godet
+True,going,True,5,0,stale cordy bokom young going
+True,goldy,True,3,0,stale corol goldy
+True,goric,False,5,0,stale cordy porch roric boric
+True,gorsy,True,3,0,stale cordy gorsy
+True,grail,False,5,0,stale crain brail drail frail
+True,grass,True,4,0,stale crass brass grass
+True,grate,True,4,0,stale trade crate grate
+True,grece,True,4,0,stale berne crore grece
+True,green,True,3,0,stale cered green
+True,grego,True,4,0,stale cered grein grego
+True,gride,False,5,0,stale berne crore grume gripe
+True,griff,True,5,0,stale cordy bruin grimp griff
+True,grike,False,5,0,stale berne crore grume gripe
+True,grill,False,5,0,stale could billy prill frill
+True,grits,True,5,0,stale curst rosin whits grits
+True,groin,True,4,0,stale cordy broon groin
+True,groop,True,5,0,stale cordy broon proof groop
+True,gross,True,5,0,stale cordy broon pross gross
+True,group,False,5,0,stale cordy broon groff grouf
+True,grown,True,5,0,stale cordy broon groin grown
+True,grubs,True,4,0,stale cordy briss grubs
+True,grump,True,4,0,stale cordy bruin grump
+True,guaka,False,5,0,stale crain bhava guama guaza
+True,guild,True,4,0,stale could build guild
+True,guilt,True,5,0,stale trill built quilt guilt
+True,gulch,True,4,0,stale corol bilic gulch
+True,gully,True,5,0,stale could bully fully gully
+True,gyric,True,3,0,stale cordy gyric
+True,hacky,True,5,0,stale caroa manic bacca hacky
+True,hajib,False,5,0,stale caroa bandy iambi yabbi
+True,halse,True,3,0,stale casse halse
+True,hamus,False,5,0,stale caroa basis gauss manus
+True,hamza,False,5,0,stale caroa banda gamma yampa
+True,hance,True,4,0,stale carve bache hance
+True,hanch,True,5,0,stale caroa manic ganch hanch
+True,hanif,True,5,0,stale caroa bandy maniu hanif
+True,hansa,False,5,0,stale caroa massa paisa balsa
+True,harem,True,5,0,stale cered paren barer harem
+True,harka,False,5,0,stale caroa baria parma narra
+True,hasta,True,5,0,stale carat tatta basta hasta
+True,hasty,False,5,0,stale carat tatta masty wasty
+True,haunt,False,5,0,stale caroa tanti naunt gaunt
+True,havoc,True,5,0,stale caroa bacon macco havoc
+True,hawer,False,5,0,stale cered raker gager haver
+True,hawky,False,5,0,stale caroa bandy gaumy yappy
+True,heave,False,5,0,stale crane adage buaze whame
+True,heavy,False,5,0,stale cered beany weaky heapy
+True,helly,False,5,0,stale cered belly welly felly
+True,hemad,False,5,0,stale cered begad henad hexad
+True,hempy,True,4,0,stale cered begin hempy
+True,henny,False,5,0,stale cered begin penny wenny
+True,herby,False,5,0,stale cered berri germy verby
+True,herem,True,3,0,stale cered herem
+True,herma,False,5,0,stale cered beray feria yerga
+True,herne,True,3,0,stale berne herne
+True,heron,True,5,0,stale cered berri germy heron
+True,hiate,False,5,0,stale trade abate enate ovate
+True,hilly,False,5,0,stale could billy killy willy
+True,hinny,False,5,0,stale cordy pygmy finny ninny
+True,hippy,False,5,0,stale cordy pygmy nippy kippy
+True,hirer,False,5,0,stale cered borer firer wirer
+True,hoast,True,5,0,stale crass toast boast hoast
+True,hoist,True,5,0,stale curst boost joist hoist
+True,holer,True,5,0,stale cered moler poler holer
+True,holey,True,5,0,stale cered monel poley holey
+True,holly,False,5,0,stale could booly roily lowly
+True,honda,True,5,0,stale caroa banda nonda honda
+True,honor,True,5,0,stale cordy bourn roker honor
+True,hotel,True,4,0,stale tetel motel hotel
+True,hotly,False,5,0,stale trill cutty oftly dooly
+True,howdy,False,5,0,stale cordy boody pondy dowdy
+True,howso,True,5,0,stale cordy bosun hoofs howso
+True,hubba,False,5,0,stale caroa pinda gumma qubba
+True,hucho,True,4,0,stale cordy broon hucho
+True,human,True,5,0,stale caroa aiwan unman human
+True,humic,True,4,0,stale cordy mucic humic
+True,hurry,False,5,0,stale cordy burry furry gurry
+True,hussy,False,5,0,stale cordy mussy pussy fussy
+True,hyleg,True,5,0,stale cered monel kiley hyleg
+True,hylic,False,5,0,stale corol bilic xylic pylic
+True,hynde,False,5,0,stale berne conin gunge winze
+True,iambi,True,4,0,stale caroa bandy iambi
+True,ichor,False,5,0,stale cordy orcin micro prior
+True,iddat,True,4,0,stale caroa aiwan iddat
+True,ideal,False,5,0,stale cered allan pheal uveal
+True,idola,False,5,0,stale caroa bulla joola viola
+True,idose,False,5,0,stale berne cosse phose diose
+True,idryl,False,5,0,stale corol furil viral whirl
+True,igloo,True,5,0,stale corol blood pilon igloo
+True,ilial,False,5,0,stale coral banal pupal dhyal
+True,iliau,False,5,0,stale coral palay ulnad glump
+True,imban,True,5,0,stale caroa aiwan indan imban
+True,imbat,True,5,0,stale caroa aiwan iddat imbat
+True,imine,False,5,0,stale berne chine dwine opine
+True,impel,False,5,0,stale cered monel gymel umbel
+True,incut,True,5,0,stale cordy tutin ninut incut
+True,indri,True,4,0,stale cordy druid indri
+True,inerm,True,4,0,stale cered grein inerm
+True,ingot,True,5,0,stale cordy timon onion ingot
+True,inial,True,5,0,stale coral banal nidal inial
+True,inion,False,5,0,stale cordy broon onion union
+True,inker,True,5,0,stale cered roker hiker inker
+True,inkle,True,5,0,stale ceile mille ingle inkle
+True,inlay,True,5,0,stale coral palay unlay inlay
+True,inrub,True,4,0,stale cordy burin inrub
+True,inset,True,4,0,stale cered motet inset
+True,intue,True,5,0,stale terne cotte untie intue
+True,inwit,True,5,0,stale cordy tutin infit inwit
+True,irade,True,5,0,stale crane grade erade irade
+True,irate,False,5,0,stale trade crate grate prate
+True,irony,False,5,0,stale cordy frory proxy grovy
+True,islot,True,4,0,stale trist visit islot
+True,issei,True,5,0,stale cered mosey wisen issei
+True,itcze,True,4,0,stale terne coude itcze
+True,iztle,True,4,0,stale title ceile iztle
+True,jabia,False,5,0,stale caroa banda gamba dabba
+True,jabul,True,5,0,stale coral manul babul jabul
+True,jacal,True,4,0,stale coral yacal jacal
+True,jagat,False,5,0,stale caroa tanan matax zayat
+True,jager,False,5,0,stale cered raker gager fager
+True,jalap,True,4,0,stale coral palay jalap
+True,jambo,False,5,0,stale caroa bando mambo zambo
+True,jasey,True,4,0,stale cered bases jasey
+True,jelab,False,5,0,stale cered legal belay melam
+True,jerez,False,5,0,stale cered herem verek bergy
+True,jerib,True,5,0,stale cered berri gerim jerib
+True,jingo,True,4,0,stale cordy broon jingo
+True,jinja,True,5,0,stale caroa pinda binna jinja
+True,jocum,True,4,0,stale cordy hocco jocum
+True,jokul,True,3,0,stale corol jokul
+True,joree,True,5,0,stale berne puree doree joree
+True,joshi,True,4,0,stale cordy bosun joshi
+True,jowly,False,5,0,stale could booly roily lowly
+True,jumba,True,5,0,stale caroa pinda gumma jumba
+True,jumbo,False,5,0,stale cordy broon gubbo humbo
+True,jumma,True,5,0,stale caroa pinda gumma jumma
+True,jural,False,5,0,stale coral lural dural mural
+True,jurat,True,5,0,stale caroa airan thrap jurat
+True,jutty,False,5,0,stale cordy tinty gutty putty
+True,kados,True,4,0,stale caroa basos kados
+True,kaiwi,False,5,0,stale caroa bandy maqui pappi
+True,kakke,False,5,0,stale carve bande gagee maize
+True,kalon,True,5,0,stale coral baloo galop kalon
+True,kamao,True,4,0,stale caroa bando kamao
+True,kaneh,False,5,0,stale cered baken manei ganef
+True,kapai,False,5,0,stale caroa bahan mapau papaw
+True,kashi,True,4,0,stale caroa basis kashi
+True,katar,True,5,0,stale caroa rabat takar katar
+True,kayak,True,5,0,stale caroa bahan mapau kayak
+True,keech,True,4,0,stale cered beech keech
+True,keeve,False,5,0,stale berne geode heeze feeze
+True,keita,True,5,0,stale cered teman batta keita
+True,kelek,False,5,0,stale cered level behen kelep
+True,ketty,False,5,0,stale cered temin betty petty
+True,kevel,False,5,0,stale cered level nevel bevel
+True,keyed,False,5,0,stale cered bebed feued vexed
+True,khair,True,4,0,stale crain apaid khair
+True,khaja,True,5,0,stale crain bhava dhava khaja
+True,khass,True,5,0,stale crass amass kvass khass
+True,khula,False,5,0,stale caroa bulla inula uvula
+True,kiack,True,4,0,stale crain huaca kiack
+True,killy,True,4,0,stale could billy killy
+True,kishy,True,5,0,stale cordy mussy pisky kishy
+True,kiswa,True,5,0,stale caroa wisha disna kiswa
+True,kiyas,True,5,0,stale caroa assis dinus kiyas
+True,klops,True,5,0,stale cross goods pilus klops
+True,knape,True,5,0,stale crane enage knave knape
+True,knark,True,4,0,stale crain ruana knark
+True,knead,True,4,0,stale cered adead knead
+True,kneed,True,4,0,stale cered ended kneed
+True,kneel,True,5,0,stale cered expel wheel kneel
+True,knell,True,5,0,stale cered whelp quell knell
+True,knoll,False,5,0,stale could ovolo broll whill
+True,knyaz,True,5,0,stale caroa aiwan unhad knyaz
+True,kodak,False,5,0,stale caroa boody nomad dadap
+True,kohua,False,5,0,stale caroa banda gooma poppa
+True,koine,False,5,0,stale berne chine dwine opine
+True,kokil,True,4,0,stale corol jokul kokil
+True,koppa,False,5,0,stale caroa banda gooma poppa
+True,kotal,False,5,0,stale coral total dotal notal
+True,krama,False,5,0,stale crain braxy grama drama
+True,kraut,True,5,0,stale crain trady graft kraut
+True,kreis,True,4,0,stale cered press kreis
+True,krone,False,5,0,stale berne crone prone irone
+True,kubba,False,5,0,stale caroa pinda gumma qubba
+True,kugel,False,5,0,stale cered monel gibel ouzel
+True,kusam,True,5,0,stale caroa assis unsad kusam
+True,kusti,True,5,0,stale curst tutty justo kusti
+True,laeti,True,4,0,stale cered theat laeti
+True,lagan,True,5,0,stale coral palay lauan lagan
+True,laigh,False,5,0,stale coral palma laund lairy
+True,lakie,False,5,0,stale carve bande galee flipe
+True,lamby,False,5,0,stale coral palma lamin lammy
+True,lanaz,True,5,0,stale coral palay lauan lanaz
+True,lance,True,3,0,stale carve lance
+True,langi,True,5,0,stale coral palma laund langi
+True,lanky,False,5,0,stale coral palma laund langi
+True,large,True,3,0,stale carve large
+True,larin,True,5,0,stale coral larva larid larin
+True,latex,True,4,0,stale cered laten latex
+True,latro,True,4,0,stale coral allot latro
+True,lauan,True,4,0,stale coral palay lauan
+True,laund,True,4,0,stale coral palma laund
+True,laxly,True,4,0,stale caroa bally laxly
+True,layne,True,5,0,stale carve bande laine layne
+True,lazar,True,4,0,stale coral urlar lazar
+True,leach,True,3,0,stale cered leach
+True,leaky,True,5,0,stale cered legal leavy leaky
+True,leant,True,3,0,stale teaey leant
+True,leash,True,3,0,stale crass leash
+True,least,True,2,0,stale least
+True,ledgy,True,4,0,stale cered ledol ledgy
+True,legal,True,3,0,stale cered legal
+True,leges,True,4,0,stale cered mesem leges
+True,lehua,False,5,0,stale cered legal lemma lexia
+True,lemur,True,5,0,stale cered reoil leery lemur
+True,lenth,True,5,0,stale tetel certy lento lenth
+True,letup,True,4,0,stale tetel cetin letup
+True,leuch,True,4,0,stale cered melic leuch
+True,levee,True,4,0,stale clone belee levee
+True,liana,True,4,0,stale crain plang liana
+True,liber,False,5,0,stale cered moler liner liver
+True,lichi,True,4,0,stale corol bilic lichi
+True,lifer,False,5,0,stale cered moler liner liver
+True,lifey,True,5,0,stale cered monel kiley lifey
+True,limby,True,5,0,stale corol plumy milky limby
+True,limmu,True,4,0,stale corol plumy limmu
+True,lingo,True,5,0,stale corol blown lindo lingo
+True,linin,True,4,0,stale corol plumy linin
+True,linon,True,4,0,stale corol pylon linon
+True,lithe,True,4,0,stale tilde clote lithe
+True,liver,True,5,0,stale cered moler liner liver
+True,loath,True,4,0,stale trail claut loath
+True,locus,True,3,0,stale cross locus
+True,logic,True,4,0,stale corol lochy logic
+True,logos,True,4,0,stale cross polos logos
+True,longa,True,4,0,stale coral palma longa
+True,loopy,True,5,0,stale corol boldo loony loopy
+True,lotic,True,4,0,stale corol tolyl lotic
+True,lotus,True,4,0,stale trist lusty lotus
+True,loxic,True,5,0,stale corol lochy logic loxic
+True,lumpy,True,4,0,stale corol plumy lumpy
+True,lupis,True,5,0,stale cross pilus lupus lupis
+True,lusty,True,3,0,stale trist lusty
+True,lysin,True,5,0,stale cross fusil lysis lysin
+True,lytta,True,4,0,stale coral talma lytta
+True,macco,True,4,0,stale caroa banco macco
+True,mafic,False,5,0,stale caroa manic magic mazic
+True,mains,True,5,0,stale caroa basis gains mains
+True,maint,True,5,0,stale caroa tanti matin maint
+True,maire,False,5,0,stale carve bagre haire vaire
+True,major,False,5,0,stale caroa radon payor gagor
+True,malic,True,4,0,stale coral lacca malic
+True,mango,True,4,0,stale caroa bando mango
+True,manna,False,5,0,stale caroa banda ganga mania
+True,manse,True,4,0,stale carse masse manse
+True,manso,True,4,0,stale caroa basso manso
+True,maple,False,5,0,stale cable dalle wanle hazle
+True,marid,True,4,0,stale caroa bardy marid
+True,masha,True,4,0,stale caroa massa masha
+True,masty,True,4,0,stale carat tatta masty
+True,match,False,5,0,stale caroa tacit hatch datch
+True,matin,True,4,0,stale caroa tanti matin
+True,matsu,True,5,0,stale carat tatta patio matsu
+True,matta,False,5,0,stale caroa tania batta patta
+True,matti,True,4,0,stale caroa tanti matti
+True,mazic,True,5,0,stale caroa manic magic mazic
+True,mecon,True,4,0,stale cered begin mecon
+True,medic,True,4,0,stale cered bedin medic
+True,medio,True,4,0,stale cered bedin medio
+True,melos,True,4,0,stale cered lessn melos
+True,mense,True,4,0,stale berne cense mense
+True,mercy,True,3,0,stale cered mercy
+True,mergh,True,5,0,stale cered berri germy mergh
+True,mesad,True,3,0,stale cered mesad
+True,mesne,True,3,0,stale berne mesne
+True,meson,True,4,0,stale cered messy meson
+True,messe,True,3,0,stale berne messe
+True,metad,True,4,0,stale cered tepid metad
+True,metra,True,5,0,stale cered retan tetra metra
+True,mewer,True,4,0,stale cered repen mewer
+True,mezzo,True,5,0,stale cered begin hempy mezzo
+True,miaow,False,5,0,stale crain bhava kiaki diamb
+True,miasm,True,5,0,stale crass guasa phasm miasm
+True,midgy,True,5,0,stale cordy dunny diddy midgy
+True,milty,True,4,0,stale corol tilty milty
+True,mimeo,True,4,0,stale cered money mimeo
+True,miner,False,5,0,stale cered roker guyer mimer
+True,minus,True,5,0,stale cordy bussu nisus minus
+True,miqra,True,4,0,stale caroa prima miqra
+True,mirid,True,4,0,stale cordy murid mirid
+True,missy,True,4,0,stale cordy mussy missy
+True,mitra,True,4,0,stale caroa tinta mitra
+True,mixen,True,5,0,stale cered money numen mixen
+True,mohar,False,5,0,stale caroa aroar boyar jowar
+True,moler,True,3,0,stale cered moler
+True,monad,True,5,0,stale caroa boody nomad monad
+True,monas,False,5,0,stale caroa assis psoas wokas
+True,monny,False,5,0,stale cordy boomy mommy moggy
+True,mooch,False,5,0,stale cordy hocco pooch hooch
+True,moorn,True,4,0,stale cordy bourn moorn
+True,moory,True,4,0,stale cordy roomy moory
+True,moost,True,4,0,stale curst boost moost
+True,moper,True,5,0,stale cered roker boyer moper
+True,moray,True,5,0,stale caroa boron dorad moray
+True,morel,True,3,0,stale cered morel
+True,morne,True,3,0,stale berne morne
+True,moroc,True,5,0,stale cordy porch roric moroc
+True,moste,True,3,0,stale terse moste
+True,motet,True,4,0,stale cered token motet
+True,motey,True,5,0,stale cered token motet motey
+True,mothy,True,5,0,stale cordy totty bothy mothy
+True,motte,True,4,0,stale terne cotte motte
+True,mouls,True,3,0,stale criss mouls
+True,mouly,True,3,0,stale could mouly
+True,mount,False,5,0,stale cordy tomin month notum
+True,mourn,True,4,0,stale cordy bourn mourn
+True,movie,False,5,0,stale berne coude momme pogge
+True,mowth,False,5,0,stale cordy tomin motto mouth
+True,mucky,True,4,0,stale cordy bucky mucky
+True,mudir,True,4,0,stale cordy druid mudir
+True,muggy,True,5,0,stale cordy pygmy minim muggy
+True,munch,True,4,0,stale cordy mucic munch
+True,murex,True,5,0,stale cered borer pyrex murex
+True,murly,True,5,0,stale could bully gumly murly
+True,murva,False,5,0,stale caroa birma murga murra
+True,musal,True,4,0,stale casal ursal musal
+True,mutch,True,5,0,stale cordy tutin hutch mutch
+True,nagor,True,5,0,stale caroa radon manor nagor
+True,naish,True,4,0,stale caroa basis naish
+True,namda,True,4,0,stale caroa banda namda
+True,namer,False,5,0,stale cered raker gager haver
+True,nanes,True,5,0,stale cered bases manes nanes
+True,nasab,True,5,0,stale caroa massa pasan nasab
+True,nasal,True,5,0,stale casal basal vasal nasal
+True,nawab,True,5,0,stale caroa bahan nabak nawab
+True,neddy,True,4,0,stale cered bedin neddy
+True,neele,True,5,0,stale ceile belle perle neele
+True,neffy,True,5,0,stale cered begin penny neffy
+True,neger,True,4,0,stale cered repen neger
+True,neist,True,4,0,stale cered besit neist
+True,neper,True,4,0,stale cered repen neper
+True,nesty,False,5,0,stale cered besit testy yesty
+True,nexum,True,5,0,stale cered begin penny nexum
+True,nexus,False,5,0,stale cered messy penis negus
+True,nicky,True,5,0,stale cordy bucky picky nicky
+True,nidor,True,4,0,stale cordy brood nidor
+True,nidus,True,4,0,stale cordy dinus nidus
+True,nifle,False,5,0,stale ceile mille didle pikle
+True,ninon,True,5,0,stale cordy broon onion ninon
+True,nisse,True,4,0,stale berne cosse nisse
+True,nitro,False,5,0,stale cordy troot rutin jitro
+True,noble,False,5,0,stale ceile duole bogle roble
+True,noded,True,4,0,stale cered boned noded
+True,noisy,False,5,0,stale cordy bossy goosy housy
+True,nondo,True,4,0,stale cordy hondo nondo
+True,nonya,True,5,0,stale caroa banda ponga nonya
+True,nonyl,False,5,0,stale corol jokul bozal kovil
+True,noose,True,4,0,stale berne cosse noose
+True,noria,True,5,0,stale caroa birma doria noria
+True,notan,True,4,0,stale caroa towan notan
+True,noted,False,5,0,stale cered tided outed moted
+True,nowed,True,5,0,stale cered boned noded nowed
+True,noxal,False,5,0,stale coral monal nogal nopal
+True,nubia,True,5,0,stale caroa pinda quina nubia
+True,nurly,False,5,0,stale could bully gumly fully
+True,nursy,True,5,0,stale cordy birsy pursy nursy
+True,nymil,True,5,0,stale corol pugil vigil nymil
+True,oasal,False,5,0,stale casal basal vasal nasal
+True,oasis,True,4,0,stale caroa basso oasis
+True,oaten,False,5,0,stale cered taken paten eaten
+True,ocque,True,4,0,stale berne coude ocque
+True,octan,True,4,0,stale caroa actin octan
+True,oddly,False,5,0,stale could broll ovolo dilli
+True,odeon,True,3,0,stale cered odeon
+True,odoom,True,4,0,stale cordy dhoon odoom
+True,oecus,True,4,0,stale cered mesic oecus
+True,oenin,False,5,0,stale cered begin hemin pekin
+True,offer,True,4,0,stale cered roker offer
+True,ogmic,False,5,0,stale cordy broon hucho ophic
+True,okapi,True,5,0,stale crain bhava kiaki okapi
+True,oleic,True,4,0,stale cered pleck oleic
+True,olive,False,5,0,stale clone glide blibe flipe
+True,omber,False,5,0,stale cered roker offer owner
+True,optic,True,4,0,stale cordy tutin optic
+True,orant,False,5,0,stale crain trant brant grant
+True,orgic,True,5,0,stale cordy orcin orbic orgic
+True,ornis,True,5,0,stale cordy broon frisk ornis
+True,ortet,True,4,0,stale cered token ortet
+True,ortho,True,4,0,stale cordy troot ortho
+True,osela,True,3,0,stale cella osela
+True,osmic,True,5,0,stale cordy bucko oscin osmic
+True,osmin,True,5,0,stale cordy broon oisin osmin
+True,ounce,True,4,0,stale berne conin ounce
+True,outdo,True,3,0,stale cordy outdo
+True,outen,True,5,0,stale cered token often outen
+True,outly,True,4,0,stale trill cutty outly
+True,ouzel,True,4,0,stale cered monel ouzel
+True,ovism,True,5,0,stale cordy broon husho ovism
+True,owser,True,5,0,stale cered riser noser owser
+True,padle,True,4,0,stale cable dalle padle
+True,pagan,True,5,0,stale caroa bahan pavan pagan
+True,pager,False,5,0,stale cered raker gager fager
+True,pahmi,False,5,0,stale caroa bandy maqui iambi
+True,pally,True,5,0,stale caroa bally wally pally
+True,panda,True,4,0,stale caroa banda panda
+True,panne,False,5,0,stale carve bande gange zanze
+True,panto,True,5,0,stale caroa bando manto panto
+True,pants,True,5,0,stale carat tatta masty pants
+True,pappy,False,5,0,stale caroa bandy gaumy yappy
+True,parah,False,5,0,stale caroa barad yaray param
+True,param,True,5,0,stale caroa barad yaray param
+True,parch,True,4,0,stale caroa baric parch
+True,parky,False,5,0,stale caroa bardy farmy parry
+True,parma,True,4,0,stale caroa baria parma
+True,parto,True,4,0,stale caroa tardy parto
+True,party,True,5,0,stale caroa tarin barth party
+True,pasha,True,4,0,stale caroa massa pasha
+True,pater,False,5,0,stale cered tater rater mater
+True,patly,True,5,0,stale carat tally fatly patly
+True,patta,True,5,0,stale caroa tania batta patta
+True,pawer,False,5,0,stale cered raker gager haver
+True,payer,False,5,0,stale cered raker gager haver
+True,peace,True,4,0,stale crane apace peace
+True,peasy,True,3,0,stale cered peasy
+True,peaty,True,4,0,stale teaey featy peaty
+True,pedro,False,5,0,stale cered bedin redox vedro
+True,pedum,True,5,0,stale cered bedin hedgy pedum
+True,peepy,True,5,0,stale cered beefy weeny peepy
+True,peeve,False,5,0,stale berne geode heeze feeze
+True,pelon,True,3,0,stale cered pelon
+True,penal,True,4,0,stale cered legal penal
+True,peony,True,5,0,stale cered begin penny peony
+True,perdu,True,3,0,stale cered perdu
+True,peril,True,3,0,stale cered peril
+True,perty,True,4,0,stale cered perit perty
+True,pewee,True,5,0,stale berne geode heeze pewee
+True,phare,True,4,0,stale crane whare phare
+True,phase,True,4,0,stale cease prase phase
+True,phono,True,4,0,stale cordy broon phono
+True,phyla,False,5,0,stale caroa bulla viola dupla
+True,piano,False,5,0,stale crain bhang anana viand
+True,pichi,True,4,0,stale cordy mucic pichi
+True,pidan,True,4,0,stale caroa aiwan pidan
+True,piezo,True,4,0,stale cered pheon piezo
+True,pikel,True,5,0,stale cered monel gibel pikel
+True,pinch,False,5,0,stale cordy mucic kinch hinch
+True,pinda,True,3,0,stale caroa pinda
+True,pinon,False,5,0,stale cordy broon onion ninon
+True,pious,True,5,0,stale cordy broon myops pious
+True,pishu,True,4,0,stale cordy bussu pishu
+True,place,True,5,0,stale blade flane glare place
+True,plage,True,5,0,stale blade flane glare plage
+True,plate,False,5,0,stale trade alate blate elate
+True,platy,True,4,0,stale trail claut platy
+True,plaud,True,4,0,stale crain blady plaud
+True,pleat,True,4,0,stale cered theat pleat
+True,pleck,True,3,0,stale cered pleck
+True,plier,False,5,0,stale cered moler liner flier
+True,plomb,False,5,0,stale corol blown globy uloid
+True,plote,True,4,0,stale tilde clote plote
+True,pluck,False,5,0,stale corol bilic lunch gluck
+True,plyer,False,5,0,stale cered moler liner uller
+True,pobby,False,5,0,stale cordy boomy gobby nobby
+True,pocky,True,3,0,stale cordy pocky
+True,polka,True,4,0,stale coral palma polka
+True,polyp,True,5,0,stale corol goldy yolky polyp
+True,poney,True,4,0,stale cered money poney
+True,pored,True,3,0,stale cered pored
+True,poros,True,3,0,stale cordy poros
+True,porus,True,4,0,stale cordy poros porus
+True,posey,True,5,0,stale cered mosey nosey posey
+True,potto,True,5,0,stale cordy tomin bouto potto
+True,poulp,True,5,0,stale could mouly loulu poulp
+True,pouty,False,5,0,stale cordy totty booty gouty
+True,poyou,True,5,0,stale cordy yogin boomy poyou
+True,praam,True,5,0,stale crain braxy grama praam
+True,prase,True,3,0,stale cease prase
+True,price,True,4,0,stale berne crore price
+True,prick,True,5,0,stale cordy brick wrick prick
+True,pridy,True,4,0,stale cordy rindy pridy
+True,prill,True,4,0,stale could billy prill
+True,prime,True,5,0,stale berne crore grume prime
+True,primy,True,5,0,stale cordy rhymy grimy primy
+True,prine,True,5,0,stale berne crone urine prine
+True,print,True,5,0,stale cordy thirt fritt print
+True,privy,False,5,0,stale cordy rhymy briny gripy
+True,prote,True,5,0,stale terne cotte wrote prote
+True,proto,True,4,0,stale cordy troot proto
+True,prune,True,5,0,stale berne crone urine prune
+True,pshaw,True,4,0,stale caroa assis pshaw
+True,pubic,True,4,0,stale cordy mucic pubic
+True,pudgy,True,5,0,stale cordy dunny muddy pudgy
+True,puffy,False,5,0,stale cordy pygmy pinny puppy
+True,puggy,True,5,0,stale cordy pygmy piggy puggy
+True,puker,True,5,0,stale cered roker hiker puker
+True,pukka,True,5,0,stale caroa pinda phyma pukka
+True,punty,True,5,0,stale cordy tinty bunty punty
+True,purdy,True,3,0,stale cordy purdy
+True,purer,True,5,0,stale cered borer firer purer
+True,putty,True,5,0,stale cordy tinty gutty putty
+True,pyche,True,5,0,stale berne coude miche pyche
+True,pylic,True,5,0,stale corol bilic xylic pylic
+True,pyxie,True,4,0,stale berne coude pyxie
+True,quake,True,5,0,stale crane adage buaze quake
+True,quaky,True,5,0,stale crain bhava woady quaky
+True,quash,True,4,0,stale crass guasa quash
+True,quata,True,4,0,stale crain tuath quata
+True,quave,False,5,0,stale crane adage buaze quake
+True,queer,False,5,0,stale cered green emeer wheer
+True,queme,False,5,0,stale berne cheve oxeye queue
+True,query,True,5,0,stale cered grein ewery query
+True,quila,True,4,0,stale caroa bulla quila
+True,quill,True,4,0,stale could bully quill
+True,quink,True,5,0,stale cordy humin nunni quink
+True,quirt,True,4,0,stale cordy thirt quirt
+True,quits,True,5,0,stale curst tutty justo quits
+True,rabic,True,3,0,stale caroa rabic
+True,radon,True,3,0,stale caroa radon
+True,raffe,False,5,0,stale carve bagre razee ramie
+True,ralph,False,5,0,stale coral laura baldy malik
+True,ramal,True,5,0,stale coral urnal riyal ramal
+True,ramet,True,4,0,stale cered tater ramet
+True,rammy,True,4,0,stale caroa ranid rammy
+True,rance,True,4,0,stale carve nacre rance
+True,ranid,True,3,0,stale caroa ranid
+True,ranty,True,5,0,stale caroa rakit ratty ranty
+True,raphe,False,5,0,stale carve bagre razee ramie
+True,raspy,True,5,0,stale caroa basis raser raspy
+True,rater,True,4,0,stale cered tater rater
+True,rauli,True,4,0,stale caroa rally rauli
+True,raupo,False,5,0,stale caroa bando haori razoo
+True,ravel,True,5,0,stale cered laker lapel ravel
+True,raver,False,5,0,stale cered raker raper rager
+True,rayon,True,4,0,stale caroa radon rayon
+True,react,True,5,0,stale teaey beant peart react
+True,reasy,True,4,0,stale cered reask reasy
+True,rebeg,False,5,0,stale cered repen remex rever
+True,rebia,True,5,0,stale cered refan regma rebia
+True,rebid,True,4,0,stale cered redid rebid
+True,recon,True,4,0,stale cered reccy recon
+True,recto,True,5,0,stale cered retin recut recto
+True,reddy,False,5,0,stale cered bedin redox redux
+True,redia,True,4,0,stale cered redan redia
+True,redry,False,5,0,stale cered bedin redox redux
+True,redue,True,4,0,stale berne cedre redue
+True,reeky,True,5,0,stale cered beery reefy reeky
+True,reesk,True,3,0,stale cered reesk
+True,refly,True,4,0,stale cered reply refly
+True,reges,True,4,0,stale cered renes reges
+True,regia,True,5,0,stale cered refan regma regia
+True,relax,False,5,0,stale cered belar relap relay
+True,relay,True,5,0,stale cered belar relap relay
+True,renet,True,4,0,stale cered repen renet
+True,renew,True,5,0,stale cered repen reneg renew
+True,repel,True,4,0,stale cered level repel
+True,rerub,True,5,0,stale cered berri rerob rerub
+True,rerun,True,4,0,stale cered berri rerun
+True,resay,True,4,0,stale cered resaw resay
+True,resow,True,5,0,stale cered resin resup resow
+True,retag,True,5,0,stale cered retan retax retag
+True,retch,True,4,0,stale cered retin retch
+True,retip,True,5,0,stale cered temin refit retip
+True,revel,True,4,0,stale cered level revel
+True,revet,False,5,0,stale cered repen rewet reget
+True,rhamn,True,3,0,stale crain rhamn
+True,rheum,True,5,0,stale cered grein ewery rheum
+True,ricer,True,3,0,stale cered ricer
+True,riden,True,4,0,stale cered boden riden
+True,riley,True,4,0,stale cered moler riley
+True,ripen,True,4,0,stale cered roker ripen
+True,river,False,5,0,stale cered roker rimer riper
+True,roach,True,5,0,stale crain acara ruach roach
+True,rogan,True,5,0,stale caroa aroar rowan rogan
+True,rohan,False,5,0,stale caroa aroar rowan rogan
+True,roily,True,4,0,stale could booly roily
+True,romal,True,4,0,stale coral royal romal
+True,rompu,False,5,0,stale cordy bourn robur rozum
+True,ronde,True,4,0,stale berne ringe ronde
+True,roofy,True,5,0,stale cordy roomy rooky roofy
+True,roper,True,5,0,stale cered roker rower roper
+True,roral,False,5,0,stale coral boral loral poral
+True,rotch,True,4,0,stale cordy rotor rotch
+True,rouky,False,5,0,stale cordy roomy rougy roupy
+True,route,True,4,0,stale terne cotte route
+True,rover,False,5,0,stale cered roker rower roper
+True,rowdy,True,3,0,stale cordy rowdy
+True,ruble,True,5,0,stale ceile duole bugle ruble
+True,ruddy,True,4,0,stale cordy rindy ruddy
+True,ruler,False,5,0,stale cered moler uller puler
+True,runic,True,5,0,stale cordy brick ricin runic
+True,rusma,True,4,0,stale caroa kisra rusma
+True,saber,False,5,0,stale seron sweer saker saver
+True,sadly,True,3,0,stale sarsa sadly
+True,saker,True,4,0,stale seron sweer saker
+True,salep,True,4,0,stale seral sleep salep
+True,salic,True,5,0,stale salal salon salix salic
+True,sally,False,5,0,stale sarsa sadly saily sably
+True,salty,False,5,0,stale salal salon salic salta
+True,saman,True,5,0,stale saron sasin sapan saman
+True,samen,False,5,0,stale seron sheen safen sazen
+True,sappy,False,5,0,stale saron sadic sammy savvy
+True,sarip,True,5,0,stale saron sarra sarif sarip
+True,sarus,True,5,0,stale saron sarra sarif sarus
+True,sassy,False,5,0,stale saron sadic sammy savvy
+True,sauld,True,4,0,stale sarsa sadly sauld
+True,saute,True,4,0,stale strae tatie saute
+True,sauve,True,5,0,stale scrae sahme sadhe sauve
+True,saver,True,5,0,stale seron sweer saker saver
+True,sawah,False,5,0,stale saron sadic sammy saugh
+True,sawer,False,5,0,stale seron sweer saber saver
+True,scaff,True,5,0,stale scarn scaup scads scaff
+True,scamp,True,4,0,stale scarn scaup scamp
+True,scarf,True,5,0,stale scarn scarp scary scarf
+True,scary,True,4,0,stale scarn scarp scary
+True,scaul,True,3,0,stale slain scaul
+True,scaur,False,5,0,stale scarn scads scamp scary
+True,scawd,True,5,0,stale scarn scaup scads scawd
+True,sceat,True,5,0,stale seron sheet sweat sceat
+True,scena,True,4,0,stale seron snead scena
+True,schwa,True,4,0,stale saron sifac schwa
+True,sclaw,True,5,0,stale salal solan splay sclaw
+True,scler,False,5,0,stale seron sleer sluer siper
+True,sclim,True,4,0,stale solon silyl sclim
+True,scone,True,3,0,stale seine scone
+True,scoon,True,3,0,stale scrin scoon
+True,scopa,True,4,0,stale saron scoad scopa
+True,scour,True,3,0,stale scrin scour
+True,scowl,True,5,0,stale solon slorp slosh scowl
+True,scrae,True,2,0,stale scrae
+True,scrat,True,3,0,stale saron scrat
+True,scray,False,5,0,stale saron scrap scram scraw
+True,scrob,False,5,0,stale scrin scrod scroo scrog
+True,scruf,False,5,0,stale scrin scrod scrum scrub
+True,scull,True,2,0,stale scull
+True,seavy,True,4,0,stale scarn seamy seavy
+True,secos,True,4,0,stale seron sekos secos
+True,seech,True,5,0,stale seron sewed seepy seech
+True,seedy,False,5,0,stale seron sewed sedgy seepy
+True,segue,True,4,0,stale seine serge segue
+True,sella,True,2,0,stale sella
+True,selly,True,2,0,stale selly
+True,sence,True,4,0,stale seine serge sence
+True,sepad,True,3,0,stale seron sepad
+True,sepic,True,4,0,stale seron sewed sepic
+True,sepoy,True,4,0,stale seron sekos sepoy
+True,sequa,False,5,0,stale seron sepad sesma sepia
+True,serab,False,5,0,stale seron serra seraw serau
+True,seral,True,2,0,stale seral
+True,serif,False,5,0,stale seron serry sereh serum
+True,serta,True,3,0,stale seron serta
+True,sesma,True,4,0,stale seron sepad sesma
+True,sesti,True,4,0,stale seron seity sesti
+True,setal,True,2,0,stale setal
+True,seton,True,3,0,stale seron seton
+True,sexly,True,3,0,stale selly sexly
+True,sfoot,False,5,0,stale scrin shott spout shoot
+True,shaft,True,4,0,stale scant spart shaft
+True,shako,False,5,0,stale scarn swamp shady shahi
+True,shaky,True,5,0,stale scarn swamp shady shaky
+True,shape,True,4,0,stale spane scape shape
+True,shark,True,5,0,stale scarn sharp shard shark
+True,shawy,False,5,0,stale scarn swamp shady shaky
+True,sheik,True,5,0,stale seron skeed speck sheik
+True,sheld,True,3,0,stale selly sheld
+True,shell,True,5,0,stale selly skell spell shell
+True,shiel,False,5,0,stale seron sleep silex spiel
+True,shirl,True,4,0,stale solon slish shirl
+True,shirr,True,3,0,stale scrin shirr
+True,shivy,True,5,0,stale scrin shiko shish shivy
+True,shoji,False,5,0,stale scrin shiko shooi shogi
+True,shole,True,4,0,stale sidle spole shole
+True,shoot,True,5,0,stale scrin shott shout shoot
+True,shore,True,5,0,stale seine spode scoke shore
+True,shree,True,4,0,stale seine scree shree
+True,shrew,True,4,0,stale seron shred shrew
+True,shrog,True,5,0,stale scrin sorus shood shrog
+True,shrug,False,5,0,stale scrin sorus syrup shrub
+True,shuba,True,4,0,stale saron sifac shuba
+True,sider,False,5,0,stale seron sheer spier siver
+True,sieve,True,4,0,stale seine siege sieve
+True,sight,True,4,0,stale scrin shift sight
+True,sigma,True,4,0,stale saron sifac sigma
+True,silty,True,4,0,stale sotol sluit silty
+True,silyl,True,3,0,stale solon silyl
+True,sinew,True,5,0,stale seron shend sneer sinew
+True,sithe,True,4,0,stale snite sotie sithe
+True,sixth,True,5,0,stale scrin shift sidth sixth
+True,sixty,False,5,0,stale scrin shift sitio sidth
+True,sizar,True,5,0,stale saron sikar simar sizar
+True,sized,False,5,0,stale seron skeed spied sided
+True,skair,False,5,0,stale scarn shady swami spaik
+True,skate,True,5,0,stale state spate shade skate
+True,skean,True,5,0,stale seron sheen spean skean
+True,skeer,False,5,0,stale seron sheer sweer speer
+True,skeif,False,5,0,stale seron skeed skemp skewy
+True,skice,False,5,0,stale seine shide spike skime
+True,skill,False,5,0,stale scull shill spill swill
+True,skirl,True,5,0,stale solon slish swirl skirl
+True,skirp,False,5,0,stale scrin shirr swird spiry
+True,skirt,False,5,0,stale scrin shirt spirt slirt
+True,skulp,True,5,0,stale scull souly skulk skulp
+True,skunk,False,5,0,stale scrin sonny spung spunk
+True,skuse,False,5,0,stale seine spode surge scuse
+True,skyre,True,5,0,stale seine spode surge skyre
+True,slamp,True,4,0,stale slain slash slamp
+True,slave,False,5,0,stale slane slare slape slake
+True,slent,True,3,0,stale sleet slent
+True,slept,True,4,0,stale sleet slent slept
+True,slite,True,2,0,stale slite
+True,sloan,True,3,0,stale salal sloan
+True,slock,False,5,0,stale solon slorp slosh sloyd
+True,slone,True,2,0,stale slone
+True,sloom,True,4,0,stale solon sloop sloom
+True,sloop,True,3,0,stale solon sloop
+True,slopy,True,5,0,stale solon slorp slops slopy
+True,slour,False,5,0,stale solon slorp slosh sloyd
+True,smack,False,5,0,stale scarn spack swack shack
+True,smalt,True,5,0,stale scalt spalt shalt smalt
+True,smarm,False,5,0,stale scarn sharp sward soary
+True,smart,True,5,0,stale scant spart swart smart
+True,smash,False,5,0,stale scarn swamp smaik smalm
+True,smile,True,5,0,stale sidle spile swile smile
+True,smock,False,5,0,stale scrin shuck spick shock
+True,smoky,True,5,0,stale scrin shood spoky smoky
+True,smolt,True,4,0,stale stilt scull smolt
+True,smore,False,5,0,stale seine spode scoke shore
+True,smuse,False,5,0,stale seine spode surge scuse
+True,smyth,True,5,0,stale scrin shott south smyth
+True,snaps,False,5,0,stale scarn spann snafu snapy
+True,snapy,True,5,0,stale scarn spann snafu snapy
+True,sneap,True,5,0,stale seron snead sneak sneap
+True,snick,True,3,0,stale scrin snick
+True,snout,True,4,0,stale scrin shott snout
+True,snowy,True,4,0,stale scrin sonny snowy
+True,snurl,True,4,0,stale solon slink snurl
+True,socle,True,5,0,stale sidle spole sowle socle
+True,sodic,True,4,0,stale scrin socii sodic
+True,softy,True,4,0,stale scrin shott softy
+True,soken,True,4,0,stale seron sheen soken
+True,solan,True,3,0,stale salal solan
+True,solen,True,4,0,stale seron skeen solen
+True,sonic,True,3,0,stale scrin sonic
+True,sorra,True,4,0,stale saron sorva sorra
+True,sough,True,4,0,stale scrin shood sough
+True,sower,False,5,0,stale seron sheer sober soger
+True,sowse,False,5,0,stale seine spode soree souse
+True,spade,True,5,0,stale spane spare space spade
+True,spald,True,5,0,stale scala shaly spall spald
+True,spale,True,3,0,stale scale spale
+True,spall,True,4,0,stale scala shaly spall
+True,spalt,True,3,0,stale scalt spalt
+True,spave,False,5,0,stale spane spare space spade
+True,speak,True,4,0,stale seron skeed speak
+True,speal,True,5,0,stale seral sheal sweal speal
+True,spece,True,4,0,stale seine scree spece
+True,specs,False,5,0,stale seron skeed spewy speck
+True,spelt,True,5,0,stale tellt skeet swelt spelt
+True,spice,False,5,0,stale seine shide spike spire
+True,spiro,False,5,0,stale scrin shirr swird spiry
+True,split,True,4,0,stale sotol sluit split
+True,spoil,True,4,0,stale solon slorp spoil
+True,spong,True,4,0,stale scrin sonny spong
+True,spoof,False,5,0,stale scrin shood spoom spook
+True,spook,True,5,0,stale scrin shood spoom spook
+True,sprad,False,5,0,stale saron scrap shrap spray
+True,sprag,False,5,0,stale saron scrap shrap spray
+True,spret,True,3,0,stale seron spret
+True,sprig,True,5,0,stale scrin siris shrip sprig
+True,sprit,True,3,0,stale scrin sprit
+True,spumy,True,4,0,stale scrin shood spumy
+True,squab,False,5,0,stale saron sifac subah squaw
+True,squad,False,5,0,stale saron sifac subah squaw
+True,squam,False,5,0,stale saron sifac subah squaw
+True,sruti,False,5,0,stale scrin shirt sitio spirt
+True,stack,False,5,0,stale stain stays start staup
+True,stalk,True,3,0,stale stall stalk
+True,stare,True,3,0,stale stane stare
+True,stark,False,5,0,stale stain stays start stary
+True,state,False,5,0,stale stane stare stage stake
+True,stauk,False,5,0,stale stain stays start staup
+True,stchi,True,4,0,stale strid stion stchi
+True,stean,True,3,0,stale strad stean
+True,steer,True,4,0,stale seron stert steer
+True,stich,True,5,0,stale strid stion stith stich
+True,stick,False,5,0,stale strid stion stith stimy
+True,still,True,2,0,stale still
+True,stink,False,5,0,stale strid stion stint sting
+True,stion,True,3,0,stale strid stion
+True,stite,True,5,0,stale stine stipe stife stite
+True,stive,False,5,0,stale stine stipe stife stite
+True,stoat,True,4,0,stale stria satan stoat
+True,stoke,False,5,0,stale stine stere stude stope
+True,stone,True,3,0,stale stine stone
+True,stony,True,4,0,stale strid stoon stony
+True,stook,False,5,0,stale strid stoon stoop stoot
+True,storm,False,5,0,stale strid sturt story stork
+True,story,True,4,0,stale strid sturt story
+True,stoss,False,5,0,stale strid stoon stoup stogy
+True,stout,True,5,0,stale strid stoon stoup stout
+True,strap,False,5,0,stale stria strad stray stram
+True,strey,True,4,0,stale seron stret strey
+True,strit,True,3,0,stale strid strit
+True,strum,True,5,0,stale strid stroy struv strum
+True,strut,False,5,0,stale strid stroy struv strum
+True,stulm,True,4,0,stale still stylo stulm
+True,stunk,False,5,0,stale strid stoon stunt stung
+True,styan,True,4,0,stale stria satan styan
+True,style,True,5,0,stale stile stele stole style
+True,suber,True,5,0,stale seron sheer spier suber
+True,succi,True,4,0,stale scrin spick succi
+True,sugan,True,4,0,stale saron aiwan sugan
+True,sugar,True,4,0,stale saron sikar sugar
+True,sulea,True,5,0,stale seral sleep solea sulea
+True,sumac,True,4,0,stale saron sifac sumac
+True,sunny,True,4,0,stale scrin sonny sunny
+True,surat,True,5,0,stale saron scrat sprat surat
+True,surfy,False,5,0,stale scrin sorus syrup surgy
+True,surge,True,4,0,stale seine spode surge
+True,surgy,True,5,0,stale scrin sorus syrup surgy
+True,swage,False,5,0,stale spane scare shade suave
+True,swale,True,5,0,stale scale spale shale swale
+True,swang,True,5,0,stale scarn spann shank swang
+True,swego,True,5,0,stale seron skeed spewy swego
+True,swelp,False,5,0,stale selly sheld spelk skelp
+True,swept,True,4,0,stale seron sheet swept
+True,swift,True,4,0,stale scrin shift swift
+True,swimy,True,4,0,stale scrin shiko swimy
+True,swoop,True,5,0,stale scrin shood spoom swoop
+True,swosh,False,5,0,stale scrin shood sposh shush
+True,syrma,True,5,0,stale saron scrap surra syrma
+True,tabla,True,5,0,stale carat tatta taula tabla
+True,tabog,True,5,0,stale caroa tarot taboo tabog
+True,taboo,True,4,0,stale caroa tarot taboo
+True,tagua,True,4,0,stale caroa tania tagua
+True,tahil,True,4,0,stale coral datil tahil
+True,tahua,True,5,0,stale caroa tania tagua tahua
+True,taise,True,5,0,stale carse tasse tawse taise
+True,takin,True,4,0,stale caroa tanti takin
+True,takyr,True,4,0,stale caroa rakit takyr
+True,talak,True,4,0,stale coral allan talak
+True,taluk,True,5,0,stale coral talma talky taluk
+True,tamer,True,5,0,stale cered tater tayer tamer
+True,tanka,False,5,0,stale caroa tania tanga tanha
+True,tansy,True,5,0,stale carat tatta taxis tansy
+True,taper,False,5,0,stale cered tater tayer tamer
+True,taraf,True,5,0,stale caroa tarin tarau taraf
+True,tarot,True,3,0,stale caroa tarot
+True,tarse,True,3,0,stale carse tarse
+True,tasco,True,4,0,stale carat tacit tasco
+True,taste,True,3,0,stale carse taste
+True,tatie,True,3,0,stale carte tatie
+True,tatou,False,5,0,stale caroa tarot taxon taboo
+True,taupe,True,4,0,stale carte tatie taupe
+True,taver,False,5,0,stale cered tater tayer tamer
+True,tayir,True,5,0,stale caroa rakit tapir tayir
+True,tayra,True,4,0,stale caroa tania tayra
+True,teary,True,4,0,stale teaey teaty teary
+True,teens,True,4,0,stale cered teest teens
+True,teeny,True,4,0,stale cered teety teeny
+True,teind,True,4,0,stale cered tepid teind
+True,tejon,True,5,0,stale cered temin tenon tejon
+True,tepee,False,5,0,stale terne tedge tembe tekke
+True,tetch,True,5,0,stale cered tecon techy tetch
+True,tetel,True,2,0,stale tetel
+True,tetra,True,4,0,stale cered retan tetra
+True,tewit,True,4,0,stale cered temin tewit
+True,thank,True,5,0,stale crain twant thana thank
+True,thatn,True,3,0,stale crain thatn
+True,thawy,True,4,0,stale crain tuath thawy
+True,thisn,True,4,0,stale curst tossy thisn
+True,thoft,True,5,0,stale cordy timon thowt thoft
+True,thone,True,3,0,stale terne thone
+True,thoro,True,4,0,stale cordy troot thoro
+True,thowt,True,4,0,stale cordy timon thowt
+True,thram,True,5,0,stale caroa airan thrap thram
+True,threw,True,5,0,stale cered tirer tored threw
+True,thrip,True,4,0,stale cordy burin thrip
+True,throw,False,5,0,stale cordy turio troot throb
+True,thurm,True,4,0,stale cordy thirt thurm
+True,ticer,True,4,0,stale cered titer ticer
+True,ticky,True,4,0,stale cordy tutty ticky
+True,tidal,True,3,0,stale coral tidal
+True,tiger,False,5,0,stale cered token timer titer
+True,tikur,True,4,0,stale cordy thirt tikur
+True,tilde,True,2,0,stale tilde
+True,timbe,True,5,0,stale terne toque tithe timbe
+True,tiple,True,3,0,stale title tiple
+True,tippy,True,5,0,stale cordy tinty tibby tippy
+True,tirer,True,3,0,stale cered tirer
+True,tirve,True,4,0,stale terne torve tirve
+True,titer,True,5,0,stale cered token timer titer
+True,titty,True,4,0,stale cordy tinty titty
+True,tizzy,False,5,0,stale cordy tinty tibby tippy
+True,toise,True,3,0,stale terse toise
+True,toman,True,4,0,stale caroa towan toman
+True,tommy,True,4,0,stale cordy totty tommy
+True,tonal,True,4,0,stale coral total tonal
+True,toner,True,4,0,stale cered token toner
+True,tored,True,4,0,stale cered tired tored
+True,torse,True,3,0,stale terse torse
+True,touse,True,4,0,stale terse toise touse
+True,tousy,True,3,0,stale curst tousy
+True,tovar,True,5,0,stale caroa troat towan tovar
+True,towai,True,4,0,stale caroa towan towai
+True,towny,False,5,0,stale cordy totty tommy toppy
+True,toxin,True,4,0,stale cordy tomin toxin
+True,trace,True,3,0,stale trade trace
+True,track,True,4,0,stale crain tract track
+True,trady,True,3,0,stale crain trady
+True,tragi,True,4,0,stale crain trait tragi
+True,trait,True,3,0,stale crain trait
+True,trama,True,5,0,stale crain trady tramp trama
+True,trave,True,5,0,stale trade trace trame trave
+True,trock,True,4,0,stale cordy troot trock
+True,troll,True,4,0,stale trill trull troll
+True,tronc,True,5,0,stale cordy troot trock tronc
+True,trone,True,4,0,stale terne trine trone
+True,trull,True,3,0,stale trill trull
+True,trunk,True,5,0,stale cordy thirt trump trunk
+True,tryst,True,4,0,stale curst trist tryst
+True,tsubo,True,5,0,stale curst totty onkos tsubo
+True,tubby,True,5,0,stale cordy tinty thymy tubby
+True,tufty,True,4,0,stale cordy tinty tufty
+True,tugui,True,4,0,stale cordy tutin tugui
+True,tuism,True,4,0,stale curst tutty tuism
+True,tupik,True,5,0,stale cordy tutin tubig tupik
+True,turns,True,5,0,stale curst turus turps turns
+True,twalt,True,2,0,stale twalt
+True,tweag,True,5,0,stale cered theat tweak tweag
+True,tweeg,True,5,0,stale cered theet tween tweeg
+True,tweel,True,3,0,stale tetel tweel
+True,twice,False,5,0,stale terne toque tithe tydie
+True,twick,True,5,0,stale cordy tutin thick twick
+True,twire,True,4,0,stale terne titre twire
+True,tying,False,5,0,stale cordy zymin hying vying
+True,tylus,True,4,0,stale trist tolyl tylus
+True,udder,False,5,0,stale cered boden rider fuder
+True,udell,True,3,0,stale cered udell
+True,umbel,True,5,0,stale cered monel gymel umbel
+True,umble,True,5,0,stale ceile duole boule umble
+True,unamo,True,5,0,stale crain anana unadd unamo
+True,unapt,True,4,0,stale crain twant unapt
+True,unary,False,5,0,stale crain ruana unark unarm
+True,unbet,False,5,0,stale cered token innet unmet
+True,unbog,True,4,0,stale cordy broon unbog
+True,unboy,False,5,0,stale cordy boomy gibby upbuy
+True,uncoy,True,4,0,stale cordy bucky uncoy
+True,uncus,True,4,0,stale cordy mucic uncus
+True,undim,True,5,0,stale cordy undid undig undim
+True,undug,True,4,0,stale cordy undid undug
+True,unget,False,5,0,stale cered token innet unmet
+True,ungka,False,5,0,stale caroa pinda wunna ungum
+True,unhex,False,5,0,stale cered money inken unpeg
+True,unhid,True,5,0,stale cordy undid unbid unhid
+True,unify,True,5,0,stale cordy pygmy finny unify
+True,uninn,True,4,0,stale cordy humin uninn
+True,unite,True,5,0,stale terne cotte pinte unite
+True,unkin,True,5,0,stale cordy humin unpin unkin
+True,unlaw,True,5,0,stale coral palay bulak unlaw
+True,unmix,True,4,0,stale cordy humin unmix
+True,unode,True,4,0,stale berne conin unode
+True,unoil,True,4,0,stale corol broil unoil
+True,unred,True,5,0,stale cered pored wired unred
+True,unset,True,5,0,stale cered motet inset unset
+True,unson,True,4,0,stale cordy broon unson
+True,until,True,4,0,stale corol ticul until
+True,unwig,True,4,0,stale cordy humin unwig
+True,upbay,True,5,0,stale caroa aiwan upwax upbay
+True,upcry,True,4,0,stale cordy rucky upcry
+True,upper,False,5,0,stale cered roker guyer unmew
+True,upsun,True,5,0,stale cordy bussu unsun upsun
+True,upsup,True,5,0,stale cordy bussu unsun upsup
+True,uptie,True,5,0,stale terne cotte withe uptie
+True,urare,False,5,0,stale crane grade brake frame
+True,urase,True,5,0,stale cease prase frase urase
+True,urdee,False,5,0,stale berne crore grege drupe
+True,urent,True,5,0,stale cered treen frett urent
+True,urnae,True,5,0,stale carve afire arnee urnae
+True,ursal,True,3,0,stale casal ursal
+True,usher,True,4,0,stale cered riser usher
+True,usnea,False,5,0,stale cered bases askew aspen
+True,uster,True,5,0,stale cered roset titer uster
+True,usurp,True,5,0,stale cordy briss rufus usurp
+True,utile,True,2,0,stale utile
+True,uvver,False,5,0,stale cered roker guyer unmew
+True,vache,True,5,0,stale carve bache hache vache
+True,vagal,False,5,0,stale coral banal gayal halal
+True,vague,False,5,0,stale carve bande gazee gaffe
+True,vajra,True,5,0,stale caroa bajra daira vajra
+True,valet,False,5,0,stale cered laten palet galet
+True,value,True,5,0,stale carve galee belie value
+True,valve,True,4,0,stale carve halve valve
+True,vaned,False,5,0,stale cered baked waved dazed
+True,varan,False,5,0,stale caroa barad yaray param
+True,varna,False,5,0,stale caroa baria parma narra
+True,varve,False,5,0,stale carve warve barbe parge
+True,vasty,False,5,0,stale carat tatta masty wasty
+True,vaudy,False,5,0,stale caroa bandy daddy maidy
+True,veery,False,5,0,stale cered beery jeery peery
+True,veiny,False,5,0,stale cered begin penni zemni
+True,velal,True,4,0,stale cered legal velal
+True,velic,True,4,0,stale cered melic velic
+True,venin,False,5,0,stale cered begin hemin pekin
+True,venom,False,5,0,stale cered begin penny genom
+True,verek,True,4,0,stale cered herem verek
+True,verso,True,4,0,stale cered meros verso
+True,verve,False,5,0,stale berne merge eerie verre
+True,vetch,False,5,0,stale cered tecon metic fetch
+True,vinal,True,5,0,stale coral banal uinal vinal
+True,vinta,True,5,0,stale caroa tinta pinta vinta
+True,vireo,True,4,0,stale cered borer vireo
+True,viron,True,5,0,stale cordy boron huron viron
+True,vison,True,5,0,stale cordy broon unson vison
+True,votal,False,5,0,stale coral total dotal notal
+True,wader,True,5,0,stale cered daver fader wader
+True,wadna,True,4,0,stale caroa banda wadna
+True,wages,False,5,0,stale cered bases manes gapes
+True,wakes,False,5,0,stale cered bases manes gapes
+True,wakif,False,5,0,stale caroa bandy maqui hafiz
+True,wakon,True,5,0,stale caroa bahoo wagon wakon
+True,wamel,True,5,0,stale cered lamel hamel wamel
+True,waned,False,5,0,stale cered baked waved waged
+True,warch,False,5,0,stale caroa baric parch march
+True,warth,False,5,0,stale caroa tarin barth garth
+True,warty,False,5,0,stale caroa tarin barth party
+True,washy,False,5,0,stale caroa basis gassy dashy
+True,wauch,True,5,0,stale caroa manic bacca wauch
+True,wawah,True,5,0,stale caroa bahan hakam wawah
+True,weave,False,5,0,stale crane adage buaze whame
+True,weber,False,5,0,stale cered repen mewer hewer
+True,wecht,True,5,0,stale cered tecon pecht wecht
+True,weste,True,3,0,stale terse weste
+True,whalm,True,5,0,stale coaly duali whalp whalm
+True,whalp,True,4,0,stale coaly duali whalp
+True,wharf,True,5,0,stale crain bhara wharp wharf
+True,whart,True,4,0,stale crain tuart whart
+True,whauk,True,5,0,stale crain bhava whaup whauk
+True,wheam,True,4,0,stale cered paean wheam
+True,wheel,True,4,0,stale cered expel wheel
+True,wheki,True,4,0,stale cered pheon wheki
+True,whewl,True,4,0,stale cered pleon whewl
+True,which,True,5,0,stale cordy mucic kinch which
+True,whilk,True,4,0,stale could billy whilk
+True,whist,False,5,0,stale curst boost yinst puist
+True,whity,True,4,0,stale cordy tinty whity
+True,whoof,False,5,0,stale cordy broon ghoom whoop
+True,whort,True,4,0,stale cordy troot whort
+True,wicky,False,5,0,stale cordy bucky picky nicky
+True,wifie,False,5,0,stale berne coude pyxie mikie
+True,winch,False,5,0,stale cordy mucic kinch hinch
+True,wingy,True,5,0,stale cordy pygmy ginny wingy
+True,wisse,True,4,0,stale berne cosse wisse
+True,withy,True,5,0,stale cordy tinty pithy withy
+True,wodgy,False,5,0,stale cordy doddy boggy podgy
+True,wonky,True,5,0,stale cordy boomy poggy wonky
+True,wooer,False,5,0,stale cered roker boyer moper
+True,woosh,False,5,0,stale cordy bosun hoofs hoosh
+True,world,True,4,0,stale could woold world
+True,worst,True,4,0,stale curst horst worst
+True,wrang,False,5,0,stale crain brand grank orang
+True,wrath,True,5,0,stale crain trady graft wrath
+True,wryly,True,4,0,stale could billy wryly
+True,wudge,False,5,0,stale berne coude mudde gudge
+True,wyver,True,5,0,stale cered roker guyer wyver
+True,xebec,True,4,0,stale cered behen xebec
+True,xenia,False,5,0,stale cered befan penna genua
+True,xenon,True,4,0,stale cered begin xenon
+True,xoana,False,5,0,stale crain anana guana bhava
+True,xylan,True,4,0,stale coral palay xylan
+True,yabbi,True,4,0,stale caroa bandy yabbi
+True,yahoo,True,5,0,stale caroa bahoo wahoo yahoo
+True,yaird,False,5,0,stale caroa ranid waird dairi
+True,yalla,True,5,0,stale caroa palla galla yalla
+True,yarke,False,5,0,stale carve barge farde parge
+True,yauld,False,5,0,stale caroa bally yaply haulm
+True,yeven,True,5,0,stale cered behen hemen yeven
+True,yokel,False,5,0,stale cered monel vowel hovel
+True,yoker,False,5,0,stale cered roker poker joker
+True,yourn,True,4,0,stale cordy moorn yourn
+True,yours,True,4,0,stale cordy rosin yours
+True,yoven,True,4,0,stale cered money yoven
+True,yummy,True,5,0,stale cordy pygmy mummy yummy
+True,zabra,True,4,0,stale caroa bajra zabra
+True,zapas,True,5,0,stale caroa massa pavan zapas
+True,zebub,False,5,0,stale cered begin webby bebop
+True,zesty,False,5,0,stale cered besit testy yesty
+True,zloty,True,4,0,stale corol tilty zloty
+True,zoism,False,5,0,stale cordy bosun hoofs joshi
+True,zoist,False,5,0,stale curst boost joist hoist
+True,zonar,False,5,0,stale caroa aroar boyar jowar
+True,zooid,True,4,0,stale cordy bound zooid
+True,zooks,True,5,0,stale cordy bosun hoofs zooks
+True,zoons,True,5,0,stale cordy bosun woons zoons
+True,zowie,False,5,0,stale berne coude momme pogge
+True,zygon,True,4,0,stale cordy zymin zygon

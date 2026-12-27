@@ -1,0 +1,73 @@
+change,factor,before,after,before_decoder,after_decoder,cohort,status,games,before_wins,after_wins,delta_wins,delta_pp
+"Expand legal guesses from 20 to 8,507",guesses,1_small,1_wide,word_id,word_id,original_four,complete,4,1,0,-1,-25.0
+"Expand training answers from 16 to 6,806",answers,1_wide,1_expanded,word_id,word_id,held_out,complete,1701,1,1,0,0.0
+Replace word IDs with summed letter scores,actor,1_expanded,terminal,word_id,dictionary,held_out,complete,1701,1,4,3,0.1764
+Allow arbitrary letters during training,constrained,terminal,free_terminal,dictionary,dictionary,held_out,complete,1701,4,1,-3,-0.1764
+Pay for new discoveries,discovery,free_terminal,3,free,free,held_out,complete,1701,0,5,5,0.2939
+Require dictionary words in training,constrained,3,3_dict,dictionary,dictionary,held_out,complete,1701,41,915,874,51.3815
+Add green bias to terminal reward,bias,terminal,terminal_bias,dictionary,dictionary,held_out,complete,1701,4,1198,1194,70.194
+Add green bias to discovery reward,bias,3_dict,3_dict_bias,dictionary,dictionary,held_out,complete,1701,915,1199,284,16.6961
+Add discovery reward with legal guesses,discovery,terminal,3_dict,dictionary,dictionary,held_out,complete,1701,4,915,911,53.5567
+Add discovery reward with green bias,discovery,terminal_bias,3_dict_bias,dictionary,dictionary,held_out,complete,1701,1198,1199,1,0.0588
+Charge 0.02 for absent letters,absent,3,absent,free,free,held_out,complete,1701,5,7,2,0.1176
+Charge 0.02 for misplaced letters repeated in place,yellow,absent,yellow,free,free,held_out,complete,1701,7,5,-2,-0.1176
+Charge 0.05 for breaking a green,green_cost,yellow,5,free,free,held_out,complete,1701,5,137,132,7.7601
+Clip each position separately,per_slot_clip,5,5_clip,free,free,held_out,complete,1701,137,126,-11,-0.6467
+Subtract other letters’ immediate rewards,marginal_credit,5_clip,6,free,free,held_out,complete,1701,126,132,6,0.3527
+Raise the fixed green penalty to 0.125,green_cost,6,7b,free,free,held_out,complete,1701,132,44,-88,-5.1734
+Increase the penalty over turns at fixed mean,green_cost,7b,7a,free,free,held_out,pending,,,,,
+Remove the green penalty,green_cost,6,8a,free,free,held_out,pending,,,,,
+Reward discoveries while keeping greens,retention,8a,8b,free,free,held_out,pending,,,,,
+Add green bias under marginal credit,bias,9a,9b,free,free,held_out,pending,,,,,
+Share credit under per-letter clipping,marginal_credit,9b,9b_shared,free,free,held_out,pending,,,,,
+Use one joint ratio for free letters,per_slot_clip,9b_shared,9b_joint,free,free,held_out,pending,,,,,
+Add retention bonus under joint clipping,retention,yellow,8b_joint,free,free,held_out,pending,,,,,
+Add green bias under joint clipping,bias,8b_joint,9b_joint,free,free,held_out,pending,,,,,
+Charge 0.02 for absent letters,absent,3_dict,absent_dict,dictionary,dictionary,held_out,pending,,,,,
+Charge 0.02 for misplaced letters repeated in place,yellow,absent_dict,yellow_dict,dictionary,dictionary,held_out,pending,,,,,
+Charge 0.05 for breaking a green,green_cost,yellow_dict,5_dict,dictionary,dictionary,held_out,pending,,,,,
+Clip each position separately,per_slot_clip,5_dict,5_clip_dict,dictionary,dictionary,held_out,pending,,,,,
+Subtract other letters’ immediate rewards,marginal_credit,5_clip_dict,6_dict,dictionary,dictionary,held_out,pending,,,,,
+Raise the fixed green penalty to 0.125,green_cost,6_dict,7b_dict,dictionary,dictionary,held_out,pending,,,,,
+Increase the penalty over turns at fixed mean,green_cost,7b_dict,7a_dict,dictionary,dictionary,held_out,pending,,,,,
+Remove the green penalty,green_cost,6_dict,8a_dict,dictionary,dictionary,held_out,pending,,,,,
+Reward discoveries while keeping greens,retention,8a_dict,8b_dict,dictionary,dictionary,held_out,pending,,,,,
+Add green bias under marginal credit,bias,8b_dict,10_credit,dictionary,dictionary,held_out,pending,,,,,
+Share credit under conditional clipping,marginal_credit,10_credit,10_prefix,dictionary,dictionary,held_out,pending,,,,,
+Use one joint ratio for dictionary words,per_slot_clip,10_prefix,10,dictionary,dictionary,held_out,pending,,,,,
+Remove green bias during training and play,bias,10,10_no_bias,dictionary,dictionary,held_out,pending,,,,,
+Add retention bonus under joint clipping,retention,yellow_dict,10_no_bias,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,5,5_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,6,6_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,7a,7a_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,7b,7b_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,8a,8a_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,8b,8b_dict,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,9b,10_credit,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,9b_shared,10_prefix,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,9b_joint,10,dictionary,dictionary,held_out,pending,,,,,
+Require dictionary words in training,constrained,8b_joint,10_no_bias,dictionary,dictionary,held_out,pending,,,,,
+Replace the independent actor with a GRU,actor,3,4,free,free,held_out,pending,,,,,
+Mask invalid prefixes during training,constrained,4,4_dict,prefix,prefix,held_out,pending,,,,,
+Restrict training answers to the original 16,answers,3,2_small,free,free,original_four,pending,,,,,
+Allow the four test words as training answers,answers,1_small,1_all20,word_id,word_id,original_four,pending,,,,,
+Restrict answers to the eight-word subset,answers,1_all20,1_eight_wide,word_id,word_id,original_eight,pending,,,,,
+Restrict legal guesses to eight words,guesses,1_eight_wide,1_eight,word_id,word_id,original_eight,pending,,,,,
+Reproducibility check,repeat,2_expanded,3,free,free,held_out,pending,,,,,
+Reproducibility check,repeat,8b,9a,free,free,held_out,pending,,,,,
+Reproducibility check,repeat,2,2_small,free,free,original_four,pending,,,,,
+Apply dictionary at evaluation,decoder,3,3,free,dictionary,held_out,complete,1701,5,41,36,2.1164
+Apply dictionary at evaluation,decoder,9a,9a,free,dictionary,held_out,pending,,,,,
+Apply dictionary at evaluation,decoder,9b,9b,free,dictionary,held_out,pending,,,,,
+Apply dictionary at evaluation,decoder,10,10,free,dictionary,held_out,pending,,,,,
+Apply dictionary at evaluation,decoder,9b_joint,9b_joint,free,dictionary,held_out,pending,,,,,
+Apply dictionary at evaluation,decoder,terminal,terminal,free,dictionary,held_out,complete,1701,0,4,4,0.2352
+Apply dictionary at evaluation,decoder,terminal_bias,terminal_bias,free,dictionary,held_out,complete,1701,100,1198,1098,64.5503
+Apply green bias at evaluation,evaluation_bias,9b,9b,free_bias_off,free,held_out,pending,,,,,
+Apply green bias at evaluation,evaluation_bias,9b,9b,dictionary_bias_off,dictionary,held_out,pending,,,,,
+Apply green bias at evaluation,evaluation_bias,10,10,free_bias_off,free,held_out,pending,,,,,
+Apply green bias at evaluation,evaluation_bias,10,10,dictionary_bias_off,dictionary,held_out,pending,,,,,
+Apply green bias at evaluation,evaluation_bias,terminal_bias,terminal_bias,free_bias_off,free,held_out,complete,1701,44,100,56,3.2922
+Apply green bias at evaluation,evaluation_bias,terminal_bias,terminal_bias,dictionary_bias_off,dictionary,held_out,complete,1701,934,1198,264,15.5203
+Apply green bias at evaluation,evaluation_bias,3_dict_bias,3_dict_bias,free_bias_off,free,held_out,complete,1701,76,140,64,3.7625
+Apply green bias at evaluation,evaluation_bias,3_dict_bias,3_dict_bias,dictionary_bias_off,dictionary,held_out,complete,1701,995,1199,204,11.9929

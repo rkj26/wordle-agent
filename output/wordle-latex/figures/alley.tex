@@ -1,0 +1,9 @@
+\definecolor{wgreen}{HTML}{0A8455}\definecolor{wyellow}{HTML}{F2C14E}\definecolor{wgrey}{HTML}{55677C}\definecolor{wink}{HTML}{3B4652}\definecolor{wcell}{HTML}{E9EEF3}
+\begin{tikzpicture}[G/.style={fill=wgreen,text=white},Y/.style={fill=wyellow,text=black},B/.style={fill=wgrey,text=white},N/.style={fill=wcell,text=wink},font=\sffamily,t/.style={minimum size=12mm,rounded corners=1mm,font=\sffamily\Large}]
+\node[anchor=west] at (-2.6,0) {Guess};\node[anchor=west] at (-2.6,-2.1) {Answer};
+\node[t,G] at (0.0,0) {A};\node[font=\sffamily\footnotesize,text=wink] at (0.0,-1.02) {Correct};\node[t,N] at (0.0,-2.1) {A};
+\node[t,Y] at (2.4,0) {L};\node[font=\sffamily\footnotesize,text=wink] at (2.4,-1.02) {Misplaced};\node[t,N] at (2.4,-2.1) {P};
+\node[t,B] at (4.8,0) {L};\node[font=\sffamily\footnotesize,text=wink] at (4.8,-1.02) {Extra copy};\node[t,N] at (4.8,-2.1) {P};
+\node[t,Y] at (7.199999999999999,0) {E};\node[font=\sffamily\footnotesize,text=wink] at (7.199999999999999,-1.02) {Misplaced};\node[t,N] at (7.199999999999999,-2.1) {L};
+\node[t,B] at (9.6,0) {Y};\node[font=\sffamily\footnotesize,text=wink] at (9.6,-1.02) {Absent};\node[t,N] at (9.6,-2.1) {E};
+\end{tikzpicture}

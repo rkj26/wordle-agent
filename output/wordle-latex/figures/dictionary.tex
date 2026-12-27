@@ -1,0 +1,29 @@
+\definecolor{wgreen}{HTML}{0A8455}\definecolor{wblue}{HTML}{1F5FA8}\definecolor{worange}{HTML}{C2542D}\definecolor{wink}{HTML}{3B4652}\definecolor{wgrid}{HTML}{E3E7EB}
+\begin{tikzpicture}[sa/.style={wblue,mark=*},sb/.style={wgreen,mark=square*},sc/.style={worange,dashed,mark=triangle*,mark options={solid},mark size=2.2pt}]
+\begin{groupplot}[
+ group style={group size=2 by 2,horizontal sep=15mm,vertical sep=15mm},
+ width=78mm,height=52mm,scale only axis=false,
+ axis lines=left,axis line style={draw=none},tick style={draw=none},
+ ymajorgrids,grid style={wgrid},ymin=0,enlarge x limits=0.03,
+ xtick={0,250,500,750,1000},scaled ticks=false,tick label style={font=\footnotesize,text=wink,/pgf/number format/.cd,1000 sep={,},assume math mode=true},
+ title style={font=\small,at={(0,1)},anchor=south west,xshift=-1mm},
+ legend style={draw=none,font=\small,legend columns=-1,/tikz/every even column/.append style={column sep=4mm}},
+ every axis plot/.append style={line width=1pt,mark size=1.7pt}]
+\nextgroupplot[title={Win rate on 6,806 training answers},ymax=100,yticklabel={\pgfmathprintnumber{\tick}\%},legend to name=legdict]
+\addplot[sa] coordinates {(0,0.5436)(100,18.28)(250,55.26)(500,78.06)(750,84.38)(1000,86.86)};
+\addlegendentry{10, dictionary throughout}
+\addplot[sb,dashed,mark options={solid}] coordinates {(0,0.5436)(100,4.937)(250,13.87)(500,21.07)(750,27.06)(1000,29.22)};
+\addlegendentry{9B, dictionary at evaluation}
+\nextgroupplot[title={Win rate on 1,701 held-out answers},ymax=100,yticklabel={\pgfmathprintnumber{\tick}\%}]
+\addplot[sa] coordinates {(0,0.4703)(100,16.7)(250,48.79)(500,64.55)(750,69.02)(1000,70.31)};
+\addplot[sb,dashed,mark options={solid}] coordinates {(0,0.4703)(100,4.527)(250,12.35)(500,18.69)(750,24.1)(1000,27.04)};
+\nextgroupplot[title={Mean reward on held-out answers},ymin=-1,ymax=2,yticklabel={$\pgfmathprintnumber{\tick}$}]
+\addplot[sa] coordinates {(0,-0.838)(100,0.08442)(250,1.015)(500,1.433)(750,1.556)(1000,1.592)};
+\addplot[sb,dashed,mark options={solid}] coordinates {(0,-0.838)(100,-0.3715)(250,-0.02703)(500,0.2096)(750,0.3517)(1000,0.4452)};
+\nextgroupplot[title={Repeated guesses on held-out answers},ymax=25,yticklabel={\pgfmathprintnumber{\tick}\%}]
+\addplot[sa] coordinates {(0,20.72)(100,11.22)(250,4.73)(500,2.075)(750,1.467)(1000,1.199)};
+\addplot[sb,dashed,mark options={solid}] coordinates {(0,20.72)(100,14.96)(250,8.999)(500,4.905)(750,4.309)(1000,3.213)};
+\end{groupplot}
+\path (group c1r2.south west) -- (group c2r2.south east) node[midway,below=7mm,font=\small,text=wink] {PPO training iterations};
+\path (group c1r1.north west) -- (group c2r1.north east) node[midway,above=8mm] {\pgfplotslegendfromname{legdict}};
+\end{tikzpicture}

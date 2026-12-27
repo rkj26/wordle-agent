@@ -1,0 +1,26 @@
+\definecolor{wgreen}{HTML}{0A8455}\definecolor{wblue}{HTML}{1F5FA8}\definecolor{worange}{HTML}{C2542D}\definecolor{wink}{HTML}{3B4652}\definecolor{wgrid}{HTML}{E3E7EB}
+\begin{tikzpicture}[sa/.style={wblue,mark=*},sb/.style={wgreen,mark=square*},sc/.style={worange,dashed,mark=triangle*,mark options={solid},mark size=2.2pt}]
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=15mm,vertical sep=15mm},
+ width=78mm,height=62mm,scale only axis=false,
+ axis lines=left,axis line style={draw=none},tick style={draw=none},
+ ymajorgrids,grid style={wgrid},ymin=0,enlarge x limits=0.03,
+ xtick={100,250,500,750,1000},scaled ticks=false,tick label style={font=\footnotesize,text=wink,/pgf/number format/.cd,1000 sep={,},assume math mode=true},
+ title style={font=\small,at={(0,1)},anchor=south west,xshift=-1mm},
+ legend style={draw=none,font=\small,legend columns=-1,/tikz/every even column/.append style={column sep=4mm}},
+ every axis plot/.append style={line width=1pt,mark size=1.7pt}]
+\nextgroupplot[title={Without green bias},ymax=80,yticklabel={\pgfmathprintnumber{\tick}\%},legend to name=legreward]
+\addplot[sb] coordinates {(100,0.0588)(250,0.0588)(500,0.0588)(750,0.1176)(1000,0.0588)};
+\addlegendentry{Win or loss only}
+\addplot[sa] coordinates {(100,2.293)(250,4.527)(500,25.93)(750,46.44)(1000,52.15)};
+\addlegendentry{Discovery}
+\addplot[sc] coordinates {(100,4.35)(250,15.29)(500,40.21)(750,51.56)(1000,56.55)};
+\addlegendentry{Retention bonus}
+\nextgroupplot[title={With $+3$ green bias},ymax=80,yticklabel={\pgfmathprintnumber{\tick}\%}]
+\addplot[sb] coordinates {(100,1.705)(250,16.75)(500,59.67)(750,70.66)(1000,73.25)};
+\addplot[sa] coordinates {(100,14.34)(250,46.38)(500,67.02)(750,69.72)(1000,72.43)};
+\addplot[sc] coordinates {(100,16.7)(250,48.79)(500,64.55)(750,69.02)(1000,70.31)};
+\end{groupplot}
+\path (group c1r1.south west) -- (group c2r1.south east) node[midway,below=7mm,font=\small,text=wink] {PPO training iterations};
+\path (group c1r1.north west) -- (group c2r1.north east) node[midway,above=8mm] {\pgfplotslegendfromname{legreward}};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+ >=Latex, font=\small,
+ layer/.style={draw,rounded corners=2pt,minimum width=18mm,minimum height=13mm,align=center},
+ edge/.style={->,semithick},
+ ann/.style={font=\footnotesize,align=center}
+]
+\node[layer,fill=gray!8,minimum height=22mm] (s) at (0,0) {Observation\\$s_t\in\mathbb R^{417}$};
+\node[layer,fill=blue!8] (a1) at (3,1.25) {Linear\\$417\to256$\\$\tanh$};
+\node[layer,fill=blue!8] (a2) at (5.5,1.25) {Linear\\$256\to256$\\$\tanh$};
+\node[layer,fill=blue!8] (a3) at (8,1.25) {Linear\\$256\to20$};
+\node[layer,fill=blue!8] (pi) at (10.6,1.25) {Softmax\\$\pi_\theta(a\mid s_t)$};
+\node[layer,fill=orange!10] (c1) at (3,-1.25) {Linear\\$417\to256$\\$\tanh$};
+\node[layer,fill=orange!10] (c2) at (5.5,-1.25) {Linear\\$256\to256$\\$\tanh$};
+\node[layer,fill=orange!10] (c3) at (8,-1.25) {Linear\\$256\to1$};
+\node (v) at (10.6,-1.25) {$V_\phi(s_t)\in\mathbb R$};
+\draw[edge] (s.east) -- ++(.55,0) |- (a1.west);
+\draw[edge] (s.east) -- ++(.55,0) |- (c1.west);
+\foreach \a/\b in {a1/a2,a2/a3,a3/pi,c1/c2,c2/c3,c3/v}{\draw[edge] (\a) -- (\b);}
+\node[ann,above=6mm of a2] {Actor parameters $\theta$};
+\node[ann,below=6mm of c2] {Critic parameters $\phi$};
+\node[ann,below=6mm of s] {$t/5,\ C,\ M,\ I,\ F/5$};
+\node[ann,right=5mm of pi,text width=17mm] {Sample a word\\during training};
+\end{tikzpicture}

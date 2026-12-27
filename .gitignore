@@ -2,3 +2,23 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# Run state. The result tables cited in the post stay tracked.
+runs/**/*.pt
+runs/**/*.lock
+runs/10k/*
+!runs/10k/win_rates.csv
+runs/11/*
+!runs/11/win_rates.csv
+runs/controlled_1000/*/
+runs/controlled_1000/*.log
+runs/controlled_1000/*.plist
+
+# Generated bundles and drafts
+output/*.zip
+output/blogpost-before-experiment11.md
+output/experiment11-training-article-update.json
+output/pdf/PPO-study-notes.pdf
+output/wordle-latex/content.json

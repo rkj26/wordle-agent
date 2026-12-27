@@ -1,0 +1,7 @@
+experiment,split,games,wins,games_with_repeat,wins_with_repeat,games_with_four_before_guess,wins_after_four,games_repeating_after_four
+10,held_out,1701,194,768,1,222,44,150
+10,training,6806,820,2954,5,914,195,643
+9b_dict,held_out,1701,460,206,0,405,128,129
+9b_dict,training,6806,1989,884,2,1606,531,549
+10_long,held_out,1701,1196,77,1,518,318,63
+10_long,training,6806,5912,74,0,1770,1434,69
